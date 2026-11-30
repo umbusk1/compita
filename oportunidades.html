@@ -1639,10 +1639,22 @@ async function descargarDocumentos(referencia, resultado_id) {
             mostrarMensaje('La descarga tardó más de 90 segundos.<br>El portal SECP puede estar lento. Vuelve a intentar en unos minutos.', 'warning', 7000);
         } else if (error.name === 'TypeError') {
             mostrarMensaje('Problema de conexión.<br>Revisa tu internet y vuelve a intentar.', 'error');
-        } else if (error.message && (error.message.toLowerCase().includes('portal') || error.message.toLowerCase().includes('secp') || error.message.toLowerCase().includes('no se encontr') || error.message.toLowerCase().includes('timeout'))) {
-            mostrarMensaje('El portal de compras está temporalmente no disponible.<br>Vuelve a intentar en unos minutos.', 'warning', 7000);
         } else {
-            mostrarMensaje('Error al descargar: ' + error.message, 'error');
+            // Se muestra la causa real. Antes cualquier error que mencionara "portal", "no se encontr"
+            // o "timeout" se presentaba como "portal no disponible", aunque el portal estuviera arriba.
+            const detalleError = (error.message || '').replace(/^Error al descargar:\s*/i, '').trim();
+            const m = detalleError.toLowerCase();
+            if (m.includes('no respondio tras') || m.includes('no respondió tras')) {
+                mostrarMensaje('El portal de compras no respondió.<br>Vuelve a intentar en unos minutos.', 'warning', 7000);
+            } else if (m.includes('timeout')) {
+                mostrarMensaje('El portal de compras tardó demasiado en responder.<br>Vuelve a intentar en unos minutos.', 'warning', 7000);
+            } else if (m.includes('no mostro la licitacion')) {
+                mostrarMensaje('El portal no mostró esta licitación en sus resultados.<br>Puede que el portal esté lento o que ya no esté publicada. Vuelve a intentar en unos minutos.', 'warning', 8000);
+            } else if (m.includes('boton detalle')) {
+                mostrarMensaje('No pudimos abrir el detalle de esta licitación en el portal.<br>Ya lo estamos revisando. Si persiste, escríbenos.', 'error', 8000);
+            } else {
+                mostrarMensaje('No pudimos descargar el pliego: ' + (detalleError || 'error desconocido'), 'error', 8000);
+            }
         }
     }
 }
