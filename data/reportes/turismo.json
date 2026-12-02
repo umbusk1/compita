@@ -2,23 +2,23 @@
  "clave": "turismo",
  "titulo": "Turismo, hotelería y gastronomía",
  "subtitulo": "Hoteles, salones y catering para eventos del Estado, además de infraestructura turística",
- "actualizado": "2026-12-02T11:05:03.335595-04:00",
+ "actualizado": "2026-12-02T13:00:44.774573-04:00",
  "actualizado_texto": "2 de diciembre de 2026",
  "kpis": {
-  "abiertas": 15,
-  "valor_total": 130478978,
-  "valor_texto": "RD$130.5 millones",
-  "cierran_7_dias": 13
+  "abiertas": 19,
+  "valor_total": 135002978,
+  "valor_texto": "RD$135 millones",
+  "cierran_7_dias": 17
  },
- "resumen": "El sector turismo, hotelería y gastronomía registra hoy 15 licitaciones abiertas por un valor estimado de RD$130.5 millones, con el Ministerio de la Vivienda a la cabeza gracias a su contratación de servicios de alimentación por RD$65 millones y el Ministerio de Relaciones Exteriores con su proceso de producción de eventos por RD$40 millones, seguidos por SENASA con RD$6.3 millones en montaje y logística para MIPYMES. Trece de estos procesos cierran en los próximos siete días, por lo que las empresas interesadas deben priorizar su revisión y preparación de ofertas de inmediato. Destacan además varias oportunidades específicas para MIPYMES y negocios liderados por mujeres en catering y refrigerios, con montos entre RD$1 y RD$2 millones, que cierran tan pronto como el 3 y 4 de diciembre.",
+ "resumen": "El sector de turismo, hotelería y gastronomía registra hoy 19 licitaciones activas por un total de RD$135 millones, con 17 de ellas cerrando en los próximos siete días. La oportunidad más grande la ofrece el Ministerio de la Vivienda, Hábitat y Edificaciones con RD$65 millones para servicio de alimentación, seguida por el Ministerio de Relaciones Exteriores con RD$40 millones para producción de eventos y SENASA con RD$6.3 millones en montaje y logística dirigido a MIPYMES. Con fechas de cierre tan próximas, entre el 3 y el 8 de diciembre se concentran la mayoría de los procesos, por lo que las empresas interesadas deben revisar pliegos y preparar documentación sin demora.",
  "subsectores": [
   {
    "nombre": "Alimentación, catering y restaurantes",
-   "cantidad": 8
+   "cantidad": 11
   },
   {
    "nombre": "Eventos y actividades",
-   "cantidad": 7
+   "cantidad": 8
   }
  ],
  "cierres_por_dia": [
@@ -36,6 +36,11 @@
    "fecha": "2026-12-07",
    "cantidad": 2,
    "valor": 6500000
+  },
+  {
+   "fecha": "2026-12-08",
+   "cantidad": 4,
+   "valor": 4524000
   },
   {
    "fecha": "2026-12-15",
@@ -90,21 +95,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "CNZFE-DAF-CM-2026-0034",
-   "institucion": "Consejo Nacional de Zonas Francas de Exportación (CNZFE)",
-   "descripcion": "Adquisición de alimentos y bebidas para atenciones protocolares a inversionistas y delegaciones extranjeras en el marco de las actividades de promoción de inversión en Zonas Francas",
-   "monto": 394500.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$394,500",
-   "monto_dudoso": false,
-   "cierre": "2026-12-03T15:00:00-04:00",
-   "cierre_texto": "3 de diciembre, 3:00 p.m.",
-   "dias": 1,
-   "subsector": "Alimentación, catering y restaurantes",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "INEFI-DAF-CM-2026-0067",
    "institucion": "Instituto Nacional de Educacion Fisica",
    "descripcion": "SOLICITUD DE ALMUERZO, MONTAJE Y LOGISTICA PARA INTEGRACION DE PERSONAL ADMINISTRATIVO Y DOCENTE A NIVEL NACIONAL, EXCLUSIVAMENTE PARA MIPYMES MUJER",
@@ -120,17 +110,17 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MEM-DAF-CM-2026-0152",
-   "institucion": "Ministerio de Energía y Minas",
-   "descripcion": "Contratación de servicio de montaje, desmontaje y alimentos y bebidas para Taller Nacional sobre Desarrollo de Recursos Humanos para programa Nucleoeléctrico, dirigido a MiPymes",
-   "monto": 883180.0,
+   "referencia": "CNZFE-DAF-CM-2026-0034",
+   "institucion": "Consejo Nacional de Zonas Francas de Exportación (CNZFE)",
+   "descripcion": "Adquisición de alimentos y bebidas para atenciones protocolares a inversionistas y delegaciones extranjeras en el marco de las actividades de promoción de inversión en Zonas Francas",
+   "monto": 394500.0,
    "moneda": "DOP",
-   "monto_texto": "RD$883,180",
+   "monto_texto": "RD$394,500",
    "monto_dudoso": false,
-   "cierre": "2026-12-03T15:30:00-04:00",
-   "cierre_texto": "3 de diciembre, 3:30 p.m.",
+   "cierre": "2026-12-03T15:00:00-04:00",
+   "cierre_texto": "3 de diciembre, 3:00 p.m.",
    "dias": 1,
-   "subsector": "Eventos y actividades",
+   "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -141,6 +131,21 @@
    "monto": 950000.0,
    "moneda": "DOP",
    "monto_texto": "RD$950,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-03T15:30:00-04:00",
+   "cierre_texto": "3 de diciembre, 3:30 p.m.",
+   "dias": 1,
+   "subsector": "Eventos y actividades",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MEM-DAF-CM-2026-0152",
+   "institucion": "Ministerio de Energía y Minas",
+   "descripcion": "Contratación de servicio de montaje, desmontaje y alimentos y bebidas para Taller Nacional sobre Desarrollo de Recursos Humanos para programa Nucleoeléctrico, dirigido a MiPymes",
+   "monto": 883180.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$883,180",
    "monto_dudoso": false,
    "cierre": "2026-12-03T15:30:00-04:00",
    "cierre_texto": "3 de diciembre, 3:30 p.m.",
@@ -240,6 +245,66 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "Hosp. Juan Bosch-DAF-CM-2026-0212",
+   "institucion": "Hospital Traumatológico y Quirúrgico del Cibao Central Juan Bosch",
+   "descripcion": "CONTRATACION DE SERVICIO DE ALIMENTACION PARA LA RENDICION DE CUENTAS DEL HRTQPJB CORRESPONDIENTE AL AÑO 2026(800 PERSONAS)",
+   "monto": 910000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$910,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-08T12:00:00-04:00",
+   "cierre_texto": "8 de diciembre, 12:00 p.m.",
+   "dias": 6,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MISPAS-DAF-CM-2026-0205",
+   "institucion": "Ministerio de Salud Pública y Asistencia Social",
+   "descripcion": "“Contratación servicios de almuerzos y cenas, dirigido a MIPYMES” (Compras Verdes)",
+   "monto": 1264000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.3 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-08T12:00:00-04:00",
+   "cierre_texto": "8 de diciembre, 12:00 p.m.",
+   "dias": 6,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "Inst. Duartiano-DAF-CM-2026-0014",
+   "institucion": "Instituto Duartiano",
+   "descripcion": "SERVICIOS DE BOCADILLOS Y CATERING",
+   "monto": 340000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$340,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-08T12:00:00-04:00",
+   "cierre_texto": "8 de diciembre, 12:00 p.m.",
+   "dias": 6,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "ADN-DAF-CM-2026-0154",
+   "institucion": "Ayuntamiento del Distrito Nacional (ADN)",
+   "descripcion": "SERVICIO DE ANIMACIÓN PARA ACTIVIDAD PLÁSTICOS POR JUGUETES 2027 DIRIGIDO A MIPYMES",
+   "monto": 2010000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-08T15:00:00-04:00",
+   "cierre_texto": "8 de diciembre, 3:00 p.m.",
+   "dias": 6,
+   "subsector": "Eventos y actividades",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "MIREX-CCC-LPN-2026-0005",
    "institucion": "Ministerio de Relaciones Exteriores",
    "descripcion": "Contratación de los Servicios de Producción de Eventos para Actividades de este Ministerio de Relaciones Exteriores (MIREX).",
@@ -273,9 +338,9 @@
  "mercado": {
   "desde": "enero de 2026",
   "total": {
-   "cantidad": 1684,
-   "valor": 5246840477,
-   "valor_texto": "RD$5.2 mil millones"
+   "cantidad": 1688,
+   "valor": 5251364477,
+   "valor_texto": "RD$5.3 mil millones"
   },
   "meses": [
    {
@@ -358,9 +423,9 @@
    {
     "mes": "2026-12",
     "etiqueta": "Dic",
-    "cantidad": 0,
-    "valor": 0,
-    "valor_texto": "—"
+    "cantidad": 4,
+    "valor": 4524000,
+    "valor_texto": "RD$4.5 millones"
    }
   ],
   "instituciones": [
@@ -378,9 +443,9 @@
    },
    {
     "nombre": "Ayuntamiento del Distrito Nacional (ADN)",
-    "cantidad": 41,
-    "valor": 95566976,
-    "valor_texto": "RD$95.6 millones"
+    "cantidad": 42,
+    "valor": 97576976,
+    "valor_texto": "RD$97.6 millones"
    },
    {
     "nombre": "Instituto Superior de Formación Docente Salomé Ureña",
@@ -390,9 +455,9 @@
    },
    {
     "nombre": "Ministerio de Salud Pública y Asistencia Social",
-    "cantidad": 29,
-    "valor": 59589249,
-    "valor_texto": "RD$59.6 millones"
+    "cantidad": 30,
+    "valor": 60853249,
+    "valor_texto": "RD$60.9 millones"
    },
    {
     "nombre": "Direccion General de Proyectos Estrategicos y Especiales de la Presidencia de la Republica (PROPEEP)",
@@ -428,14 +493,14 @@
   "subsectores": [
    {
     "nombre": "Eventos y actividades",
-    "cantidad": 772,
-    "valor": 1881117236,
+    "cantidad": 773,
+    "valor": 1883127236,
     "valor_texto": "RD$1.9 mil millones"
    },
    {
     "nombre": "Alimentación, catering y restaurantes",
-    "cantidad": 690,
-    "valor": 2184765161,
+    "cantidad": 693,
+    "valor": 2187279161,
     "valor_texto": "RD$2.2 mil millones"
    },
    {
@@ -461,7 +526,7 @@
    "mediana": 6,
    "p25": 5,
    "p75": 7,
-   "muestras": 1684
+   "muestras": 1688
   }
  }
 }

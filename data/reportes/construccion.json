@@ -2,23 +2,23 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2026-12-02T11:04:59.464644-04:00",
+ "actualizado": "2026-12-02T13:00:40.299661-04:00",
  "actualizado_texto": "2 de diciembre de 2026",
  "kpis": {
   "abiertas": 54,
-  "valor_total": 5946686390,
-  "valor_texto": "RD$5.9 mil millones",
-  "cierran_7_dias": 37
+  "valor_total": 6349988587,
+  "valor_texto": "RD$6.3 mil millones",
+  "cierran_7_dias": 36
  },
- "resumen": "Hoy el sector construcción tiene 54 licitaciones activas por un valor estimado de RD$5.9 mil millones, encabezadas por la Dirección de Infraestructura Escolar con RD$1.9 mil millones para adecuaciones en centros educativos a nivel nacional, la CAASD con RD$600 millones para obras de recolección de aguas residuales en la Av. Jacobo Majluta, y el INAPA con RD$490.5 millones para la obra de toma del acueducto de Bonao. De las 54 oportunidades, 37 cierran en los próximos siete días, por lo que las empresas interesadas deben revisar plazos con urgencia. Entre los cierres más próximos destaca la licitación de RD$1.9 mil millones de Infraestructura Escolar y la del Hospital Municipal José A. Columna en Bonao por RD$299.1 millones, ambas con fecha límite el 9 de diciembre.",
+ "resumen": "Hoy el sector construcción registra 54 licitaciones abiertas por un valor estimado de RD$6.3 mil millones, con la Dirección de Infraestructura Escolar liderando con RD$1.9 mil millones en adecuaciones de centros educativos, seguida por la CAASD con RD$600 millones para aguas residuales en la Av. Jacobo Majluta y el INAPA con RD$490.5 millones para el acueducto de Bonao. De estas, 36 licitaciones cierran en los próximos 7 días, por lo que los empresarios deben priorizar su revisión y preparación de ofertas. Entre las de cierre inmediato destaca la contratación de obras en centros educativos, que vence el 9 de diciembre a las 10:00 a.m., junto con el remozamiento del Hospital Municipal José A. Columna en Bonao por RD$299.1 millones, también con cierre ese mismo día.",
  "subsectores": [
   {
    "nombre": "Materiales y equipos de construcción",
-   "cantidad": 20
+   "cantidad": 19
   },
   {
    "nombre": "Obras civiles e infraestructura",
-   "cantidad": 15
+   "cantidad": 16
   },
   {
    "nombre": "Rehabilitación y mantenimiento de edificaciones",
@@ -36,8 +36,8 @@
  "cierres_por_dia": [
   {
    "fecha": "2026-12-02",
-   "cantidad": 4,
-   "valor": 99981888
+   "cantidad": 2,
+   "valor": 62000339
   },
   {
    "fecha": "2026-12-03",
@@ -56,8 +56,8 @@
   },
   {
    "fecha": "2026-12-08",
-   "cantidad": 4,
-   "valor": 128124330
+   "cantidad": 5,
+   "valor": 141145208
   },
   {
    "fecha": "2026-12-09",
@@ -112,36 +112,6 @@
  ],
  "licitaciones": [
   {
-   "referencia": "SRSCNO-DAF-CM-2026-0091",
-   "institucion": "Servicio Regional de Salud Cibao Noroeste, R-4",
-   "descripcion": "Compra de materiales de herrería y pintura (4to. trimestre)",
-   "monto": 1679430.8,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.7 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-02T12:00:00-04:00",
-   "cierre_texto": "2 de diciembre, 12:00 p.m.",
-   "dias": 0,
-   "subsector": "Materiales y equipos de construcción",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "EDEESTE-CCC-LPN-2026-0026",
-   "institucion": "Empresa Distribuidora de Electricidad del Este, S.A.",
-   "descripcion": "Contratación de Obras de Rehabilitación de Redes de Distribución Eléctrica y Normalización de Suministros en los Circuitos INVI01, VIME03 e HI3804B, financiado por la Corporación Andina de Fomento (CA",
-   "monto": 36302118.95,
-   "moneda": "DOP",
-   "monto_texto": "RD$36.3 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-02T12:00:00-04:00",
-   "cierre_texto": "2 de diciembre, 12:00 p.m.",
-   "dias": 0,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "ADN-CCC-CP-2026-0040",
    "institucion": "Ayuntamiento del Distrito Nacional (ADN)",
    "descripcion": "CONSTRUCCIÓN DE LA FUNERARIA DISTRITAL SAN CARLOS",
@@ -172,21 +142,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MIDE-CCC-CP-2026-0059",
-   "institucion": "Ministerio de Defensa",
-   "descripcion": "ADQUISICIÓN DE PLANCHUELAS DE ACERO PARA SER UTILIZADAS EN LAS LABORES DE REPARACIONES Y REMOZAMIENTO QUE SE LLEVAN A CABO EN LAS DIFERENTES ÁREAS DEL MINISTERIO DE DEFENSA.",
-   "monto": 4890864.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$4.9 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-03T08:00:00-04:00",
-   "cierre_texto": "3 de diciembre, 8:00 a.m.",
-   "dias": 1,
-   "subsector": "Materiales y equipos de construcción",
-   "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "INDRHI-DAF-CM-2026-0126",
    "institucion": "Instituto Nacional de Recursos Hidráulicos",
    "descripcion": "COMPRA DE UN BANCO DE TRANSFORMADORES DE 100 KVA, PARA SER USADA EN LA ESTACION DE BOMBEO PEÑON II , UBICADO EN EL MUNICIPIO DE PEÑON , PROVINCIA BARAHONA , DIRECCION REGIONAL SIS",
@@ -199,6 +154,21 @@
    "dias": 1,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MIDE-CCC-CP-2026-0059",
+   "institucion": "Ministerio de Defensa",
+   "descripcion": "ADQUISICIÓN DE PLANCHUELAS DE ACERO PARA SER UTILIZADAS EN LAS LABORES DE REPARACIONES Y REMOZAMIENTO QUE SE LLEVAN A CABO EN LAS DIFERENTES ÁREAS DEL MINISTERIO DE DEFENSA.",
+   "monto": 4890864.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$4.9 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-03T08:00:00-04:00",
+   "cierre_texto": "3 de diciembre, 8:00 a.m.",
+   "dias": 1,
+   "subsector": "Materiales y equipos de construcción",
+   "modalidad": "CP",
    "url": "javascript:void(0);"
   },
   {
@@ -322,6 +292,21 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "Ayuntamiento Higuey-DAF-CM-2026-0042",
+   "institucion": "Ayuntamiento del Municipio de Salvaleón de Higuey.",
+   "descripcion": "ADQUISICION DE MATERIALES DE ELECTRICIDAD E ILUMINARIAS PARA REALIZAR LOS TRABAJOS DE REPARACIONES Y MANTENIMIENTO EN PARQUE, PLAZAS, AVENIDAS Y SECTORES DEL MUNICIPIO DE HIGUEY",
+   "monto": 2000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-03T14:00:00-04:00",
+   "cierre_texto": "3 de diciembre, 2:00 p.m.",
+   "dias": 1,
+   "subsector": "Materiales y equipos de construcción",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "CONALECHE-DAF-CM-2026-0028",
    "institucion": "Consejo Nac Reglamentación y Fomento Industria Lechera",
    "descripcion": "ALAMBRES DE PUAS",
@@ -337,15 +322,15 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "Ayuntamiento Higuey-DAF-CM-2026-0042",
-   "institucion": "Ayuntamiento del Municipio de Salvaleón de Higuey.",
-   "descripcion": "ADQUISICION DE MATERIALES DE ELECTRICIDAD E ILUMINARIAS PARA REALIZAR LOS TRABAJOS DE REPARACIONES Y MANTENIMIENTO EN PARQUE, PLAZAS, AVENIDAS Y SECTORES DEL MUNICIPIO DE HIGUEY",
-   "monto": 2000000.0,
+   "referencia": "MAPRE-DAF-CM-2026-0058",
+   "institucion": "Ministerio Administrativo de la Presidencia",
+   "descripcion": "SUMINISTRO E INSTALACIÓN DE PUERTAS DE CRISTAL EN JUAN DOLIO, PROVINCIA SAN PEDRO DE MACORÍS",
+   "monto": 999999.99,
    "moneda": "DOP",
-   "monto_texto": "RD$2 millones",
+   "monto_texto": "RD$1,000,000",
    "monto_dudoso": false,
-   "cierre": "2026-12-03T14:00:00-04:00",
-   "cierre_texto": "3 de diciembre, 2:00 p.m.",
+   "cierre": "2026-12-03T15:00:00-04:00",
+   "cierre_texto": "3 de diciembre, 3:00 p.m.",
    "dias": 1,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
@@ -367,21 +352,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MAPRE-DAF-CM-2026-0058",
-   "institucion": "Ministerio Administrativo de la Presidencia",
-   "descripcion": "SUMINISTRO E INSTALACIÓN DE PUERTAS DE CRISTAL EN JUAN DOLIO, PROVINCIA SAN PEDRO DE MACORÍS",
-   "monto": 999999.99,
-   "moneda": "DOP",
-   "monto_texto": "RD$1,000,000",
-   "monto_dudoso": false,
-   "cierre": "2026-12-03T15:00:00-04:00",
-   "cierre_texto": "3 de diciembre, 3:00 p.m.",
-   "dias": 1,
-   "subsector": "Materiales y equipos de construcción",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "SRSCNO-DAF-CM-2026-0090",
    "institucion": "Servicio Regional de Salud Cibao Noroeste, R-4",
    "descripcion": "Compra de materiales de plomería y electricidad (4to. trimestre)",
@@ -397,12 +367,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "DGAP-DAF-CM-2026-0272",
-   "institucion": "Dirección General de Aduanas y Puertos",
-   "descripcion": "“Suministro e instalación de interruptor de transferencia automática para la Administración Puerto Plata, DGA.” Proceso dirigido a Micro, Pequeñas y Medianas Empresas (MIPYMES).",
-   "monto": 521914.0,
+   "referencia": "CECCOM-DAF-CM-2026-0018",
+   "institucion": "Cuerpo Especializado de Control de Combustibles",
+   "descripcion": "Solicitud de porcelanato, inodoros y cemento",
+   "monto": 1037420.0,
    "moneda": "DOP",
-   "monto_texto": "RD$521,914",
+   "monto_texto": "RD$1 millones",
    "monto_dudoso": false,
    "cierre": "2026-12-03T16:00:00-04:00",
    "cierre_texto": "3 de diciembre, 4:00 p.m.",
@@ -412,12 +382,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "CECCOM-DAF-CM-2026-0018",
-   "institucion": "Cuerpo Especializado de Control de Combustibles",
-   "descripcion": "Solicitud de porcelanato, inodoros y cemento",
-   "monto": 1037420.0,
+   "referencia": "DGAP-DAF-CM-2026-0272",
+   "institucion": "Dirección General de Aduanas y Puertos",
+   "descripcion": "“Suministro e instalación de interruptor de transferencia automática para la Administración Puerto Plata, DGA.” Proceso dirigido a Micro, Pequeñas y Medianas Empresas (MIPYMES).",
+   "monto": 521914.0,
    "moneda": "DOP",
-   "monto_texto": "RD$1 millones",
+   "monto_texto": "RD$521,914",
    "monto_dudoso": false,
    "cierre": "2026-12-03T16:00:00-04:00",
    "cierre_texto": "3 de diciembre, 4:00 p.m.",
@@ -502,21 +472,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INDOCAFE-CCC-CP-2026-0005",
-   "institucion": "Instituto Dominicano del Café",
-   "descripcion": "Contratratación de servicios para acondicionamiento de se vivero y puesta en funcionamiento.",
-   "monto": 4582755.39,
-   "moneda": "DOP",
-   "monto_texto": "RD$4.6 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-07T15:00:00-04:00",
-   "cierre_texto": "7 de diciembre, 3:00 p.m.",
-   "dias": 5,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "ASDE-CCC-CP-2026-0021",
    "institucion": "Ayuntamiento Santo Domingo Este",
    "descripcion": "CONTRATACIÓN DE UNA EMPRESA O PERSONA FÍSICA PARA LA ADQUISICIÓN DE LUCES Y MATERIALES DESTINADOS AL MANTENIMIENTO Y MEJORAMIENTO DEL ALUMBRADO PÚBLICO DEL MUNICIPIO SANTO DOMINGO ESTE",
@@ -528,6 +483,21 @@
    "cierre_texto": "7 de diciembre, 3:00 p.m.",
    "dias": 5,
    "subsector": "Materiales y equipos de construcción",
+   "modalidad": "CP",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDOCAFE-CCC-CP-2026-0005",
+   "institucion": "Instituto Dominicano del Café",
+   "descripcion": "Contratratación de servicios para acondicionamiento de se vivero y puesta en funcionamiento.",
+   "monto": 4582755.39,
+   "moneda": "DOP",
+   "monto_texto": "RD$4.6 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-07T15:00:00-04:00",
+   "cierre_texto": "7 de diciembre, 3:00 p.m.",
+   "dias": 5,
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "CP",
    "url": "javascript:void(0);"
   },
@@ -619,6 +589,21 @@
    "dias": 6,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CP",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "ASDN-DAF-CM-2026-0060",
+   "institucion": "Ayuntamiento Santo Domingo Norte",
+   "descripcion": "Contratación de Obras de Infraestructura del Presupuesto Administrativo",
+   "monto": 13020877.75,
+   "moneda": "DOP",
+   "monto_texto": "RD$13 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-08T11:00:00-04:00",
+   "cierre_texto": "8 de diciembre, 11:00 a.m.",
+   "dias": 6,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -920,14 +905,29 @@
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "CAASD-CCC-LPN-2026-0021",
+   "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
+   "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL ENCAUZAMIENTO CAÑADA ARROYO HONDO",
+   "monto": 428262869.38,
+   "moneda": "DOP",
+   "monto_texto": "RD$428.3 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-28T12:00:00-04:00",
+   "cierre_texto": "28 de enero, 12:00 p.m.",
+   "dias": 57,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
   }
  ],
  "mercado": {
   "desde": "enero de 2026",
   "total": {
-   "cantidad": 2983,
-   "valor": 101731501249,
-   "valor_texto": "RD$101.7 mil millones"
+   "cantidad": 2985,
+   "valor": 102172784996,
+   "valor_texto": "RD$102.2 mil millones"
   },
   "meses": [
    {
@@ -1010,9 +1010,9 @@
    {
     "mes": "2026-12",
     "etiqueta": "Dic",
-    "cantidad": 4,
-    "valor": 12046674,
-    "valor_texto": "RD$12 millones"
+    "cantidad": 6,
+    "valor": 453330421,
+    "valor_texto": "RD$453.3 millones"
    }
   ],
   "instituciones": [
@@ -1086,9 +1086,9 @@
    },
    {
     "nombre": "Obras civiles e infraestructura",
-    "cantidad": 839,
-    "valor": 66903575409,
-    "valor_texto": "RD$66.9 mil millones"
+    "cantidad": 841,
+    "valor": 67344859156,
+    "valor_texto": "RD$67.3 mil millones"
    },
    {
     "nombre": "Materiales y equipos de construcción",
@@ -1113,7 +1113,7 @@
    "mediana": 6,
    "p25": 5,
    "p75": 8,
-   "muestras": 2983
+   "muestras": 2985
   }
  }
 }
