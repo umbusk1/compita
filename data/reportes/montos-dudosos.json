@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T15:29:03.670353-04:00",
+ "actualizado": "2026-12-03T17:10:41.196305-04:00",
  "montos": [
   {
    "referencia": "ADMOTB-CCC-LPN-2026-0002",
@@ -7,6 +7,13 @@
    "descripcion": "ADQUISICION DE UN GREDAL",
    "monto": 8500000000.0,
    "nota": "Gredal distrital municipal cuesta millones, no miles de millones; probable cero de más."
+  },
+  {
+   "referencia": "INABIE-CCC-LPN-2026-0027",
+   "institucion": "INSTITUTO NACIONAL DE BIENESTAR ESTUDIANTIL",
+   "descripcion": "Adquisición de Cuadernos escolares, para ser distribuidos a los centros educativos públicos durante los periodos lectivos 2027-2028 y 2028-2029",
+   "monto": 504642733.4,
+   "nota": "Cuadernos escolares para dos años lectivos; RD$504 millones parece excesivo, posible error de captura."
   }
  ]
 }
