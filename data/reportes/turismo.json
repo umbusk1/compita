@@ -2,15 +2,15 @@
  "clave": "turismo",
  "titulo": "Turismo, hotelería y gastronomía",
  "subtitulo": "Hoteles, salones y catering para eventos del Estado, además de infraestructura turística",
- "actualizado": "2026-12-03T17:10:45.003380-04:00",
- "actualizado_texto": "3 de diciembre de 2026",
+ "actualizado": "2026-12-04T06:48:06.110991-04:00",
+ "actualizado_texto": "4 de diciembre de 2026",
  "kpis": {
-  "abiertas": 21,
-  "valor_total": 160666502,
-  "valor_texto": "RD$160.7 millones",
-  "cierran_7_dias": 17
+  "abiertas": 20,
+  "valor_total": 159732832,
+  "valor_texto": "RD$159.7 millones",
+  "cierran_7_dias": 16
  },
- "resumen": "El sector turismo, hotelería y gastronomía registra hoy 21 licitaciones abiertas por un valor estimado de RD$160.7 millones, con 17 de ellas cerrando en los próximos siete días. Destaca la contratación de alimentación del Ministerio de la Vivienda por RD$65 millones con cierre el 7 de enero, seguida de la licitación de producción de eventos del Ministerio de Relaciones Exteriores por RD$40 millones que cierra el 15 de diciembre, y el servicio de catering del Ayuntamiento Santo Domingo Este por RD$18 millones con fecha límite el 20 de enero. Empresarios de catering, montaje de eventos y gestión hotelera deben revisar pliegos cuanto antes, dado que la mayoría de los procesos vence entre el 3 y el 10 de diciembre.",
+ "resumen": "El sector turismo, hotelería y gastronomía registra hoy 20 licitaciones abiertas por un valor estimado de RD$159.7 millones, con 16 de ellas cerrando en los próximos siete días. Destacan la contratación de alimentación del Ministerio de la Vivienda por RD$65 millones, con cierre el 7 de enero, y los servicios de producción de eventos del Ministerio de Relaciones Exteriores por RD$40 millones, que cierra el 15 de diciembre. También sobresale el pliego de catering del Ayuntamiento Santo Domingo Este por RD$18 millones, con fecha límite el 20 de enero, mientras que la mayoría de las oportunidades restantes son de menor cuantía y vencen esta misma semana.",
  "subsectores": [
   {
    "nombre": "Alimentación, catering y restaurantes",
@@ -18,7 +18,7 @@
   },
   {
    "nombre": "Eventos y actividades",
-   "cantidad": 6
+   "cantidad": 5
   },
   {
    "nombre": "Promoción y gestión turística",
@@ -26,11 +26,6 @@
   }
  ],
  "cierres_por_dia": [
-  {
-   "fecha": "2026-12-03",
-   "cantidad": 1,
-   "valor": 933670
-  },
   {
    "fecha": "2026-12-04",
    "cantidad": 2,
@@ -69,21 +64,6 @@
  ],
  "licitaciones": [
   {
-   "referencia": "AYUNTAMIENTO STGO-DAF-CM-2026-0132",
-   "institucion": "Ayuntamiento Santiago de los Caballeros",
-   "descripcion": "CONTRATACIÓN DE SERVICIOS PARA EVENTOS NAVIDEÑOS DEL CONCEJO DE REGIDORES A REQUERIMIENTO DE PRESIDENCIA",
-   "monto": 933670.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$933,670",
-   "monto_dudoso": false,
-   "cierre": "2026-12-03T18:00:00-04:00",
-   "cierre_texto": "3 de diciembre, 6:00 p.m.",
-   "dias": 0,
-   "subsector": "Eventos y actividades",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "MISPAS-DAF-CM-2026-0220",
    "institucion": "Ministerio de Salud Pública y Asistencia Social",
    "descripcion": "Servicios de Catering/Refrigerios, dirigidos a Mipymes,(Compras Verdes)",
@@ -93,7 +73,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-04T09:00:00-04:00",
    "cierre_texto": "4 de diciembre, 9:00 a.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -108,7 +88,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-04T09:00:00-04:00",
    "cierre_texto": "4 de diciembre, 9:00 a.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -123,7 +103,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-07T12:00:00-04:00",
    "cierre_texto": "7 de diciembre, 12:00 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -138,24 +118,9 @@
    "monto_dudoso": false,
    "cierre": "2026-12-07T12:30:00-04:00",
    "cierre_texto": "7 de diciembre, 12:30 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Eventos y actividades",
    "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "Hosp. Juan Bosch-DAF-CM-2026-0212",
-   "institucion": "Hospital Traumatológico y Quirúrgico del Cibao Central Juan Bosch",
-   "descripcion": "CONTRATACION DE SERVICIO DE ALIMENTACION PARA LA RENDICION DE CUENTAS DEL HRTQPJB CORRESPONDIENTE AL AÑO 2026(800 PERSONAS)",
-   "monto": 910000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$910,000",
-   "monto_dudoso": false,
-   "cierre": "2026-12-08T12:00:00-04:00",
-   "cierre_texto": "8 de diciembre, 12:00 p.m.",
-   "dias": 5,
-   "subsector": "Alimentación, catering y restaurantes",
-   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -168,7 +133,22 @@
    "monto_dudoso": false,
    "cierre": "2026-12-08T12:00:00-04:00",
    "cierre_texto": "8 de diciembre, 12:00 p.m.",
-   "dias": 5,
+   "dias": 4,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "Hosp. Juan Bosch-DAF-CM-2026-0212",
+   "institucion": "Hospital Traumatológico y Quirúrgico del Cibao Central Juan Bosch",
+   "descripcion": "CONTRATACION DE SERVICIO DE ALIMENTACION PARA LA RENDICION DE CUENTAS DEL HRTQPJB CORRESPONDIENTE AL AÑO 2026(800 PERSONAS)",
+   "monto": 910000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$910,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-08T12:00:00-04:00",
+   "cierre_texto": "8 de diciembre, 12:00 p.m.",
+   "dias": 4,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -183,7 +163,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-08T12:00:00-04:00",
    "cierre_texto": "8 de diciembre, 12:00 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -198,7 +178,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-08T15:00:00-04:00",
    "cierre_texto": "8 de diciembre, 3:00 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -213,7 +193,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T08:00:00-04:00",
    "cierre_texto": "9 de diciembre, 8:00 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -228,7 +208,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T09:00:00-04:00",
    "cierre_texto": "9 de diciembre, 9:00 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -243,7 +223,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T09:30:00-04:00",
    "cierre_texto": "9 de diciembre, 9:30 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -258,7 +238,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T11:00:00-04:00",
    "cierre_texto": "9 de diciembre, 11:00 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -273,7 +253,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T12:00:00-04:00",
    "cierre_texto": "9 de diciembre, 12:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -288,7 +268,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T14:30:00-04:00",
    "cierre_texto": "9 de diciembre, 2:30 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -303,7 +283,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T15:00:00-04:00",
    "cierre_texto": "9 de diciembre, 3:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -318,7 +298,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T13:00:00-04:00",
    "cierre_texto": "10 de diciembre, 1:00 p.m.",
-   "dias": 7,
+   "dias": 6,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -333,7 +313,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-15T10:00:00-04:00",
    "cierre_texto": "15 de diciembre, 10:00 a.m.",
-   "dias": 12,
+   "dias": 11,
    "subsector": "Eventos y actividades",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -348,7 +328,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-16T10:00:00-04:00",
    "cierre_texto": "16 de diciembre, 10:00 a.m.",
-   "dias": 13,
+   "dias": 12,
    "subsector": "Promoción y gestión turística",
    "modalidad": "CP",
    "url": "javascript:void(0);"
@@ -363,7 +343,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-07T10:00:00-04:00",
    "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 35,
+   "dias": 34,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -378,7 +358,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-20T08:00:00-04:00",
    "cierre_texto": "20 de enero, 8:00 a.m.",
-   "dias": 48,
+   "dias": 47,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
