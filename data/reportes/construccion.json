@@ -2,7 +2,7 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2026-12-04T20:53:58.187738-04:00",
+ "actualizado": "2026-12-04T23:03:39.967110-04:00",
  "actualizado_texto": "4 de diciembre de 2026",
  "kpis": {
   "abiertas": 62,
@@ -10,7 +10,7 @@
   "valor_texto": "RD$6.2 mil millones",
   "cierran_7_dias": 44
  },
- "resumen": "Hoy el sector Construcción registra 62 licitaciones abiertas por un valor estimado de RD$6.2 mil millones, con la Dirección de Infraestructura Escolar liderando el monto con RD$1.9 mil millones para adecuaciones en centros educativos a nivel nacional, seguida por la CAASD con RD$600 millones para obras de recolección de aguas residuales en la Av. Jacobo Majluta y el INAPA con RD$490.5 millones para la nueva obra de toma en Bonao. De las 62 oportunidades activas, 44 cierran en los próximos siete días, por lo que recomendamos priorizar la revisión de pliegos de inmediato. Entre los cierres más cercanos destacan el hospital José A. Columna en Bonao y las adecuaciones escolares a nivel nacional, ambos con fecha límite el 9 de diciembre.",
+ "resumen": "Hoy el sector construcción registra 62 licitaciones abiertas por un valor estimado de RD$6.2 mil millones, con la Dirección de Infraestructura Escolar liderando con RD$1.9 mil millones para adecuaciones en centros educativos a nivel nacional, seguida por la CAASD con RD$600 millones para obras de recolección de aguas residuales en la Av. Jacobo Majluta y el INAPA con RD$490.5 millones para la nueva obra de toma en Bonao. De las oportunidades abiertas, 44 cierran en los próximos siete días, por lo que empresarios interesados deben priorizar la revisión de pliegos y documentación de inmediato. Entre los cierres más próximos destacan el llamado de Infraestructura Escolar y el del Hospital Municipal José A. Columna, ambos el 9 de diciembre, además de la licitación de URBE para el acceso peatonal a la Terminal de Crucero, que cierra el 8 de diciembre.",
  "subsectores": [
   {
    "nombre": "Rehabilitación y mantenimiento de edificaciones",
@@ -137,21 +137,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "ASDE-CCC-CP-2026-0021",
-   "institucion": "Ayuntamiento Santo Domingo Este",
-   "descripcion": "CONTRATACIÓN DE UNA EMPRESA O PERSONA FÍSICA PARA LA ADQUISICIÓN DE LUCES Y MATERIALES DESTINADOS AL MANTENIMIENTO Y MEJORAMIENTO DEL ALUMBRADO PÚBLICO DEL MUNICIPIO SANTO DOMINGO ESTE",
-   "monto": 5610500.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$5.6 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-07T15:00:00-04:00",
-   "cierre_texto": "7 de diciembre, 3:00 p.m.",
-   "dias": 3,
-   "subsector": "Materiales y equipos de construcción",
-   "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "INDOCAFE-CCC-CP-2026-0005",
    "institucion": "Instituto Dominicano del Café",
    "descripcion": "Contratratación de servicios para acondicionamiento de se vivero y puesta en funcionamiento.",
@@ -163,6 +148,21 @@
    "cierre_texto": "7 de diciembre, 3:00 p.m.",
    "dias": 3,
    "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CP",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "ASDE-CCC-CP-2026-0021",
+   "institucion": "Ayuntamiento Santo Domingo Este",
+   "descripcion": "CONTRATACIÓN DE UNA EMPRESA O PERSONA FÍSICA PARA LA ADQUISICIÓN DE LUCES Y MATERIALES DESTINADOS AL MANTENIMIENTO Y MEJORAMIENTO DEL ALUMBRADO PÚBLICO DEL MUNICIPIO SANTO DOMINGO ESTE",
+   "monto": 5610500.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$5.6 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-07T15:00:00-04:00",
+   "cierre_texto": "7 de diciembre, 3:00 p.m.",
+   "dias": 3,
+   "subsector": "Materiales y equipos de construcción",
    "modalidad": "CP",
    "url": "javascript:void(0);"
   },
@@ -287,6 +287,21 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "DIE-CCC-LPN-2026-0004",
+   "institucion": "Dirección Infraestructura Escolar",
+   "descripcion": "CONTRATACIÓN DE OBRAS PARA ADECUACIONES, REPARACIONES Y TRABAJOS DE ACABADOS EN CENTROS EDUCATIVOS A NIVEL NACIONAL",
+   "monto": 1900000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.9 mil millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-09T10:00:00-04:00",
+   "cierre_texto": "9 de diciembre, 10:00 a.m.",
+   "dias": 5,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "SNS-CCC-LPN-2026-0022",
    "institucion": "Servicio Nacional de Salud",
    "descripcion": "CONTRATACION DE OBRA PARA EL REMOZAMIENTO DEL HOSPITAL MUNICIPAL JOSE A. COLUMNA, MUNICIIPIO BONAO",
@@ -314,21 +329,6 @@
    "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "DIE-CCC-LPN-2026-0004",
-   "institucion": "Dirección Infraestructura Escolar",
-   "descripcion": "CONTRATACIÓN DE OBRAS PARA ADECUACIONES, REPARACIONES Y TRABAJOS DE ACABADOS EN CENTROS EDUCATIVOS A NIVEL NACIONAL",
-   "monto": 1900000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.9 mil millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-09T10:00:00-04:00",
-   "cierre_texto": "9 de diciembre, 10:00 a.m.",
-   "dias": 5,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
   {
@@ -362,21 +362,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "FEDA-DAF-CM-2026-0058",
-   "institucion": "Fondo Especial para el Desarrollo Agropecuario",
-   "descripcion": "Compra de Pinturas",
-   "monto": 299999.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$299,999",
-   "monto_dudoso": false,
-   "cierre": "2026-12-09T12:00:00-04:00",
-   "cierre_texto": "9 de diciembre, 12:00 p.m.",
-   "dias": 5,
-   "subsector": "Materiales y equipos de construcción",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "HMSA-DAF-CM-2026-0037",
    "institucion": "Hospital Municipal Sigifredo Alba",
    "descripcion": "MANTENIMIENTO Y REPARACION DE AIRE CENTRAL EN LAS AREAS DE LABORATORIO,EMERGENCIA,CIRUGIA Y ADMINISTRACION",
@@ -388,6 +373,21 @@
    "cierre_texto": "9 de diciembre, 12:00 p.m.",
    "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "FEDA-DAF-CM-2026-0058",
+   "institucion": "Fondo Especial para el Desarrollo Agropecuario",
+   "descripcion": "Compra de Pinturas",
+   "monto": 299999.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$299,999",
+   "monto_dudoso": false,
+   "cierre": "2026-12-09T12:00:00-04:00",
+   "cierre_texto": "9 de diciembre, 12:00 p.m.",
+   "dias": 5,
+   "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -452,21 +452,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "Inst. Nac. de Cancer-DAF-CM-2026-0292",
-   "institucion": "Instituto Nacional de Cancer 'Rosa E. Tavares'",
-   "descripcion": "Servicio de remozamiento para habilitacion del area de trasplante de médula ósea",
-   "monto": 1454627.17,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.5 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-09T16:00:00-04:00",
-   "cierre_texto": "9 de diciembre, 4:00 p.m.",
-   "dias": 5,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "ACUARIONACIONAL-DAF-CM-2026-0030",
    "institucion": "Acuario Nacional",
    "descripcion": "CONTRATACION PARA REMOCION, FABRICACION E INSTLACION DE ESTRUCTURA METALICA Y SISTEMA DE TECHO",
@@ -478,6 +463,21 @@
    "cierre_texto": "9 de diciembre, 4:00 p.m.",
    "dias": 5,
    "subsector": "Edificaciones y viviendas",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "Inst. Nac. de Cancer-DAF-CM-2026-0292",
+   "institucion": "Instituto Nacional de Cancer 'Rosa E. Tavares'",
+   "descripcion": "Servicio de remozamiento para habilitacion del area de trasplante de médula ósea",
+   "monto": 1454627.17,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.5 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-09T16:00:00-04:00",
+   "cierre_texto": "9 de diciembre, 4:00 p.m.",
+   "dias": 5,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
