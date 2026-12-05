@@ -2,35 +2,30 @@
  "clave": "turismo",
  "titulo": "Turismo, hotelería y gastronomía",
  "subtitulo": "Hoteles, salones y catering para eventos del Estado, además de infraestructura turística",
- "actualizado": "2026-12-04T06:48:06.110991-04:00",
+ "actualizado": "2026-12-04T20:54:02.170993-04:00",
  "actualizado_texto": "4 de diciembre de 2026",
  "kpis": {
-  "abiertas": 20,
-  "valor_total": 159732832,
-  "valor_texto": "RD$159.7 millones",
-  "cierran_7_dias": 16
+  "abiertas": 29,
+  "valor_total": 410256306,
+  "valor_texto": "RD$410.3 millones",
+  "cierran_7_dias": 24
  },
- "resumen": "El sector turismo, hotelería y gastronomía registra hoy 20 licitaciones abiertas por un valor estimado de RD$159.7 millones, con 16 de ellas cerrando en los próximos siete días. Destacan la contratación de alimentación del Ministerio de la Vivienda por RD$65 millones, con cierre el 7 de enero, y los servicios de producción de eventos del Ministerio de Relaciones Exteriores por RD$40 millones, que cierra el 15 de diciembre. También sobresale el pliego de catering del Ayuntamiento Santo Domingo Este por RD$18 millones, con fecha límite el 20 de enero, mientras que la mayoría de las oportunidades restantes son de menor cuantía y vencen esta misma semana.",
+ "resumen": "El sector turismo, hotelería y gastronomía registra hoy 29 licitaciones abiertas por un valor estimado de RD$410.3 millones, de las cuales 24 cierran en los próximos siete días. Destaca la contratación de alimentación del Ministerio de Deportes, Educación Física y Recreación por RD$241.9 millones con cierre el 22 de enero, seguida por el servicio de alimentación del Ministerio de la Vivienda, Hábitat y Edificaciones por RD$65 millones que cierra el 7 de enero, y la producción de eventos del Ministerio de Relaciones Exteriores por RD$40 millones con cierre el 15 de diciembre. El resto de las oportunidades, en su mayoría de catering, eventos y gestión turística, oscilan entre RD$1 y RD$18 millones, con vencimientos concentrados entre el 7 y el 10 de diciembre.",
  "subsectores": [
   {
    "nombre": "Alimentación, catering y restaurantes",
-   "cantidad": 14
+   "cantidad": 18
   },
   {
    "nombre": "Eventos y actividades",
-   "cantidad": 5
+   "cantidad": 9
   },
   {
    "nombre": "Promoción y gestión turística",
-   "cantidad": 1
+   "cantidad": 2
   }
  ],
  "cierres_por_dia": [
-  {
-   "fecha": "2026-12-04",
-   "cantidad": 2,
-   "valor": 3810000
-  },
   {
    "fecha": "2026-12-07",
    "cantidad": 2,
@@ -48,8 +43,8 @@
   },
   {
    "fecha": "2026-12-10",
-   "cantidad": 1,
-   "valor": 1964700
+   "cantidad": 11,
+   "valor": 14371034
   },
   {
    "fecha": "2026-12-15",
@@ -63,36 +58,6 @@
   }
  ],
  "licitaciones": [
-  {
-   "referencia": "MISPAS-DAF-CM-2026-0220",
-   "institucion": "Ministerio de Salud Pública y Asistencia Social",
-   "descripcion": "Servicios de Catering/Refrigerios, dirigidos a Mipymes,(Compras Verdes)",
-   "monto": 2010000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$2 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-04T09:00:00-04:00",
-   "cierre_texto": "4 de diciembre, 9:00 a.m.",
-   "dias": 0,
-   "subsector": "Alimentación, catering y restaurantes",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "SUPERATE-DAF-CM-2026-0098",
-   "institucion": "Dirección de Desarrollo Social Supérate",
-   "descripcion": "SERVICIO DE REFRIGERIO Y CATERING PARA TALLERES DAR-CE, MAPAS Y LC. DIRIGIDO A MIPYMES.",
-   "monto": 1800000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.8 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-04T09:00:00-04:00",
-   "cierre_texto": "4 de diciembre, 9:00 a.m.",
-   "dias": 0,
-   "subsector": "Alimentación, catering y restaurantes",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
   {
    "referencia": "AMNA-DAF-CM-2026-0026",
    "institucion": "Ayuntamiento Municipal Nagua",
@@ -124,12 +89,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "Inst. Duartiano-DAF-CM-2026-0014",
-   "institucion": "Instituto Duartiano",
-   "descripcion": "SERVICIOS DE BOCADILLOS Y CATERING",
-   "monto": 340000.0,
+   "referencia": "Hosp. Juan Bosch-DAF-CM-2026-0212",
+   "institucion": "Hospital Traumatológico y Quirúrgico del Cibao Central Juan Bosch",
+   "descripcion": "CONTRATACION DE SERVICIO DE ALIMENTACION PARA LA RENDICION DE CUENTAS DEL HRTQPJB CORRESPONDIENTE AL AÑO 2026(800 PERSONAS)",
+   "monto": 910000.0,
    "moneda": "DOP",
-   "monto_texto": "RD$340,000",
+   "monto_texto": "RD$910,000",
    "monto_dudoso": false,
    "cierre": "2026-12-08T12:00:00-04:00",
    "cierre_texto": "8 de diciembre, 12:00 p.m.",
@@ -139,12 +104,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "Hosp. Juan Bosch-DAF-CM-2026-0212",
-   "institucion": "Hospital Traumatológico y Quirúrgico del Cibao Central Juan Bosch",
-   "descripcion": "CONTRATACION DE SERVICIO DE ALIMENTACION PARA LA RENDICION DE CUENTAS DEL HRTQPJB CORRESPONDIENTE AL AÑO 2026(800 PERSONAS)",
-   "monto": 910000.0,
+   "referencia": "Inst. Duartiano-DAF-CM-2026-0014",
+   "institucion": "Instituto Duartiano",
+   "descripcion": "SERVICIOS DE BOCADILLOS Y CATERING",
+   "monto": 340000.0,
    "moneda": "DOP",
-   "monto_texto": "RD$910,000",
+   "monto_texto": "RD$340,000",
    "monto_dudoso": false,
    "cierre": "2026-12-08T12:00:00-04:00",
    "cierre_texto": "8 de diciembre, 12:00 p.m.",
@@ -289,6 +254,96 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "COREPOL-DAF-CM-2026-0012",
+   "institucion": "Comité de Retiro de la Policia Nacional",
+   "descripcion": "SOLICITUD SERVICIO DE CATERING.",
+   "monto": 349881.8,
+   "moneda": "DOP",
+   "monto_texto": "RD$349,882",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T10:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 10:00 a.m.",
+   "dias": 6,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "Ayto. Verón-DAF-CM-2026-0091",
+   "institucion": "Ayuntamiento Distrito Municipal Turístico Verón Punta Cana",
+   "descripcion": "CONTRATACIÓN DE SERVICIOS PARA EL ENCENDIDO NAVIDEÑO 2026 DEL DISTRITO MUNICIPAL TURÍSTICO VERÓN PUNTA CANA",
+   "monto": 593800.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$593,800",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T11:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 11:00 a.m.",
+   "dias": 6,
+   "subsector": "Eventos y actividades",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "DIDA-DAF-CM-2026-0041",
+   "institucion": "Dirección de Información y Defensa Afiliados Seguridad Social",
+   "descripcion": "“CONTRATACION DE EMPRESA PARA EL MONTAJE Y DESMONTAJE DE EVENTO CONMEMORATIVO DEL 25.º ANIVERSARIO DE LA DIDA QUE INCLUYE CAMINA FAMILIAR 5K”",
+   "monto": 2000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T12:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 12:00 p.m.",
+   "dias": 6,
+   "subsector": "Eventos y actividades",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MINJUS-DAF-CM-2026-0051",
+   "institucion": "Ministerio de Justicia",
+   "descripcion": "Servicio de catering para el cierre de gestión",
+   "monto": 2006800.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T12:05:00-04:00",
+   "cierre_texto": "10 de diciembre, 12:05 p.m.",
+   "dias": 6,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MISPAS-DAF-CM-2026-0230",
+   "institucion": "Ministerio de Salud Pública y Asistencia Social",
+   "descripcion": "Servicios de Catering/Refrigerios, dirigidos a Mipymes,(Compras Verdes)",
+   "monto": 600000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$600,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T12:30:00-04:00",
+   "cierre_texto": "10 de diciembre, 12:30 p.m.",
+   "dias": 6,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "JARDIN BOTANICO-DAF-CM-2026-0036",
+   "institucion": "Jardín Botánico Nacional",
+   "descripcion": "Contratación de servicios técnicos profesionales para la administración y gestión de la plataforma digital del JBN.",
+   "monto": 2010830.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T12:40:00-04:00",
+   "cierre_texto": "10 de diciembre, 12:40 p.m.",
+   "dias": 6,
+   "subsector": "Promoción y gestión turística",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "ADN-DAF-CM-2026-0159",
    "institucion": "Ayuntamiento del Distrito Nacional (ADN)",
    "descripcion": "SERVICIO DE REFRIGERIOS PARA PERSONAL DE APOYO VIVE TU PARQUE EN NAVIDAD DIRIGIDO A MIPYMES",
@@ -300,6 +355,66 @@
    "cierre_texto": "10 de diciembre, 1:00 p.m.",
    "dias": 6,
    "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MINERD-DAF-CM-2026-0488",
+   "institucion": "Ministerio de Educación",
+   "descripcion": "Contratación de servicios de alimentación para la Dirección de Policía Escolar, dirigido a MiPymes.",
+   "monto": 1300000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.3 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T16:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 4:00 p.m.",
+   "dias": 6,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "SRSV-DAF-CM-2026-0063",
+   "institucion": "Servicio Regional de Salud Valdesia",
+   "descripcion": "compra de almuerzo para socializacion de empleados del pacc 2027",
+   "monto": 673190.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$673,190",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T16:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 4:00 p.m.",
+   "dias": 6,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MINERD-DAF-CM-2026-0513",
+   "institucion": "Ministerio de Educación",
+   "descripcion": "Contratación de los servicios de alimentación y montaje para actividades de fortalecimiento de la calidad educativa y talleres de producción dirigidos a las MiPymes",
+   "monto": 866668.7,
+   "moneda": "DOP",
+   "monto_texto": "RD$866,669",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T17:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 5:00 p.m.",
+   "dias": 6,
+   "subsector": "Eventos y actividades",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "UNADE-DAF-CM-2026-0026",
+   "institucion": "Universidad Nacional para la Defensa",
+   "descripcion": "Servicio de montaje de ceremonia de Graduación Ordinaria Conjunta XXII de esta Universidad Nacional para la Defensa (UNADE) para 2050 personas.",
+   "monto": 2005164.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T17:20:00-04:00",
+   "cierre_texto": "10 de diciembre, 5:20 p.m.",
+   "dias": 6,
+   "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -362,14 +477,29 @@
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MIDEREC-CCC-LPN-2026-0010",
+   "institucion": "Ministerio de Deportes, Educación Física y Recreación",
+   "descripcion": "Contratación de los Servicios de Alimentación para los Deportistas del Ministerio de Deportes y Recreación (MIDEREC), correspondientes a los años 2027-2028, dirigida a MIPYMES Mujer",
+   "monto": 241927140.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$241.9 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-22T11:00:00-04:00",
+   "cierre_texto": "22 de enero, 11:00 a.m.",
+   "dias": 49,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
   }
  ],
  "mercado": {
   "desde": "enero de 2026",
   "total": {
-   "cantidad": 1698,
-   "valor": 5291263308,
-   "valor_texto": "RD$5.3 mil millones"
+   "cantidad": 1709,
+   "valor": 5545596783,
+   "valor_texto": "RD$5.5 mil millones"
   },
   "meses": [
    {
@@ -452,16 +582,16 @@
    {
     "mes": "2026-12",
     "etiqueta": "Dic",
-    "cantidad": 14,
-    "valor": 44422832,
-    "valor_texto": "RD$44.4 millones"
+    "cantidad": 25,
+    "valor": 298756306,
+    "valor_texto": "RD$298.8 millones"
    }
   ],
   "instituciones": [
    {
     "nombre": "Ministerio de Educación",
-    "cantidad": 287,
-    "valor": 1631949049,
+    "cantidad": 289,
+    "valor": 1634115718,
     "valor_texto": "RD$1.6 mil millones"
    },
    {
@@ -484,9 +614,9 @@
    },
    {
     "nombre": "Ministerio de Salud Pública y Asistencia Social",
-    "cantidad": 31,
-    "valor": 61297249,
-    "valor_texto": "RD$61.3 millones"
+    "cantidad": 32,
+    "valor": 61897249,
+    "valor_texto": "RD$61.9 millones"
    },
    {
     "nombre": "Direccion General de Proyectos Estrategicos y Especiales de la Presidencia de la Republica (PROPEEP)",
@@ -522,15 +652,15 @@
   "subsectores": [
    {
     "nombre": "Eventos y actividades",
-    "cantidad": 775,
-    "valor": 1886127236,
+    "cantidad": 779,
+    "valor": 1891592869,
     "valor_texto": "RD$1.9 mil millones"
    },
    {
     "nombre": "Alimentación, catering y restaurantes",
-    "cantidad": 700,
-    "valor": 2214177992,
-    "valor_texto": "RD$2.2 mil millones"
+    "cantidad": 706,
+    "valor": 2461035004,
+    "valor_texto": "RD$2.5 mil millones"
    },
    {
     "nombre": "Alojamiento y hospedaje",
@@ -540,9 +670,9 @@
    },
    {
     "nombre": "Promoción y gestión turística",
-    "cantidad": 24,
-    "valor": 157214215,
-    "valor_texto": "RD$157.2 millones"
+    "cantidad": 25,
+    "valor": 159225045,
+    "valor_texto": "RD$159.2 millones"
    },
    {
     "nombre": "Infraestructura y servicios turísticos",
@@ -555,7 +685,7 @@
    "mediana": 6,
    "p25": 5,
    "p75": 7,
-   "muestras": 1698
+   "muestras": 1709
   }
  }
 }

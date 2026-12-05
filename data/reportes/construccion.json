@@ -2,27 +2,27 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2026-12-04T06:48:01.540767-04:00",
+ "actualizado": "2026-12-04T20:53:58.187738-04:00",
  "actualizado_texto": "4 de diciembre de 2026",
  "kpis": {
-  "abiertas": 47,
-  "valor_total": 6159692520,
+  "abiertas": 62,
+  "valor_total": 6217821118,
   "valor_texto": "RD$6.2 mil millones",
-  "cierran_7_dias": 31
+  "cierran_7_dias": 44
  },
- "resumen": "Hoy el sector construcción tiene 47 licitaciones abiertas por un valor estimado de RD$6.2 mil millones, con 31 de ellas cerrando en los próximos 7 días. Entre las oportunidades de mayor peso destaca la contratación de la Dirección de Infraestructura Escolar para adecuaciones y reparaciones en centros educativos a nivel nacional, valorada en RD$1.9 mil millones y que cierra el 9 de diciembre, además de las obras de recolección de aguas residuales de la Av. Jacobo Majluta de CAASD, por RD$600 millones, y la construcción del Hospital Materno Infantil La Vega del Servicio Nacional de Salud, por RD$486.4 millones. Con casi dos tercios de los procesos venciendo esta semana y la próxima, las empresas interesadas deben priorizar la revisión de pliegos y la preparación de documentación sin demora.",
+ "resumen": "Hoy el sector Construcción registra 62 licitaciones abiertas por un valor estimado de RD$6.2 mil millones, con la Dirección de Infraestructura Escolar liderando el monto con RD$1.9 mil millones para adecuaciones en centros educativos a nivel nacional, seguida por la CAASD con RD$600 millones para obras de recolección de aguas residuales en la Av. Jacobo Majluta y el INAPA con RD$490.5 millones para la nueva obra de toma en Bonao. De las 62 oportunidades activas, 44 cierran en los próximos siete días, por lo que recomendamos priorizar la revisión de pliegos de inmediato. Entre los cierres más cercanos destacan el hospital José A. Columna en Bonao y las adecuaciones escolares a nivel nacional, ambos con fecha límite el 9 de diciembre.",
  "subsectores": [
   {
    "nombre": "Rehabilitación y mantenimiento de edificaciones",
-   "cantidad": 20
+   "cantidad": 29
   },
   {
    "nombre": "Obras civiles e infraestructura",
-   "cantidad": 15
+   "cantidad": 20
   },
   {
    "nombre": "Materiales y equipos de construcción",
-   "cantidad": 8
+   "cantidad": 9
   },
   {
    "nombre": "Diseño, supervisión y estudios técnicos",
@@ -34,11 +34,6 @@
   }
  ],
  "cierres_por_dia": [
-  {
-   "fecha": "2026-12-04",
-   "cantidad": 1,
-   "valor": 500000
-  },
   {
    "fecha": "2026-12-07",
    "cantidad": 7,
@@ -56,13 +51,13 @@
   },
   {
    "fecha": "2026-12-10",
-   "cantidad": 3,
-   "valor": 9399720
+   "cantidad": 15,
+   "valor": 23551116
   },
   {
    "fecha": "2026-12-11",
-   "cantidad": 1,
-   "valor": 140800000
+   "cantidad": 3,
+   "valor": 147275884
   },
   {
    "fecha": "2026-12-14",
@@ -73,6 +68,11 @@
    "fecha": "2026-12-15",
    "cantidad": 2,
    "valor": 56086994
+  },
+  {
+   "fecha": "2026-12-16",
+   "cantidad": 1,
+   "valor": 1699200
   },
   {
    "fecha": "2026-12-17",
@@ -86,8 +86,8 @@
   },
   {
    "fecha": "2026-12-21",
-   "cantidad": 1,
-   "valor": 55000000
+   "cantidad": 2,
+   "valor": 91302119
   },
   {
    "fecha": "2026-12-28",
@@ -106,21 +106,6 @@
   }
  ],
  "licitaciones": [
-  {
-   "referencia": "INFOTEP-DAF-CM-2026-0148",
-   "institucion": "Instituto Nacional de formación Técnico Profesional",
-   "descripcion": "“Adquisición de brazos electrónicos para uso en puertas de entrada y salida vehicular de la Dirección Regional Cibao Norte”",
-   "monto": 500000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$500,000",
-   "monto_dudoso": false,
-   "cierre": "2026-12-04T12:00:00-04:00",
-   "cierre_texto": "4 de diciembre, 12:00 p.m.",
-   "dias": 0,
-   "subsector": "Materiales y equipos de construcción",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
   {
    "referencia": "MIDE-CCC-CP-2026-0063",
    "institucion": "Ministerio de Defensa",
@@ -152,21 +137,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INDOCAFE-CCC-CP-2026-0005",
-   "institucion": "Instituto Dominicano del Café",
-   "descripcion": "Contratratación de servicios para acondicionamiento de se vivero y puesta en funcionamiento.",
-   "monto": 4582755.39,
-   "moneda": "DOP",
-   "monto_texto": "RD$4.6 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-07T15:00:00-04:00",
-   "cierre_texto": "7 de diciembre, 3:00 p.m.",
-   "dias": 3,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "ASDE-CCC-CP-2026-0021",
    "institucion": "Ayuntamiento Santo Domingo Este",
    "descripcion": "CONTRATACIÓN DE UNA EMPRESA O PERSONA FÍSICA PARA LA ADQUISICIÓN DE LUCES Y MATERIALES DESTINADOS AL MANTENIMIENTO Y MEJORAMIENTO DEL ALUMBRADO PÚBLICO DEL MUNICIPIO SANTO DOMINGO ESTE",
@@ -178,6 +148,21 @@
    "cierre_texto": "7 de diciembre, 3:00 p.m.",
    "dias": 3,
    "subsector": "Materiales y equipos de construcción",
+   "modalidad": "CP",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDOCAFE-CCC-CP-2026-0005",
+   "institucion": "Instituto Dominicano del Café",
+   "descripcion": "Contratratación de servicios para acondicionamiento de se vivero y puesta en funcionamiento.",
+   "monto": 4582755.39,
+   "moneda": "DOP",
+   "monto_texto": "RD$4.6 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-07T15:00:00-04:00",
+   "cierre_texto": "7 de diciembre, 3:00 p.m.",
+   "dias": 3,
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "CP",
    "url": "javascript:void(0);"
   },
@@ -302,21 +287,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "DIE-CCC-LPN-2026-0004",
-   "institucion": "Dirección Infraestructura Escolar",
-   "descripcion": "CONTRATACIÓN DE OBRAS PARA ADECUACIONES, REPARACIONES Y TRABAJOS DE ACABADOS EN CENTROS EDUCATIVOS A NIVEL NACIONAL",
-   "monto": 1900000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.9 mil millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-09T10:00:00-04:00",
-   "cierre_texto": "9 de diciembre, 10:00 a.m.",
-   "dias": 5,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "SNS-CCC-LPN-2026-0022",
    "institucion": "Servicio Nacional de Salud",
    "descripcion": "CONTRATACION DE OBRA PARA EL REMOZAMIENTO DEL HOSPITAL MUNICIPAL JOSE A. COLUMNA, MUNICIIPIO BONAO",
@@ -344,6 +314,21 @@
    "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "DIE-CCC-LPN-2026-0004",
+   "institucion": "Dirección Infraestructura Escolar",
+   "descripcion": "CONTRATACIÓN DE OBRAS PARA ADECUACIONES, REPARACIONES Y TRABAJOS DE ACABADOS EN CENTROS EDUCATIVOS A NIVEL NACIONAL",
+   "monto": 1900000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.9 mil millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-09T10:00:00-04:00",
+   "cierre_texto": "9 de diciembre, 10:00 a.m.",
+   "dias": 5,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
   {
@@ -467,21 +452,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "ACUARIONACIONAL-DAF-CM-2026-0030",
-   "institucion": "Acuario Nacional",
-   "descripcion": "CONTRATACION PARA REMOCION, FABRICACION E INSTLACION DE ESTRUCTURA METALICA Y SISTEMA DE TECHO",
-   "monto": 14000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$14 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-09T16:00:00-04:00",
-   "cierre_texto": "9 de diciembre, 4:00 p.m.",
-   "dias": 5,
-   "subsector": "Edificaciones y viviendas",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "Inst. Nac. de Cancer-DAF-CM-2026-0292",
    "institucion": "Instituto Nacional de Cancer 'Rosa E. Tavares'",
    "descripcion": "Servicio de remozamiento para habilitacion del area de trasplante de médula ósea",
@@ -497,6 +467,21 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "ACUARIONACIONAL-DAF-CM-2026-0030",
+   "institucion": "Acuario Nacional",
+   "descripcion": "CONTRATACION PARA REMOCION, FABRICACION E INSTLACION DE ESTRUCTURA METALICA Y SISTEMA DE TECHO",
+   "monto": 14000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$14 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-09T16:00:00-04:00",
+   "cierre_texto": "9 de diciembre, 4:00 p.m.",
+   "dias": 5,
+   "subsector": "Edificaciones y viviendas",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "DIGEV-DAF-CM-2026-0060",
    "institucion": "Dirección General de Escuelas Vocacionales de las FFAA",
    "descripcion": "REMOZAMIENTO DE TECHOS MEDIANTE LA APLICACIÓN DE FINO DE CEMENTO EN LAS INSTALACIONES DE LA DIGEV.",
@@ -507,6 +492,36 @@
    "cierre": "2026-12-09T16:15:00-04:00",
    "cierre_texto": "9 de diciembre, 4:15 p.m.",
    "dias": 5,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "SUPERATE-DAF-CM-2026-0117",
+   "institucion": "Dirección de Desarrollo Social Supérate",
+   "descripcion": "CONTRATACIÓN DE SERVICIO PARA LA READECUACIÓN DE LOS BAÑOS UBICADOS EN EL SEXTO NIVEL DEL EDIFICIO SAN RAFAEL, SEDE DE LA DIRECCIÓN DE DESARROLLO SOCIAL SUPÉRATE.",
+   "monto": 1766866.28,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.8 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T10:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 10:00 a.m.",
+   "dias": 6,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "HOSPNEYARIAS-DAF-CM-2026-0480",
+   "institucion": "Hospital Traumatológico Dr. Ney Arias Lora",
+   "descripcion": "REMOZAMIENTO DE QUIROFANOS DE EMERGENCIA",
+   "monto": 1187152.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T10:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 10:00 a.m.",
+   "dias": 6,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -542,6 +557,51 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "TESORERIA NACIONAL-DAF-CM-2026-0055",
+   "institucion": "Tesorería Nacional",
+   "descripcion": "CONTRATACIÓN PARA LA REPARACIÓN Y REFORZAMIENTO ESTRUCTURAL DE LA COLUMNA UBICADA EN EL MURO SUR DEL ÁREA DE BÓVEDA DE LA TESORERÍA NACIONAL.",
+   "monto": 1000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T11:25:00-04:00",
+   "cierre_texto": "10 de diciembre, 11:25 a.m.",
+   "dias": 6,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "RDGP-DAF-CM-2026-0039",
+   "institucion": "1er. Regimiento Dominicano Guardia Presidencial, ERD.",
+   "descripcion": "CONTRATACION DE UNA COMPAÑIA PARA EL SERVICIO DE REMOZAMIENTO GENERAL A TODO COSTO DEL SALON DE ACTOS Y BAÑOS DEL SEXTO PISO GP.",
+   "monto": 2000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T13:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 1:00 p.m.",
+   "dias": 6,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "AMBC-DAF-CM-2026-0029",
+   "institucion": "Ayuntamiento Municipal de Boca Chica",
+   "descripcion": "COSNTRUCCION DE ACERAS Y CONTENES EN LOS TANQUECITOS DETRAS DE LA BOBINA",
+   "monto": 2522581.61,
+   "moneda": "DOP",
+   "monto_texto": "RD$2.5 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T13:15:00-04:00",
+   "cierre_texto": "10 de diciembre, 1:15 p.m.",
+   "dias": 6,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "MEM-DAF-CM-2026-0153",
    "institucion": "Ministerio de Energía y Minas",
    "descripcion": "Adecuación de áreas para oficinas del Laboratorio Secundario de Calibraciones Dosimétricas, (LSCD)",
@@ -553,6 +613,111 @@
    "cierre_texto": "10 de diciembre, 2:00 p.m.",
    "dias": 6,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "DGII-DAF-CM-2026-0139",
+   "institucion": "Dirección General Impuestos Internos",
+   "descripcion": "Servicio de reparación de unidad acondicionadora de aire de la sede central",
+   "monto": 551861.74,
+   "moneda": "DOP",
+   "monto_texto": "RD$551,862",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T14:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 2:00 p.m.",
+   "dias": 6,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "Ayto. Verón-DAF-CM-2026-0093",
+   "institucion": "Ayuntamiento Distrito Municipal Turístico Verón Punta Cana",
+   "descripcion": "Contratación de servicios, para la remodelación del Parque de La Ceiba del Salado, incluye reparación de bancos , contenes y pisos , pintura de pisos , colocar luminarias, pintar glorieta y siembra",
+   "monto": 628000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$628,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T14:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 2:00 p.m.",
+   "dias": 6,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "SIV-DAF-CM-2026-0061",
+   "institucion": "Superintendencia de Valores",
+   "descripcion": "Contratación de suministro e instalación de sistema de tratamiento de agua para la Superintendencia del Mercado de Valores",
+   "monto": 500000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$500,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T15:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 3:00 p.m.",
+   "dias": 6,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "SIV-DAF-CM-2026-0060",
+   "institucion": "Superintendencia de Valores",
+   "descripcion": "Contratación de Servicio de Renovación de Superficies en la Sede II y aplicación de pintura en parqueos de la Superintendencia del Mercado de Valores de la República Dominicana (SIMV).",
+   "monto": 780000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$780,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T15:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 3:00 p.m.",
+   "dias": 6,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "UASD-DAF-CM-2026-0073",
+   "institucion": "Universidad Autonoma de Santo Domingo",
+   "descripcion": "Adquisición de Counters del Lobby Central de la Torre Administrativa Sede Central.",
+   "monto": 725000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$725,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T15:30:00-04:00",
+   "cierre_texto": "10 de diciembre, 3:30 p.m.",
+   "dias": 6,
+   "subsector": "Materiales y equipos de construcción",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDRHI-DAF-CM-2026-0130",
+   "institucion": "Instituto Nacional de Recursos Hidráulicos",
+   "descripcion": "SERVICIO DE ACONDICIONAMENTO DE PINTURA Y TERMINACION EN VERJAS PERIMETRAL ( MUROS Y HERRAJES) EN EL EDIFICIO I DE LA INSTITICION",
+   "monto": 1960000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T16:50:00-04:00",
+   "cierre_texto": "10 de diciembre, 4:50 p.m.",
+   "dias": 6,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "ERD-DAF-CM-2026-0139",
+   "institucion": "Ejército de República Dominicana",
+   "descripcion": "ADQUISICIÓN E INSTALACION DE TANQUE DE COMBUSTIBLE, que será instalado en el 6to. Batallón de Cazadores, Constanza.",
+   "monto": 529933.7,
+   "moneda": "DOP",
+   "monto_texto": "RD$529,934",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T17:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 5:00 p.m.",
+   "dias": 6,
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -569,6 +734,36 @@
    "dias": 7,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CP",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDRHI-DAF-CM-2026-0128",
+   "institucion": "Instituto Nacional de Recursos Hidráulicos",
+   "descripcion": "Rehabilitación de obra de toma Canal Rebozo, Municipio El Llano, Elías Piña, D/R: Valle de San Juan, D/R Elías Piña",
+   "monto": 4621944.17,
+   "moneda": "DOP",
+   "monto_texto": "RD$4.6 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-11T11:00:00-04:00",
+   "cierre_texto": "11 de diciembre, 11:00 a.m.",
+   "dias": 7,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "UASD-DAF-CM-2026-0060",
+   "institucion": "Universidad Autonoma de Santo Domingo",
+   "descripcion": "Adquisición de Materiales Eléctricos. (Dirigido a MiPymes).",
+   "monto": 1853940.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.9 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-11T15:00:00-04:00",
+   "cierre_texto": "11 de diciembre, 3:00 p.m.",
+   "dias": 7,
+   "subsector": "Materiales y equipos de construcción",
+   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -617,6 +812,21 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "MICM-DAF-CM-2026-0124",
+   "institucion": "Ministerio de Industria, Comercio y Mipymes",
+   "descripcion": "Contratación de mantenimientos preventivos, correctivos, predictivos y de emergencia para el sistema hidrosanitario de esta torre MICM - Compras Verdes- Exclusivo para MiPymes.",
+   "monto": 1699200.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.7 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-16T10:00:00-04:00",
+   "cierre_texto": "16 de diciembre, 10:00 a.m.",
+   "dias": 12,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "AGRICULTURA-CCC-CP-2026-0034",
    "institucion": "Ministerio de Agricultura",
    "descripcion": "SUMINISTRO, INSTALACIÓN Y PUESTA EN OPERACIÓN DE UN SISTEMA DE BOMBEO PARA RIEGO PARA LA ESTACIÓN EXPERIMENTAL BIO-ARROZ PALO VERDE, MONTECRISTI, DE LA DIRECCIÓN DEL ARROZ (BIO-ARROZ)",
@@ -642,6 +852,21 @@
    "cierre": "2026-12-18T12:00:00-04:00",
    "cierre_texto": "18 de diciembre, 12:00 p.m.",
    "dias": 14,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "EDEESTE-CCC-LPN-2026-0026",
+   "institucion": "Empresa Distribuidora de Electricidad del Este, S.A.",
+   "descripcion": "Contratación de Obras de Rehabilitación de Redes de Distribución Eléctrica y Normalización de Suministros en los Circuitos INVI01, VIME03 e HI3804B, financiado por la Corporación Andina de Fomento (CA",
+   "monto": 36302118.95,
+   "moneda": "DOP",
+   "monto_texto": "RD$36.3 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-21T12:00:00-04:00",
+   "cierre_texto": "21 de diciembre, 12:00 p.m.",
+   "dias": 17,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -815,8 +1040,8 @@
  "mercado": {
   "desde": "enero de 2026",
   "total": {
-   "cantidad": 2999,
-   "valor": 102363240672,
+   "cantidad": 3014,
+   "valor": 102385567152,
    "valor_texto": "RD$102.4 mil millones"
   },
   "meses": [
@@ -900,9 +1125,9 @@
    {
     "mes": "2026-12",
     "etiqueta": "Dic",
-    "cantidad": 20,
-    "valor": 643786097,
-    "valor_texto": "RD$643.8 millones"
+    "cantidad": 35,
+    "valor": 666112576,
+    "valor_texto": "RD$666.1 millones"
    }
   ],
   "instituciones": [
@@ -955,35 +1180,35 @@
     "valor_texto": "RD$1.3 mil millones"
    },
    {
+    "nombre": "Instituto Nacional de Recursos Hidráulicos",
+    "cantidad": 37,
+    "valor": 137622922,
+    "valor_texto": "RD$137.6 millones"
+   },
+   {
     "nombre": "Dirección Infraestructura Escolar",
     "cantidad": 36,
     "valor": 5897762316,
     "valor_texto": "RD$5.9 mil millones"
-   },
-   {
-    "nombre": "Corporación de Acueducto y Alcantarillado de Santiago",
-    "cantidad": 35,
-    "valor": 5494165844,
-    "valor_texto": "RD$5.5 mil millones"
    }
   ],
   "subsectores": [
    {
     "nombre": "Rehabilitación y mantenimiento de edificaciones",
-    "cantidad": 1266,
-    "valor": 19712229334,
+    "cantidad": 1275,
+    "valor": 19723674414,
     "valor_texto": "RD$19.7 mil millones"
    },
    {
     "nombre": "Obras civiles e infraestructura",
-    "cantidad": 842,
-    "valor": 67365825290,
+    "cantidad": 846,
+    "valor": 67374127749,
     "valor_texto": "RD$67.4 mil millones"
    },
    {
     "nombre": "Materiales y equipos de construcción",
-    "cantidad": 683,
-    "valor": 3350970634,
+    "cantidad": 685,
+    "valor": 3353549574,
     "valor_texto": "RD$3.4 mil millones"
    },
    {
@@ -1001,9 +1226,9 @@
   ],
   "plazo": {
    "mediana": 6,
-   "p25": 5,
+   "p25": 6,
    "p75": 8,
-   "muestras": 2999
+   "muestras": 3014
   }
  }
 }
