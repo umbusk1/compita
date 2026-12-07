@@ -5,11 +5,18 @@ El robot diario guarda cada licitación solo el día en que se publica. Si despu
 la entidad modifica el cronograma (prórroga, enmienda) o la cancela, Compita
 se quedaba con la fecha vieja.
 
-Este script revisa en el portal SECP SOLO las licitaciones que algún cliente
-tiene en su tablero y que siguen vigentes (o cerraron hace poco), y:
+Este script revisa en el portal SECP:
+  A. Primero, las licitaciones que algún cliente tiene en su tablero y que siguen
+     vigentes (o cerraron hace poco).
+  B. Después (dic 2026), TODAS las demás licitaciones competitivas abiertas que
+     cierran en los próximos días (por defecto 10), con las licitaciones públicas
+     (LPN, LPI, LPA) al frente de la fila y luego CP/SO/SI y al final las CM.
+     Con un límite de cantidad y de tiempo para no pasar los 40 minutos de GitHub.
+Y en ambos casos:
   1. Actualiza la fecha de cierre y el estado en `licitaciones` y `resultados`.
-  2. Avisa por correo a cada empresa afectada cuando cambia una fecha de cierre
-     o una licitación se cancela o suspende.
+  2. Anota en `licitaciones.verificado_en` la última vez que se confirmó en el portal.
+  3. Avisa por correo a cada empresa afectada (solo si la licitación está en su
+     tablero) cuando cambia una fecha de cierre o una licitación se cancela o suspende.
 
 Se ejecuta desde GitHub Actions (.github/workflows/actualizar-vigentes.yml).
 """
@@ -32,7 +39,17 @@ ZONA_RD = ZoneInfo('America/Santo_Domingo')
 
 # Estados del portal que significan que la licitación ya no admite ofertas
 ESTADOS_CANCELADA = {'Canceled', 'Proceso cancelado', 'Suspended', 'Suspendido'}
-MAX_LICITACIONES = 250
+# Estados que ya no admiten ofertas por otra razón (no vale la pena revisarlas)
+ESTADOS_CERRADOS = ['Awarded', 'NonAwarded', 'Proceso desierto', 'Proceso adjudicado y celebrado',
+                    'Canceled', 'Proceso cancelado', 'Suspended', 'Suspendido']
+MAX_LICITACIONES = 250          # tableros de clientes (igual que antes)
+
+# --- Revisión de las demás abiertas (dic 2026) ---
+MODALIDADES_COMPETITIVAS = ('CM', 'CP', 'LPN', 'LPI', 'LPA', 'SI', 'SO')
+DIAS_ADELANTE = int(os.getenv('DIAS_ADELANTE', '10'))        # cierran en los próximos N días
+MAX_EXTRAS = int(os.getenv('MAX_EXTRAS', '400'))             # tope de licitaciones extra por corrida
+TIEMPO_MAX_SEG = int(os.getenv('TIEMPO_MAX_SEG', str(30 * 60)))  # no empezar extras pasados 30 min
+REGEX_MODALIDAD = r"-([A-Z]+)-[0-9]{4}-[0-9]+\s*$"
 
 
 def convertir_fecha(texto):
@@ -83,6 +100,67 @@ def licitaciones_a_revisar(cur):
         LIMIT %s
     """, (MAX_LICITACIONES,))
     return cur.fetchall()
+
+
+def asegurar_columna_verificado():
+    """Crea (una sola vez) la columna `verificado_en`: cuándo se confirmó por última vez la
+    licitación en el portal. Si la base no lo permite, el robot sigue sin esa columna."""
+    try:
+        conn = conectar()
+        cur = conn.cursor()
+        cur.execute("ALTER TABLE licitaciones ADD COLUMN IF NOT EXISTS verificado_en TIMESTAMPTZ")
+        conn.commit()
+        cur.close()
+        conn.close()
+        return True
+    except Exception as e:
+        print(f'   ⚠️  No se pudo preparar la columna verificado_en ({e}); se sigue sin ella')
+        return False
+
+
+def marcar_verificadas(ids):
+    """Anota que estas licitaciones se confirmaron ahora en el portal (no toca actualizado_en)."""
+    if not ids:
+        return
+    try:
+        conn = conectar()
+        cur = conn.cursor()
+        cur.execute("UPDATE licitaciones SET verificado_en = NOW() WHERE id = ANY(%s)", (list(ids),))
+        conn.commit()
+        cur.close()
+        conn.close()
+    except Exception as e:
+        print(f'   ⚠️  No se pudo anotar verificado_en ({e})')
+
+
+def licitaciones_abiertas_proximas(cur, ya_incluidas):
+    """Las demás licitaciones competitivas abiertas que cierran en los próximos DIAS_ADELANTE días
+    (y las que cerraron ayer, por si el portal las prorrogó). Orden: primero LPN, LPI y LPA
+    (las grandes); luego CP, SO y SI; al final las CM. Dentro de cada grupo, las que cierran antes."""
+    cur.execute(f"""
+        SELECT l.id, l.referencia, l.fecha_presentacion, l.estado
+        FROM licitaciones l
+        WHERE l.fecha_presentacion >= NOW() - INTERVAL '1 day'
+          AND l.fecha_presentacion <  NOW() + %s * INTERVAL '1 day'
+          AND COALESCE(l.estado, '') <> ALL(%s)
+          AND substring(upper(l.referencia) from %s) = ANY(%s)
+        ORDER BY CASE substring(upper(l.referencia) from %s)
+                   WHEN 'LPN' THEN 0 WHEN 'LPI' THEN 0 WHEN 'LPA' THEN 0
+                   WHEN 'CP' THEN 1 WHEN 'SO' THEN 1 WHEN 'SI' THEN 1
+                   ELSE 2 END,
+                 l.fecha_presentacion ASC
+        LIMIT %s
+    """, (DIAS_ADELANTE, ESTADOS_CERRADOS, REGEX_MODALIDAD, list(MODALIDADES_COMPETITIVAS),
+          REGEX_MODALIDAD, MAX_EXTRAS + len(ya_incluidas)))
+    filas = [f for f in cur.fetchall() if f[0] not in ya_incluidas]
+    return filas[:MAX_EXTRAS]
+
+
+def modalidad_de(referencia):
+    """Devuelve LPN, CM, CP... a partir de la referencia (por ejemplo MINERD-CCC-LPN-2026-0012)."""
+    import re
+    m = re.search(REGEX_MODALIDAD, (referencia or '').upper())
+    return m.group(1) if m else '?'
 
 
 def buscar_en_portal(page, referencia):
@@ -176,25 +254,44 @@ def abrir_portal(page, intentos=3, pausa=60):
 
 def main():
     print('🔄 COMPITA - Actualizar licitaciones vigentes')
+    inicio = time.monotonic()
+    hay_verificado = asegurar_columna_verificado()
     # La conexión a la base de datos se usa y se cierra enseguida: mientras el robot
     # espera al portal (varios minutos) una conexión abierta se corta sola.
     conn = conectar()
     cur = conn.cursor()
-    pendientes = licitaciones_a_revisar(cur)
+    tablero = licitaciones_a_revisar(cur)
+    try:
+        extras = licitaciones_abiertas_proximas(cur, {t[0] for t in tablero})
+    except Exception as e:
+        # Si la consulta extra falla, el robot sigue haciendo lo de siempre
+        print(f'   ⚠️  No se pudo armar la lista de abiertas próximas ({e}); solo se revisan los tableros')
+        extras = []
     cur.close()
     conn.close()
-    print(f'📋 Licitaciones a revisar: {len(pendientes)}')
+    por_modalidad = {}
+    for e in extras:
+        m = modalidad_de(e[1])
+        por_modalidad[m] = por_modalidad.get(m, 0) + 1
+    print(f'📋 Licitaciones de tableros a revisar: {len(tablero)}')
+    print(f'📋 Otras abiertas que cierran en {DIAS_ADELANTE} días: {len(extras)} {por_modalidad}')
+    pendientes = [(*t, False) for t in tablero] + [(*e, True) for e in extras]
     if not pendientes:
         return
 
     cambios, revisadas, no_encontradas = [], 0, 0
+    verificadas, extras_revisadas, extras_omitidas = [], 0, 0
+    cambios_extra = []  # cambios en licitaciones que nadie tiene en su tablero (solo para el registro)
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         page = browser.new_page()
         page.set_default_timeout(30000)
         abrir_portal(page)
 
-        for lic_id, referencia, fecha_vieja, estado_viejo in pendientes:
+        for lic_id, referencia, fecha_vieja, estado_viejo, es_extra in pendientes:
+            if es_extra and time.monotonic() - inicio > TIEMPO_MAX_SEG:
+                extras_omitidas += 1  # se acabó el tiempo; las que faltan van en la próxima corrida
+                continue
             try:
                 encontrado = buscar_en_portal(page, referencia)
             except Exception as e:
@@ -209,7 +306,13 @@ def main():
                 no_encontradas += 1
                 continue
             revisadas += 1
+            if es_extra:
+                extras_revisadas += 1
             fecha_nueva, estado_nuevo = encontrado
+            verificadas.append(lic_id)
+            if hay_verificado and len(verificadas) >= 50:
+                marcar_verificadas(verificadas)
+                verificadas = []
 
             cambio_fecha = bool(fecha_nueva and fecha_vieja and fecha_nueva != fecha_vieja)
             cambio_estado = bool(estado_nuevo and estado_nuevo != estado_viejo)
@@ -223,7 +326,7 @@ def main():
                 continue
 
             cancelada = estado_nuevo in ESTADOS_CANCELADA and estado_viejo not in ESTADOS_CANCELADA
-            print(f"   ✏️  {referencia}: "
+            print(f"   ✏️  {referencia}{' (fuera de tableros)' if es_extra else ''}: "
                   + (f"cierre {fecha_vieja} → {fecha_nueva} " if cambio_fecha else '')
                   + (f"estado {estado_viejo} → {estado_nuevo}" if cambio_estado else ''))
             # Solo se avisa de lo que todavía importa: cierres que aún no pasan
@@ -231,17 +334,24 @@ def main():
             cierre_ref = fecha_nueva or fecha_vieja
             vigente = bool(cierre_ref and cierre_ref > ahora)
             if vigente and (cambio_fecha or cancelada):
-                cambios.append({'id': lic_id, 'referencia': referencia, 'vieja': fecha_vieja,
-                                'nueva': fecha_nueva, 'estado_nuevo': estado_nuevo, 'cancelada': cancelada})
+                cambio = {'id': lic_id, 'referencia': referencia, 'vieja': fecha_vieja,
+                          'nueva': fecha_nueva, 'estado_nuevo': estado_nuevo, 'cancelada': cancelada}
+                (cambios_extra if es_extra else cambios).append(cambio)
         browser.close()
+
+    if hay_verificado:
+        marcar_verificadas(verificadas)
 
     conn = conectar()
     cur = conn.cursor()
     enviados = enviar_avisos(cur, cambios)
     cur.close()
     conn.close()
-    print(f'\n✅ Revisadas: {revisadas} | No encontradas: {no_encontradas} | '
-          f'Cambios de fecha o cancelaciones: {len(cambios)} | Avisos enviados: {enviados}')
+    minutos = (time.monotonic() - inicio) / 60
+    print(f'\n✅ Revisadas: {revisadas} (de ellas {extras_revisadas} fuera de tableros) | '
+          f'No encontradas: {no_encontradas} | Cambios de fecha o cancelaciones en tableros: {len(cambios)} | '
+          f'Cambios fuera de tableros: {len(cambios_extra)} | Avisos enviados: {enviados} | '
+          f'Omitidas por tiempo: {extras_omitidas} | Duración: {minutos:.1f} min')
 
 
 if __name__ == '__main__':
