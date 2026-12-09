@@ -2,15 +2,15 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2026-12-08T23:41:18.219595-04:00",
- "actualizado_texto": "8 de diciembre de 2026",
+ "actualizado": "2026-12-09T02:07:29.708578-04:00",
+ "actualizado_texto": "9 de diciembre de 2026",
  "kpis": {
   "abiertas": 84,
   "valor_total": 7535229507,
   "valor_texto": "RD$7.5 mil millones",
-  "cierran_7_dias": 64
+  "cierran_7_dias": 66
  },
- "resumen": "El sector construcción mantiene 84 licitaciones activas por un valor estimado de RD$7.5 mil millones, con 64 de ellas cerrando en los próximos siete días. Entre las de mayor peso destacan la Dirección de Infraestructura Escolar, con RD$1.9 mil millones en adecuaciones de centros educativos y RD$1.1 mil millones en aulas modulares, además de la CAASD, que licita RD$600 millones para la recolección de aguas residuales en la Av. Jacobo Majluta. Los empresarios interesados en las oportunidades de cierre inmediato deben prestar especial atención al 11 de diciembre, fecha límite tanto para las adecuaciones escolares como para el remozamiento del Hospital José A. Columna en Bonao, valorado en RD$299.1 millones.",
+ "resumen": "Hoy el sector construcción registra 84 licitaciones abiertas por un valor estimado de RD$7.5 mil millones, con 66 procesos que cierran en los próximos siete días. Entre las de mayor envergadura destacan la contratación de obras en centros educativos a nivel nacional de la Dirección de Infraestructura Escolar por RD$1.9 mil millones, el suministro de aulas modulares de esa misma institución por RD$1.1 mil millones, y las obras de recolección de aguas residuales en la Av. Jacobo Majluta a cargo de CAASD por RD$600 millones. Con tantos cierres concentrados en esta semana, conviene revisar cuanto antes los pliegos y plazos para no perder oportunidades de alto valor.",
  "subsectores": [
   {
    "nombre": "Rehabilitación y mantenimiento de edificaciones",
@@ -116,7 +116,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T10:00:00-04:00",
    "cierre_texto": "9 de diciembre, 10:00 a.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -131,7 +131,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T10:30:00-04:00",
    "cierre_texto": "9 de diciembre, 10:30 a.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -146,7 +146,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T11:55:00-04:00",
    "cierre_texto": "9 de diciembre, 11:55 a.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -161,7 +161,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T12:00:00-04:00",
    "cierre_texto": "9 de diciembre, 12:00 p.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -176,7 +176,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T12:00:00-04:00",
    "cierre_texto": "9 de diciembre, 12:00 p.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -191,7 +191,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T14:00:00-04:00",
    "cierre_texto": "9 de diciembre, 2:00 p.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -206,7 +206,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T14:30:00-04:00",
    "cierre_texto": "9 de diciembre, 2:30 p.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -221,7 +221,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T14:45:00-04:00",
    "cierre_texto": "9 de diciembre, 2:45 p.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -236,7 +236,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T15:50:00-04:00",
    "cierre_texto": "9 de diciembre, 3:50 p.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -251,7 +251,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T16:00:00-04:00",
    "cierre_texto": "9 de diciembre, 4:00 p.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Edificaciones y viviendas",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -266,7 +266,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T16:15:00-04:00",
    "cierre_texto": "9 de diciembre, 4:15 p.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -281,7 +281,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T17:55:00-04:00",
    "cierre_texto": "9 de diciembre, 5:55 p.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -296,7 +296,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T10:00:00-04:00",
    "cierre_texto": "10 de diciembre, 10:00 a.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -311,7 +311,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T10:00:00-04:00",
    "cierre_texto": "10 de diciembre, 10:00 a.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -326,7 +326,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T10:03:00-04:00",
    "cierre_texto": "10 de diciembre, 10:03 a.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "SO",
    "url": "javascript:void(0);"
@@ -341,7 +341,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T11:00:00-04:00",
    "cierre_texto": "10 de diciembre, 11:00 a.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -356,7 +356,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T11:25:00-04:00",
    "cierre_texto": "10 de diciembre, 11:25 a.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -371,7 +371,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T13:00:00-04:00",
    "cierre_texto": "10 de diciembre, 1:00 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -386,7 +386,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T13:15:00-04:00",
    "cierre_texto": "10 de diciembre, 1:15 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -401,7 +401,22 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T14:00:00-04:00",
    "cierre_texto": "10 de diciembre, 2:00 p.m.",
-   "dias": 2,
+   "dias": 1,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MEM-DAF-CM-2026-0153",
+   "institucion": "Ministerio de Energía y Minas",
+   "descripcion": "Adecuación de áreas para oficinas del Laboratorio Secundario de Calibraciones Dosimétricas, (LSCD)",
+   "monto": 4906835.55,
+   "moneda": "DOP",
+   "monto_texto": "RD$4.9 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T14:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 2:00 p.m.",
+   "dias": 1,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -416,23 +431,8 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T14:00:00-04:00",
    "cierre_texto": "10 de diciembre, 2:00 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "MEM-DAF-CM-2026-0153",
-   "institucion": "Ministerio de Energía y Minas",
-   "descripcion": "Adecuación de áreas para oficinas del Laboratorio Secundario de Calibraciones Dosimétricas, (LSCD)",
-   "monto": 4906835.55,
-   "moneda": "DOP",
-   "monto_texto": "RD$4.9 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-10T14:00:00-04:00",
-   "cierre_texto": "10 de diciembre, 2:00 p.m.",
-   "dias": 2,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -446,22 +446,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T14:30:00-04:00",
    "cierre_texto": "10 de diciembre, 2:30 p.m.",
-   "dias": 2,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "SIV-DAF-CM-2026-0060",
-   "institucion": "Superintendencia de Valores",
-   "descripcion": "Contratación de Servicio de Renovación de Superficies en la Sede II y aplicación de pintura en parqueos de la Superintendencia del Mercado de Valores de la República Dominicana (SIMV).",
-   "monto": 780000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$780,000",
-   "monto_dudoso": false,
-   "cierre": "2026-12-10T15:00:00-04:00",
-   "cierre_texto": "10 de diciembre, 3:00 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -476,7 +461,22 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T15:00:00-04:00",
    "cierre_texto": "10 de diciembre, 3:00 p.m.",
-   "dias": 2,
+   "dias": 1,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "SIV-DAF-CM-2026-0060",
+   "institucion": "Superintendencia de Valores",
+   "descripcion": "Contratación de Servicio de Renovación de Superficies en la Sede II y aplicación de pintura en parqueos de la Superintendencia del Mercado de Valores de la República Dominicana (SIMV).",
+   "monto": 780000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$780,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-10T15:00:00-04:00",
+   "cierre_texto": "10 de diciembre, 3:00 p.m.",
+   "dias": 1,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -491,7 +491,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T15:30:00-04:00",
    "cierre_texto": "10 de diciembre, 3:30 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -506,7 +506,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T16:50:00-04:00",
    "cierre_texto": "10 de diciembre, 4:50 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -521,7 +521,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T17:00:00-04:00",
    "cierre_texto": "10 de diciembre, 5:00 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -536,38 +536,8 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T08:00:00-04:00",
    "cierre_texto": "11 de diciembre, 8:00 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Materiales y equipos de construcción",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "MIDE-DAF-CM-2026-0173",
-   "institucion": "Ministerio de Defensa",
-   "descripcion": "Adquisición de Materiales Ferreteros",
-   "monto": 869338.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$869,338",
-   "monto_dudoso": false,
-   "cierre": "2026-12-11T08:00:00-04:00",
-   "cierre_texto": "11 de diciembre, 8:00 a.m.",
-   "dias": 3,
-   "subsector": "Materiales y equipos de construcción",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "DCNB-DAF-CM-2026-0013",
-   "institucion": "Dirección del Comisionado Nacional de Beísbol",
-   "descripcion": "Servicio de Cableado e Instalación de Planta Eléctrica central",
-   "monto": 950000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$950,000",
-   "monto_dudoso": false,
-   "cierre": "2026-12-11T08:00:00-04:00",
-   "cierre_texto": "11 de diciembre, 8:00 a.m.",
-   "dias": 3,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -581,23 +551,8 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T08:00:00-04:00",
    "cierre_texto": "11 de diciembre, 8:00 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Materiales y equipos de construcción",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "AMSI-DAF-CM-2026-0003",
-   "institucion": "Ayuntamiento Municipal Sabana Iglesia",
-   "descripcion": "REMODELACIÓN DE LA CASA CLUB DE BOCA DE BAO, MUNICIPIO DE SABANA IGLESIA, PROVINCIA DE SANTIAGO",
-   "monto": 1000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$1 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-11T08:00:00-04:00",
-   "cierre_texto": "11 de diciembre, 8:00 a.m.",
-   "dias": 3,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -611,24 +566,54 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T08:00:00-04:00",
    "cierre_texto": "11 de diciembre, 8:00 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "DIE-CCC-LPN-2026-0004",
-   "institucion": "Dirección Infraestructura Escolar",
-   "descripcion": "CONTRATACIÓN DE OBRAS PARA ADECUACIONES, REPARACIONES Y TRABAJOS DE ACABADOS EN CENTROS EDUCATIVOS A NIVEL NACIONAL",
-   "monto": 1900000000.0,
+   "referencia": "AMSI-DAF-CM-2026-0003",
+   "institucion": "Ayuntamiento Municipal Sabana Iglesia",
+   "descripcion": "REMODELACIÓN DE LA CASA CLUB DE BOCA DE BAO, MUNICIPIO DE SABANA IGLESIA, PROVINCIA DE SANTIAGO",
+   "monto": 1000000.0,
    "moneda": "DOP",
-   "monto_texto": "RD$1.9 mil millones",
+   "monto_texto": "RD$1 millones",
    "monto_dudoso": false,
-   "cierre": "2026-12-11T10:00:00-04:00",
-   "cierre_texto": "11 de diciembre, 10:00 a.m.",
-   "dias": 3,
+   "cierre": "2026-12-11T08:00:00-04:00",
+   "cierre_texto": "11 de diciembre, 8:00 a.m.",
+   "dias": 2,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "LPN",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "DCNB-DAF-CM-2026-0013",
+   "institucion": "Dirección del Comisionado Nacional de Beísbol",
+   "descripcion": "Servicio de Cableado e Instalación de Planta Eléctrica central",
+   "monto": 950000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$950,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-11T08:00:00-04:00",
+   "cierre_texto": "11 de diciembre, 8:00 a.m.",
+   "dias": 2,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MIDE-DAF-CM-2026-0173",
+   "institucion": "Ministerio de Defensa",
+   "descripcion": "Adquisición de Materiales Ferreteros",
+   "monto": 869338.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$869,338",
+   "monto_dudoso": false,
+   "cierre": "2026-12-11T08:00:00-04:00",
+   "cierre_texto": "11 de diciembre, 8:00 a.m.",
+   "dias": 2,
+   "subsector": "Materiales y equipos de construcción",
+   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -641,7 +626,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T10:00:00-04:00",
    "cierre_texto": "11 de diciembre, 10:00 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -656,7 +641,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T10:00:00-04:00",
    "cierre_texto": "11 de diciembre, 10:00 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -671,9 +656,24 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T10:00:00-04:00",
    "cierre_texto": "11 de diciembre, 10:00 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CP",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "DIE-CCC-LPN-2026-0004",
+   "institucion": "Dirección Infraestructura Escolar",
+   "descripcion": "CONTRATACIÓN DE OBRAS PARA ADECUACIONES, REPARACIONES Y TRABAJOS DE ACABADOS EN CENTROS EDUCATIVOS A NIVEL NACIONAL",
+   "monto": 1900000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.9 mil millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-11T10:00:00-04:00",
+   "cierre_texto": "11 de diciembre, 10:00 a.m.",
+   "dias": 2,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
   {
@@ -686,7 +686,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T11:00:00-04:00",
    "cierre_texto": "11 de diciembre, 11:00 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -701,22 +701,22 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T11:00:00-04:00",
    "cierre_texto": "11 de diciembre, 11:00 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "JMLG-DAF-CM-2026-0020",
+   "referencia": "JMLG-DAF-CM-2026-0021",
    "institucion": "Junta Municipal de la Guáyiga",
-   "descripcion": "Construcción de aceras y contenes en Barrio Puerto Rico y El Brisal, Distrito Municipal de La Guáyiga",
-   "monto": 4999933.57,
+   "descripcion": "Construcción de aceras y contenes en Los Coquitos II",
+   "monto": 2200061.73,
    "moneda": "DOP",
-   "monto_texto": "RD$5 millones",
+   "monto_texto": "RD$2.2 millones",
    "monto_dudoso": false,
    "cierre": "2026-12-11T12:00:00-04:00",
    "cierre_texto": "11 de diciembre, 12:00 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -731,22 +731,22 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T12:00:00-04:00",
    "cierre_texto": "11 de diciembre, 12:00 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "JMLG-DAF-CM-2026-0021",
+   "referencia": "JMLG-DAF-CM-2026-0020",
    "institucion": "Junta Municipal de la Guáyiga",
-   "descripcion": "Construcción de aceras y contenes en Los Coquitos II",
-   "monto": 2200061.73,
+   "descripcion": "Construcción de aceras y contenes en Barrio Puerto Rico y El Brisal, Distrito Municipal de La Guáyiga",
+   "monto": 4999933.57,
    "moneda": "DOP",
-   "monto_texto": "RD$2.2 millones",
+   "monto_texto": "RD$5 millones",
    "monto_dudoso": false,
    "cierre": "2026-12-11T12:00:00-04:00",
    "cierre_texto": "11 de diciembre, 12:00 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -761,7 +761,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T12:30:00-04:00",
    "cierre_texto": "11 de diciembre, 12:30 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -776,7 +776,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T15:00:00-04:00",
    "cierre_texto": "11 de diciembre, 3:00 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -791,7 +791,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T15:05:00-04:00",
    "cierre_texto": "11 de diciembre, 3:05 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -806,7 +806,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T16:30:00-04:00",
    "cierre_texto": "11 de diciembre, 4:30 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -821,7 +821,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T08:00:00-04:00",
    "cierre_texto": "14 de diciembre, 8:00 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -836,7 +836,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T08:00:00-04:00",
    "cierre_texto": "14 de diciembre, 8:00 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -851,7 +851,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T08:01:00-04:00",
    "cierre_texto": "14 de diciembre, 8:01 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -866,7 +866,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T09:47:00-04:00",
    "cierre_texto": "14 de diciembre, 9:47 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Diseño, supervisión y estudios técnicos",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -881,7 +881,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T11:00:00-04:00",
    "cierre_texto": "14 de diciembre, 11:00 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -896,7 +896,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T13:00:00-04:00",
    "cierre_texto": "14 de diciembre, 1:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -911,7 +911,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T15:00:00-04:00",
    "cierre_texto": "14 de diciembre, 3:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -926,7 +926,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T15:40:00-04:00",
    "cierre_texto": "14 de diciembre, 3:40 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -941,7 +941,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T15:45:00-04:00",
    "cierre_texto": "14 de diciembre, 3:45 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Diseño, supervisión y estudios técnicos",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -956,7 +956,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T16:00:00-04:00",
    "cierre_texto": "14 de diciembre, 4:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -971,7 +971,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T16:20:00-04:00",
    "cierre_texto": "14 de diciembre, 4:20 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Diseño, supervisión y estudios técnicos",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -986,7 +986,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T16:30:00-04:00",
    "cierre_texto": "14 de diciembre, 4:30 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -1001,7 +1001,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T18:00:00-04:00",
    "cierre_texto": "14 de diciembre, 6:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -1016,7 +1016,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-15T11:00:00-04:00",
    "cierre_texto": "15 de diciembre, 11:00 a.m.",
-   "dias": 7,
+   "dias": 6,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -1031,7 +1031,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-15T12:00:00-04:00",
    "cierre_texto": "15 de diciembre, 12:00 p.m.",
-   "dias": 7,
+   "dias": 6,
    "subsector": "Edificaciones y viviendas",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -1046,7 +1046,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-15T13:00:00-04:00",
    "cierre_texto": "15 de diciembre, 1:00 p.m.",
-   "dias": 7,
+   "dias": 6,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -1061,22 +1061,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-15T15:00:00-04:00",
    "cierre_texto": "15 de diciembre, 3:00 p.m.",
-   "dias": 7,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "MICM-DAF-CM-2026-0124",
-   "institucion": "Ministerio de Industria, Comercio y Mipymes",
-   "descripcion": "Contratación de mantenimientos preventivos, correctivos, predictivos y de emergencia para el sistema hidrosanitario de esta torre MICM - Compras Verdes- Exclusivo para MiPymes.",
-   "monto": 1699200.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.7 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-16T10:00:00-04:00",
-   "cierre_texto": "16 de diciembre, 10:00 a.m.",
-   "dias": 8,
+   "dias": 6,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -1091,9 +1076,24 @@
    "monto_dudoso": false,
    "cierre": "2026-12-16T10:00:00-04:00",
    "cierre_texto": "16 de diciembre, 10:00 a.m.",
-   "dias": 8,
+   "dias": 7,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CP",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MICM-DAF-CM-2026-0124",
+   "institucion": "Ministerio de Industria, Comercio y Mipymes",
+   "descripcion": "Contratación de mantenimientos preventivos, correctivos, predictivos y de emergencia para el sistema hidrosanitario de esta torre MICM - Compras Verdes- Exclusivo para MiPymes.",
+   "monto": 1699200.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.7 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-16T10:00:00-04:00",
+   "cierre_texto": "16 de diciembre, 10:00 a.m.",
+   "dias": 7,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -1106,7 +1106,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-17T10:00:00-04:00",
    "cierre_texto": "17 de diciembre, 10:00 a.m.",
-   "dias": 9,
+   "dias": 8,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CP",
    "url": "javascript:void(0);"
@@ -1121,7 +1121,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-18T12:00:00-04:00",
    "cierre_texto": "18 de diciembre, 12:00 p.m.",
-   "dias": 10,
+   "dias": 9,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1136,7 +1136,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-21T10:00:00-04:00",
    "cierre_texto": "21 de diciembre, 10:00 a.m.",
-   "dias": 13,
+   "dias": 12,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1151,7 +1151,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-21T12:00:00-04:00",
    "cierre_texto": "21 de diciembre, 12:00 p.m.",
-   "dias": 13,
+   "dias": 12,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1166,7 +1166,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-21T15:00:00-04:00",
    "cierre_texto": "21 de diciembre, 3:00 p.m.",
-   "dias": 13,
+   "dias": 12,
    "subsector": "Diseño, supervisión y estudios técnicos",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1181,7 +1181,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T12:00:00-04:00",
    "cierre_texto": "28 de diciembre, 12:00 p.m.",
-   "dias": 20,
+   "dias": 19,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1196,7 +1196,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-29T09:00:00-04:00",
    "cierre_texto": "29 de diciembre, 9:00 a.m.",
-   "dias": 21,
+   "dias": 20,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1211,7 +1211,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-30T10:00:00-04:00",
    "cierre_texto": "30 de diciembre, 10:00 a.m.",
-   "dias": 22,
+   "dias": 21,
    "subsector": "Edificaciones y viviendas",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1226,7 +1226,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-06T10:00:00-04:00",
    "cierre_texto": "6 de enero, 10:00 a.m.",
-   "dias": 29,
+   "dias": 28,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1241,7 +1241,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-07T10:00:00-04:00",
    "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 30,
+   "dias": 29,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1256,7 +1256,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-11T10:00:00-04:00",
    "cierre_texto": "11 de enero, 10:00 a.m.",
-   "dias": 34,
+   "dias": 33,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1271,7 +1271,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-12T10:00:00-04:00",
    "cierre_texto": "12 de enero, 10:00 a.m.",
-   "dias": 35,
+   "dias": 34,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1286,7 +1286,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-12T12:00:00-04:00",
    "cierre_texto": "12 de enero, 12:00 p.m.",
-   "dias": 35,
+   "dias": 34,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1301,7 +1301,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-13T10:00:00-04:00",
    "cierre_texto": "13 de enero, 10:00 a.m.",
-   "dias": 36,
+   "dias": 35,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1316,7 +1316,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-22T10:00:00-04:00",
    "cierre_texto": "22 de enero, 10:00 a.m.",
-   "dias": 45,
+   "dias": 44,
    "subsector": "Edificaciones y viviendas",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1331,7 +1331,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-26T11:00:00-04:00",
    "cierre_texto": "26 de enero, 11:00 a.m.",
-   "dias": 49,
+   "dias": 48,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1346,7 +1346,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-28T10:00:00-04:00",
    "cierre_texto": "28 de enero, 10:00 a.m.",
-   "dias": 51,
+   "dias": 50,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1361,7 +1361,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-28T12:00:00-04:00",
    "cierre_texto": "28 de enero, 12:00 p.m.",
-   "dias": 51,
+   "dias": 50,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"

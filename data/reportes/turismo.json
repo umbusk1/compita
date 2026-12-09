@@ -2,15 +2,15 @@
  "clave": "turismo",
  "titulo": "Turismo, hotelería y gastronomía",
  "subtitulo": "Hoteles, salones y catering para eventos del Estado, además de infraestructura turística",
- "actualizado": "2026-12-08T23:41:21.865435-04:00",
- "actualizado_texto": "8 de diciembre de 2026",
+ "actualizado": "2026-12-09T02:07:33.696114-04:00",
+ "actualizado_texto": "9 de diciembre de 2026",
  "kpis": {
   "abiertas": 64,
   "valor_total": 459799964,
   "valor_texto": "RD$459.8 millones",
-  "cierran_7_dias": 59
+  "cierran_7_dias": 61
  },
- "resumen": "Hoy el sector turismo, hotelería y gastronomía registra 64 licitaciones abiertas por un valor estimado de RD$459.8 millones, con 59 procesos que cierran en los próximos siete días. Destaca la contratación de servicios de alimentación del Ministerio de Deportes, Educación Física y Recreación por RD$241.9 millones, junto a la del Ministerio de la Vivienda, Hábitat y Edificaciones por RD$65 millones y la de producción de eventos del Ministerio de Relaciones Exteriores por RD$40 millones. El Ministerio de Educación concentra además numerosas oportunidades menores dirigidas a MIPYMES en montaje, alimentación y eventos, ideales para empresas pequeñas del rubro.",
+ "resumen": "Hoy el radar de Turismo, hotelería y gastronomía registra 64 licitaciones abiertas por un valor estimado de RD$459.8 millones, con 61 de ellas cerrando en los próximos 7 días. La oportunidad más grande la lidera el Ministerio de Deportes con RD$241.9 millones para alimentación de deportistas en 2027, seguida por el Ministerio de la Vivienda con RD$65 millones para servicios de alimentación de su personal y el Ministerio de Relaciones Exteriores con RD$40 millones en producción de eventos. Además, el Ministerio de Educación concentra numerosas licitaciones pequeñas de montaje y alimentación dirigidas a MIPYMES, ideales para empresas que buscan entrar al mercado de compras públicas sin competir por los contratos de mayor monto.",
  "subsectores": [
   {
    "nombre": "Alimentación, catering y restaurantes",
@@ -73,7 +73,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T08:00:00-04:00",
    "cierre_texto": "9 de diciembre, 8:00 a.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -88,7 +88,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T09:00:00-04:00",
    "cierre_texto": "9 de diciembre, 9:00 a.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -103,7 +103,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T09:30:00-04:00",
    "cierre_texto": "9 de diciembre, 9:30 a.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -118,7 +118,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T11:00:00-04:00",
    "cierre_texto": "9 de diciembre, 11:00 a.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -133,7 +133,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T12:00:00-04:00",
    "cierre_texto": "9 de diciembre, 12:00 p.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -148,7 +148,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T14:30:00-04:00",
    "cierre_texto": "9 de diciembre, 2:30 p.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -163,7 +163,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T15:00:00-04:00",
    "cierre_texto": "9 de diciembre, 3:00 p.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -178,7 +178,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-09T17:00:00-04:00",
    "cierre_texto": "9 de diciembre, 5:00 p.m.",
-   "dias": 1,
+   "dias": 0,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -193,7 +193,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T10:00:00-04:00",
    "cierre_texto": "10 de diciembre, 10:00 a.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -208,7 +208,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T11:00:00-04:00",
    "cierre_texto": "10 de diciembre, 11:00 a.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -223,7 +223,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T12:00:00-04:00",
    "cierre_texto": "10 de diciembre, 12:00 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -238,7 +238,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T12:05:00-04:00",
    "cierre_texto": "10 de diciembre, 12:05 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -253,7 +253,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T12:30:00-04:00",
    "cierre_texto": "10 de diciembre, 12:30 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -268,7 +268,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T12:40:00-04:00",
    "cierre_texto": "10 de diciembre, 12:40 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Promoción y gestión turística",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -283,7 +283,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T13:00:00-04:00",
    "cierre_texto": "10 de diciembre, 1:00 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -298,7 +298,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T16:00:00-04:00",
    "cierre_texto": "10 de diciembre, 4:00 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -313,7 +313,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T16:00:00-04:00",
    "cierre_texto": "10 de diciembre, 4:00 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -328,7 +328,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T17:00:00-04:00",
    "cierre_texto": "10 de diciembre, 5:00 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -343,7 +343,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-10T17:20:00-04:00",
    "cierre_texto": "10 de diciembre, 5:20 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -358,7 +358,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T08:00:00-04:00",
    "cierre_texto": "11 de diciembre, 8:00 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -373,7 +373,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T08:10:00-04:00",
    "cierre_texto": "11 de diciembre, 8:10 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -388,7 +388,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T08:15:00-04:00",
    "cierre_texto": "11 de diciembre, 8:15 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -403,8 +403,23 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T08:30:00-04:00",
    "cierre_texto": "11 de diciembre, 8:30 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INABIMA-DAF-CM-2026-0041",
+   "institucion": "Instituto Nacional de Bienestar Magisterial",
+   "descripcion": "CONTRATACIÓN DEL SERVICIO DE ORNAMENTACIÓN Y DECORACIÓN DE LA SEDE CENTRAL Y DEL CENTRO DE SERVICIOS PLAZA AURORA PARA LA ACTIVIDAD DE INTEGRACIÓN INSTITUCIONAL DEL INABIMA, DIRIGIDO A MIPYMES MUJER",
+   "monto": 500000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$500,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-11T09:00:00-04:00",
+   "cierre_texto": "11 de diciembre, 9:00 a.m.",
+   "dias": 2,
+   "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -418,7 +433,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T09:00:00-04:00",
    "cierre_texto": "11 de diciembre, 9:00 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -433,22 +448,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T09:00:00-04:00",
    "cierre_texto": "11 de diciembre, 9:00 a.m.",
-   "dias": 3,
-   "subsector": "Eventos y actividades",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "INABIMA-DAF-CM-2026-0041",
-   "institucion": "Instituto Nacional de Bienestar Magisterial",
-   "descripcion": "CONTRATACIÓN DEL SERVICIO DE ORNAMENTACIÓN Y DECORACIÓN DE LA SEDE CENTRAL Y DEL CENTRO DE SERVICIOS PLAZA AURORA PARA LA ACTIVIDAD DE INTEGRACIÓN INSTITUCIONAL DEL INABIMA, DIRIGIDO A MIPYMES MUJER",
-   "monto": 500000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$500,000",
-   "monto_dudoso": false,
-   "cierre": "2026-12-11T09:00:00-04:00",
-   "cierre_texto": "11 de diciembre, 9:00 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -463,7 +463,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T09:15:00-04:00",
    "cierre_texto": "11 de diciembre, 9:15 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -478,7 +478,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T10:00:00-04:00",
    "cierre_texto": "11 de diciembre, 10:00 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -493,7 +493,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T10:40:00-04:00",
    "cierre_texto": "11 de diciembre, 10:40 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -508,7 +508,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T11:00:00-04:00",
    "cierre_texto": "11 de diciembre, 11:00 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -523,7 +523,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T11:25:00-04:00",
    "cierre_texto": "11 de diciembre, 11:25 a.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -538,7 +538,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T12:00:00-04:00",
    "cierre_texto": "11 de diciembre, 12:00 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -553,7 +553,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T12:10:00-04:00",
    "cierre_texto": "11 de diciembre, 12:10 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -568,7 +568,22 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T13:00:00-04:00",
    "cierre_texto": "11 de diciembre, 1:00 p.m.",
-   "dias": 3,
+   "dias": 2,
+   "subsector": "Eventos y actividades",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "ASDO-DAF-CM-2026-0042",
+   "institucion": "Ayuntamiento Santo Domingo Oeste",
+   "descripcion": "CONTRATACION DE BAILARINAS PARA LAS MAÑANITAS NAVIDEÑAS",
+   "monto": 413000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$413,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-11T14:00:00-04:00",
+   "cierre_texto": "11 de diciembre, 2:00 p.m.",
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -583,23 +598,8 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T14:00:00-04:00",
    "cierre_texto": "11 de diciembre, 2:00 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "ASDO-DAF-CM-2026-0042",
-   "institucion": "Ayuntamiento Santo Domingo Oeste",
-   "descripcion": "CONTRATACION DE BAILARINAS PARA LAS MAÑANITAS NAVIDEÑAS",
-   "monto": 413000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$413,000",
-   "monto_dudoso": false,
-   "cierre": "2026-12-11T14:00:00-04:00",
-   "cierre_texto": "11 de diciembre, 2:00 p.m.",
-   "dias": 3,
-   "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -613,7 +613,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T15:00:00-04:00",
    "cierre_texto": "11 de diciembre, 3:00 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -628,7 +628,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T15:00:00-04:00",
    "cierre_texto": "11 de diciembre, 3:00 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -643,7 +643,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T15:15:00-04:00",
    "cierre_texto": "11 de diciembre, 3:15 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -658,7 +658,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T15:30:00-04:00",
    "cierre_texto": "11 de diciembre, 3:30 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -673,7 +673,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T16:00:00-04:00",
    "cierre_texto": "11 de diciembre, 4:00 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -688,7 +688,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T16:10:00-04:00",
    "cierre_texto": "11 de diciembre, 4:10 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -703,7 +703,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T16:25:00-04:00",
    "cierre_texto": "11 de diciembre, 4:25 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -718,7 +718,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-11T17:00:00-04:00",
    "cierre_texto": "11 de diciembre, 5:00 p.m.",
-   "dias": 3,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -733,7 +733,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T08:00:00-04:00",
    "cierre_texto": "14 de diciembre, 8:00 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -748,7 +748,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T10:00:00-04:00",
    "cierre_texto": "14 de diciembre, 10:00 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -763,7 +763,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T11:00:00-04:00",
    "cierre_texto": "14 de diciembre, 11:00 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -778,7 +778,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T13:00:00-04:00",
    "cierre_texto": "14 de diciembre, 1:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -793,7 +793,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T13:10:00-04:00",
    "cierre_texto": "14 de diciembre, 1:10 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -808,7 +808,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T13:41:00-04:00",
    "cierre_texto": "14 de diciembre, 1:41 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -823,7 +823,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T13:51:00-04:00",
    "cierre_texto": "14 de diciembre, 1:51 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -838,7 +838,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T14:00:00-04:00",
    "cierre_texto": "14 de diciembre, 2:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -853,7 +853,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T15:00:00-04:00",
    "cierre_texto": "14 de diciembre, 3:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -868,23 +868,8 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T15:45:00-04:00",
    "cierre_texto": "14 de diciembre, 3:45 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Eventos y actividades",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "SNS-DAF-CM-2026-0062",
-   "institucion": "Servicio Nacional de Salud",
-   "descripcion": "CONTRATACION DE SERVICIO DE ALIMENTACION (REFRIGERIO Y ALMUERZO) Y LOGISTICA",
-   "monto": 661522.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$661,522",
-   "monto_dudoso": false,
-   "cierre": "2026-12-14T16:00:00-04:00",
-   "cierre_texto": "14 de diciembre, 4:00 p.m.",
-   "dias": 6,
-   "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -898,7 +883,22 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T16:00:00-04:00",
    "cierre_texto": "14 de diciembre, 4:00 p.m.",
-   "dias": 6,
+   "dias": 5,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "SNS-DAF-CM-2026-0062",
+   "institucion": "Servicio Nacional de Salud",
+   "descripcion": "CONTRATACION DE SERVICIO DE ALIMENTACION (REFRIGERIO Y ALMUERZO) Y LOGISTICA",
+   "monto": 661522.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$661,522",
+   "monto_dudoso": false,
+   "cierre": "2026-12-14T16:00:00-04:00",
+   "cierre_texto": "14 de diciembre, 4:00 p.m.",
+   "dias": 5,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -913,7 +913,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T17:00:00-04:00",
    "cierre_texto": "14 de diciembre, 5:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -928,7 +928,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-14T17:00:00-04:00",
    "cierre_texto": "14 de diciembre, 5:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -943,7 +943,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-15T10:00:00-04:00",
    "cierre_texto": "15 de diciembre, 10:00 a.m.",
-   "dias": 7,
+   "dias": 6,
    "subsector": "Eventos y actividades",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -958,7 +958,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-16T10:00:00-04:00",
    "cierre_texto": "16 de diciembre, 10:00 a.m.",
-   "dias": 8,
+   "dias": 7,
    "subsector": "Promoción y gestión turística",
    "modalidad": "CP",
    "url": "javascript:void(0);"
@@ -973,7 +973,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-16T11:00:00-04:00",
    "cierre_texto": "16 de diciembre, 11:00 a.m.",
-   "dias": 8,
+   "dias": 7,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CP",
    "url": "javascript:void(0);"
@@ -988,7 +988,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-07T10:00:00-04:00",
    "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 30,
+   "dias": 29,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1003,7 +1003,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-20T08:00:00-04:00",
    "cierre_texto": "20 de enero, 8:00 a.m.",
-   "dias": 43,
+   "dias": 42,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1018,7 +1018,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-22T11:00:00-04:00",
    "cierre_texto": "22 de enero, 11:00 a.m.",
-   "dias": 45,
+   "dias": 44,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
