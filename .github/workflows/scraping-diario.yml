@@ -1,9 +1,14 @@
 name: Scraping Diario de Licitaciones
 on:
   schedule:
+    - cron: "30 14 * * 1-5"  # 10:30 AM AST (2:30 PM UTC), Lunes a Viernes
     - cron: "30 17 * * 1-5"  # 1:30 PM AST (5:30 PM UTC), Lunes a Viernes
     - cron: "0 21 * * 1-5"   # 5:00 PM AST (9:00 PM UTC), Lunes a Viernes
   workflow_dispatch:  # Permite ejecución manual
+    inputs:
+      ventana_dias:
+        description: "Dias hacia atras a capturar (4 normal; 6 para recuperar un fin de semana)"
+        default: "4"
 jobs:
   scraping:
     runs-on: ubuntu-latest
@@ -28,6 +33,7 @@ jobs:
           DATABASE_URL:   ${{ secrets.DATABASE_URL }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           ADMIN_EMAIL:    ${{ secrets.ADMIN_EMAIL }}
+          VENTANA_DIAS:   ${{ github.event.inputs.ventana_dias || '4' }}
         run: |
           python scraping_diario.py
       
@@ -57,8 +63,9 @@ jobs:
       - name: Notificar resultado
         if: always()
         run: |
-          if [ $? -eq 0 ]; then
+          if [ "${{ job.status }}" = "success" ]; then
             echo "✅ Scraping y actualización de estadísticas completados exitosamente"
           else
-            echo "⚠️ Hubo algún problema durante la ejecución"
+            echo "⚠️ Hubo algún problema durante la ejecución (estado: ${{ job.status }})"
+            exit 1
           fi
