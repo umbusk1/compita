@@ -567,20 +567,27 @@ def scraping_diario():
             # no está respondiendo o no tiene la tabla esperada.
             # ----------------------------------------------------------------
             print(f"🌐 Navegando al portal...")
-            try:
-                page.goto(PORTAL_URL, timeout=30000)
-            except Exception as e:
-                print(f"❌ FALLA DE CONEXIÓN: No se pudo acceder al portal — {e}")
-                browser.close()
-                registrar_falla_en_db('portal_inaccesible')
-                return [], False
+            # Hasta 3 intentos antes de dar la alarma: un portal lento un rato
+            # no debe disparar el aviso a los suscriptores.
+            portal_ok  = False
+            ultimo_err = None
+            for intento in range(1, 4):
+                try:
+                    print(f"🌐 Intento {intento}/3 de abrir el portal...")
+                    page.goto(PORTAL_URL, timeout=60000)
+                    print("⏳ Esperando tabla inicial...")
+                    page.wait_for_selector("table tbody tr", timeout=45000)
+                    print("✅ Tabla inicial cargada\n")
+                    portal_ok = True
+                    break
+                except Exception as e:
+                    ultimo_err = e
+                    print(f"⚠️  Intento {intento}/3 falló — {e}")
+                    if intento < 3:
+                        time.sleep(30)
 
-            print("⏳ Esperando tabla inicial...")
-            try:
-                page.wait_for_selector("table tbody tr", timeout=20000)
-                print("✅ Tabla inicial cargada\n")
-            except Exception as e:
-                print(f"❌ FALLA DE CONEXIÓN: La tabla no apareció en el portal — {e}")
+            if not portal_ok:
+                print(f"❌ FALLA DE CONEXIÓN: el portal no respondió tras 3 intentos — {ultimo_err}")
                 browser.close()
                 registrar_falla_en_db('portal_inaccesible')
                 return [], False
