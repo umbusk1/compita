@@ -16,9 +16,19 @@ NUEVO — Sistema de contingencia:
   - Cuando vuelve a funcionar, restaura el estado a NORMAL automáticamente
 
 Fecha: Marzo 2026
+
+CAMBIO dic 2026 (v3.1) — VENTANA DE DIAS:
+  - Antes: guardaba SOLO lo publicado "hoy". Si GitHub retrasaba la corrida
+    (pasa a menudo) y corria despues de medianoche, veia 0 de "hoy" y
+    se perdia todo lo del dia anterior.
+  - Ahora: guarda lo publicado en los ultimos VENTANA_DIAS dias (4 por defecto).
+    Guardar dos veces lo mismo es inofensivo (ON CONFLICT actualiza).
+  - Si en dia laborable no se captura NADA en la ventana, la corrida termina
+    en ROJO (exit 1) para que GitHub avise por correo.
 """
 
 import os
+import sys
 import time
 import requests
 from datetime import datetime, timedelta
@@ -39,6 +49,7 @@ from psycopg2.extras import execute_values
 
 PORTAL_URL = "https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index"
 HEADLESS = True
+VENTANA_DIAS = max(1, int(os.getenv('VENTANA_DIAS', '4') or 4))
 DATABASE_URL  = os.getenv('DATABASE_URL')
 RESEND_API_KEY = os.getenv('RESEND_API_KEY')
 ADMIN_EMAIL    = os.getenv('ADMIN_EMAIL', 'admin@compita.umbusk.com')
@@ -454,14 +465,16 @@ def enviar_alerta_admin(motivo):
 # FIX 1 — CONTAR licitaciones de HOY en la tabla cargada
 # ============================================================================
 
-def contar_licitaciones_hoy(celdas, hoy):
+def contar_licitaciones_hoy(celdas, hoy, desde=None):
+    """Cuenta las licitaciones publicadas entre `desde` y `hoy` (ambos incluidos)."""
+    desde = desde or hoy
     count = 0
     for i in range(93, len(celdas) - 9, 10):
         try:
             texto = celdas[i+4].inner_text().strip()
             texto = texto.replace(" (UTC -4 hours)", "").replace(" (UTC -4 horas)", "").strip()
             fecha = convertir_fecha(texto)
-            if fecha and fecha.date() == hoy:
+            if fecha and desde <= fecha.date() <= hoy:
                 count += 1
         except:
             continue
@@ -534,8 +547,10 @@ def scraping_diario():
     print("🏷️  Clasificación UNSPSC automática\n")
 
     hoy = (datetime.utcnow() - timedelta(hours=4)).date()
+    desde = hoy - timedelta(days=VENTANA_DIAS - 1)
     print(f"📅 Fecha de hoy (Santo Domingo): {hoy.strftime('%d/%m/%Y')}")
-    print(f"🛑 Para cuando 2 clicks seguidos no agregan licitaciones nuevas de hoy\n")
+    print(f"📅 Ventana: publicadas desde {desde.strftime('%d/%m/%Y')} hasta {hoy.strftime('%d/%m/%Y')} ({VENTANA_DIAS} dias)")
+    print(f"🛑 Para cuando 2 clicks seguidos no agregan licitaciones nuevas de la ventana\n")
 
     licitaciones_encontradas = []
 
@@ -598,8 +613,8 @@ def scraping_diario():
                     for fila in filas:
                         celdas = fila.query_selector_all("td")
                         if len(celdas) > 100:
-                            count_hoy_actual = contar_licitaciones_hoy(celdas, hoy)
-                            print(f"   📅 Licitaciones de hoy visibles hasta ahora: {count_hoy_actual}")
+                            count_hoy_actual = contar_licitaciones_hoy(celdas, hoy, desde)
+                            print(f"   📅 Licitaciones de la ventana visibles hasta ahora: {count_hoy_actual}")
 
                             if count_hoy_actual > count_hoy_anterior:
                                 clicks_sin_nuevas  = 0
@@ -665,7 +680,7 @@ def scraping_diario():
                     fecha_publicacion  = convertir_fecha(fecha_pub_limpia)
                     fecha_presentacion = convertir_fecha(fecha_pres_limpia)
 
-                    if not fecha_publicacion or fecha_publicacion.date() != hoy:
+                    if not fecha_publicacion or not (desde <= fecha_publicacion.date() <= hoy):
                         omitidas_otra_fecha += 1
                         continue
 
@@ -703,7 +718,7 @@ def scraping_diario():
                     continue
 
             print(f"\n✅ Extracción completada:")
-            print(f"   📅 Licitaciones de HOY:    {len(licitaciones_encontradas)}")
+            print(f"   📅 Licitaciones de la ventana ({VENTANA_DIAS} dias): {len(licitaciones_encontradas)}")
             print(f"   ⏭️  Omitidas (otra fecha): {omitidas_otra_fecha}")
 
         except Exception as e:
@@ -777,8 +792,8 @@ def guardar_en_base_datos(licitaciones):
                 codigo_unspsc   = EXCLUDED.codigo_unspsc,
                 familia_unspsc  = EXCLUDED.familia_unspsc,
                 segmento_unspsc = EXCLUDED.segmento_unspsc,
-                scrapeado_en    = NOW(),
                 actualizado_en  = NOW()
+                -- scrapeado_en NO se toca: asi una licitacion ya guardada no se vuelve a notificar como "nueva"
         """
         execute_values(cursor, query, valores)
         conn.commit()
@@ -820,7 +835,11 @@ if __name__ == "__main__":
         if licitaciones:
             guardar_en_base_datos(licitaciones)
         else:
-            print("ℹ️  Sin licitaciones hoy (posible día festivo o portal sin publicaciones)")
+            print("ℹ️  Sin licitaciones en la ventana de dias")
+            _hoy_rd = (datetime.utcnow() - timedelta(hours=4)).date()
+            if _hoy_rd.weekday() < 5:
+                print("🚨 Dia laborable y NO se capturo nada: terminando en rojo para que GitHub avise")
+                sys.exit(1)
     else:
         print("🚨 Scraping falló — alerta registrada en DB y enviada al Admin")
 
