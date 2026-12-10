@@ -12,7 +12,8 @@ import Anthropic from '@anthropic-ai/sdk';
 import pkg from 'pg';
 const { Pool } = pkg;
 import { Resend } from 'resend';
-import jwt from 'jsonwebtoken';import { accesoVencido } from './_planes.js';
+import jwt from 'jsonwebtoken';
+import { accesoVencido } from './_planes.js';
 
 // Dirección pública del sitio para los enlaces de los correos (nov 2026).
 // Para mudarse a compita.do basta con cambiar este valor o definir SITE_URL en Vercel.
@@ -40,10 +41,20 @@ const DASHBOARD_URL = `${SITE_URL}/oportunidades.html`;
 // ============================================================================
 
 // Solo estos workflows se pueden disparar desde aquí.
-const WORKFLOWS_DISPARABLES = new Set(['actualizar-vigentes.yml']);
+const WORKFLOWS_DISPARABLES = new Set([
+  'scraping-diario.yml',
+  'analisis-diario.yml',
+  'actualizar-vigentes.yml',
+  'alertas-licitador.yml'
+]);
 const GITHUB_REPO = 'umbusk1/compita';
 
 async function handleDisparar(req, res) {
+  // Solo la alarma de Vercel puede usar esta puerta: Vercel envía CRON_SECRET en cada alarma.
+  const secreto = process.env.CRON_SECRET;
+  if (!secreto || req.headers.authorization !== `Bearer ${secreto}`) {
+    return res.status(401).json({ error: 'No autorizado' });
+  }
   const archivo = String(req.query.workflow || '');
   if (!WORKFLOWS_DISPARABLES.has(archivo)) {
     return res.status(400).json({ error: 'Workflow no permitido' });
