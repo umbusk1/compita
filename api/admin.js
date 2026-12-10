@@ -1,6 +1,7 @@
 import pg from 'pg';
 import bcrypt from 'bcryptjs';
-import jwt from 'jsonwebtoken';import { PLAN_TITANIUM, planConVencimiento, normalizarPlan, maxFamiliasPlan } from './_planes.js';
+import jwt from 'jsonwebtoken';
+import { PLAN_TITANIUM, planConVencimiento, normalizarPlan, maxFamiliasPlan } from './_planes.js';
 
 // Dirección pública del sitio para los enlaces de los correos (nov 2026).
 // Para mudarse a compita.do basta con cambiar este valor o definir SITE_URL en Vercel.
@@ -627,7 +628,7 @@ async function handleEjecutarScraping(req, res) {
   const admin = verificarToken(req.headers.authorization);
   if (!admin) return res.status(401).json({ error: 'No autorizado' });
   try {
-    const githubToken = process.env.GITHUB_TOKEN;
+    const githubToken = process.env.GITHUB_DISPATCH_TOKEN;
     const response = await fetch(
       `https://api.github.com/repos/umbusk1/compita/actions/workflows/scraping-diario.yml/dispatches`,
       {
@@ -640,7 +641,7 @@ async function handleEjecutarScraping(req, res) {
       console.log(`[ADMIN] Scraping ejecutado manualmente por admin ${admin.email}`);
       return res.json({ success: true, mensaje: 'Scraping iniciado correctamente. Revisa GitHub Actions para ver el progreso.' });
     } else {
-      return res.status(500).json({ error: 'Error al ejecutar scraping' });
+      return res.status(500).json({ error: `Error al ejecutar scraping (GitHub respondió ${response.status})` });
     }
   } catch (error) {
     return res.status(500).json({ error: 'Error al ejecutar scraping' });
@@ -653,7 +654,7 @@ async function handleEjecutarAnalisis(req, res) {
   const admin = verificarToken(req.headers.authorization);
   if (!admin) return res.status(401).json({ error: 'No autorizado' });
   try {
-    const githubToken = process.env.GITHUB_TOKEN;
+    const githubToken = process.env.GITHUB_DISPATCH_TOKEN;
     const response = await fetch(
       `https://api.github.com/repos/umbusk1/compita/actions/workflows/analisis-diario.yml/dispatches`,
       {
@@ -666,7 +667,7 @@ async function handleEjecutarAnalisis(req, res) {
       console.log(`[ADMIN] Análisis ejecutado manualmente por admin ${admin.email}`);
       return res.json({ success: true, mensaje: 'Análisis iniciado correctamente. Revisa GitHub Actions para ver el progreso.' });
     } else {
-      return res.status(500).json({ error: 'Error al ejecutar análisis' });
+      return res.status(500).json({ error: `Error al ejecutar análisis (GitHub respondió ${response.status})` });
     }
   } catch (error) {
     return res.status(500).json({ error: 'Error al ejecutar análisis' });
