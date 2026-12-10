@@ -1,8 +1,8 @@
 name: Alertas Perfil Licitador
 
 on:
-  schedule:
-    - cron: "0 13 * * *"   # 9:00 AM hora RD (UTC-4) = 13:00 UTC
+  # El horario lo marca la alarma de Vercel (vercel.json): 9 AM hora RD, todos los días.
+  # No usar "schedule" de GitHub: llega con horas de retraso y enviaba avisos de madrugada.
   workflow_dispatch:        # Permite ejecución manual para pruebas
 
 jobs:

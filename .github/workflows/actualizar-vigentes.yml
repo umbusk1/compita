@@ -2,9 +2,8 @@ name: Actualizar licitaciones vigentes
 # Revisa en el portal SECP las licitaciones que los clientes tienen en su tablero:
 # actualiza fechas de cierre y estados, y avisa por correo si algo cambió.
 on:
-  schedule:
-    - cron: "40 11 * * 1-5"  # 7:40 AM hora RD, lunes a viernes (antes de la jornada)
-    - cron: "40 16 * * 1-5"  # 12:40 PM hora RD, lunes a viernes
+  # El horario lo marca la alarma de Vercel (vercel.json): 7 AM y 12 PM (hora RD), lunes a viernes.
+  # No usar "schedule" de GitHub: llega con horas de retraso y enviaba avisos de madrugada.
   workflow_dispatch:
 # Una sola corrida a la vez: si llegan dos (alarma de Vercel y programación de GitHub), la segunda espera.
 concurrency:

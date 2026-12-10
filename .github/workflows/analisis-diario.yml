@@ -1,8 +1,7 @@
 name: Análisis y Notificaciones Diarias
 on:
-  schedule:
-    - cron: '0 18 * * 1-5'   # 2:00 PM AST (6:00 PM UTC), Lunes a Viernes
-    - cron: '30 21 * * 1-5'  # 5:30 PM AST (9:30 PM UTC), Lunes a Viernes
+  # El horario lo marca la alarma de Vercel (vercel.json): 3 PM y 6 PM hora RD, lunes a viernes.
+  # No usar "schedule" de GitHub: llega con horas de retraso y enviaba avisos de madrugada.
   workflow_dispatch:  # Permite ejecución manual
 
 jobs:
