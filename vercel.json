@@ -58,12 +58,36 @@
   ],
   "crons": [
     {
+      "path": "/api/analizar-notificar-v2?action=disparar&workflow=scraping-diario.yml",
+      "schedule": "0 14 * * 1-5"
+    },
+    {
+      "path": "/api/analizar-notificar-v2?action=disparar&workflow=scraping-diario.yml",
+      "schedule": "0 17 * * 1-5"
+    },
+    {
+      "path": "/api/analizar-notificar-v2?action=disparar&workflow=scraping-diario.yml",
+      "schedule": "0 20 * * 1-5"
+    },
+    {
+      "path": "/api/analizar-notificar-v2?action=disparar&workflow=analisis-diario.yml",
+      "schedule": "0 19 * * 1-5"
+    },
+    {
+      "path": "/api/analizar-notificar-v2?action=disparar&workflow=analisis-diario.yml",
+      "schedule": "0 22 * * 1-5"
+    },
+    {
       "path": "/api/analizar-notificar-v2?action=disparar&workflow=actualizar-vigentes.yml",
       "schedule": "40 11 * * 1-5"
     },
     {
       "path": "/api/analizar-notificar-v2?action=disparar&workflow=actualizar-vigentes.yml",
       "schedule": "40 16 * * 1-5"
+    },
+    {
+      "path": "/api/analizar-notificar-v2?action=disparar&workflow=alertas-licitador.yml",
+      "schedule": "0 13 * * *"
     }
   ]
 }
