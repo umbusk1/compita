@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-11 08:40:35",
+  "ultima_actualizacion": "2026-12-11 10:44:48",
   "stats": {
     "total": 75276,
     "por_estado": {
@@ -10,8 +10,8 @@
         "Canceled": 218,
         "Proceso cancelado": 59,
         "Proceso adjudicado y celebrado": 1904,
-        "Awarded": 21728,
-        "ClosedForReplies": 19372,
+        "Awarded": 21729,
+        "ClosedForReplies": 19371,
         "Proceso publicado": 510,
         "Published": 30904,
         "Proceso con etapa cerrada": 386,
