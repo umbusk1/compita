@@ -1,25 +1,25 @@
 {
-  "ultima_actualizacion": "2026-12-11 10:44:48",
+  "ultima_actualizacion": "2026-12-11 14:40:19",
   "stats": {
-    "total": 75276,
+    "total": 75388,
     "por_estado": {
-      "abiertas": 75276,
+      "abiertas": 75388,
       "todas": {
         "Suspended": 7,
         "NonAwarded": 138,
-        "Canceled": 218,
+        "Canceled": 221,
         "Proceso cancelado": 59,
         "Proceso adjudicado y celebrado": 1904,
-        "Awarded": 21729,
-        "ClosedForReplies": 19371,
+        "Awarded": 21820,
+        "ClosedForReplies": 19531,
         "Proceso publicado": 510,
-        "Published": 30904,
+        "Published": 30762,
         "Proceso con etapa cerrada": 386,
         "Suspendido": 3,
         "Proceso desierto": 47
       }
     },
-    "promedio_diario": 277.8
+    "promedio_diario": 277.2
   },
   "por_dia": [
     {
@@ -964,27 +964,27 @@
     },
     {
       "fecha": "2026-12-10",
-      "cantidad": 488
+      "cantidad": 486
     },
     {
       "fecha": "2026-12-11",
-      "cantidad": 228
+      "cantidad": 312
     },
     {
       "fecha": "2026-12-14",
-      "cantidad": 156
+      "cantidad": 163
     },
     {
       "fecha": "2026-12-15",
-      "cantidad": 140
+      "cantidad": 142
     },
     {
       "fecha": "2026-12-16",
-      "cantidad": 105
+      "cantidad": 109
     },
     {
       "fecha": "2026-12-17",
-      "cantidad": 30
+      "cantidad": 39
     },
     {
       "fecha": "2026-12-18",
@@ -992,7 +992,7 @@
     },
     {
       "fecha": "2026-12-21",
-      "cantidad": 9
+      "cantidad": 11
     },
     {
       "fecha": "2026-12-22",
@@ -1012,7 +1012,7 @@
     },
     {
       "fecha": "2026-12-29",
-      "cantidad": 8
+      "cantidad": 9
     },
     {
       "fecha": "2026-12-30",
@@ -1040,7 +1040,7 @@
     },
     {
       "fecha": "2027-01-12",
-      "cantidad": 6
+      "cantidad": 7
     },
     {
       "fecha": "2027-01-13",
@@ -1084,15 +1084,15 @@
     },
     {
       "fecha": "2027-02-01",
-      "cantidad": 1
+      "cantidad": 2
     },
     {
       "fecha": "2027-02-02",
-      "cantidad": 3
+      "cantidad": 4
     },
     {
       "fecha": "2027-02-03",
-      "cantidad": 4
+      "cantidad": 5
     },
     {
       "fecha": "2027-02-04",
@@ -1105,20 +1105,24 @@
     {
       "fecha": "2027-02-11",
       "cantidad": 1
+    },
+    {
+      "fecha": "2027-02-16",
+      "cantidad": 1
     }
   ],
   "competitividad": {
     "actualizado": "2026-12-11",
-    "total": 75276,
+    "total": 75388,
     "tipos": [
       {
         "tipo": "CD",
-        "total": 47995,
+        "total": 48082,
         "grupo": "directa"
       },
       {
         "tipo": "CM",
-        "total": 20046,
+        "total": 20056,
         "grupo": "competitivo",
         "prom": 5,
         "p25": 3,
@@ -1127,7 +1131,7 @@
       },
       {
         "tipo": "CP",
-        "total": 2496,
+        "total": 2498,
         "grupo": "competitivo",
         "prom": 9,
         "p25": 7,
@@ -1136,7 +1140,7 @@
       },
       {
         "tipo": "LPN",
-        "total": 1030,
+        "total": 1033,
         "grupo": "competitivo",
         "prom": 43,
         "p25": 42,
@@ -1145,22 +1149,22 @@
       },
       {
         "tipo": "PEPU",
-        "total": 844,
+        "total": 845,
         "grupo": "excepcion"
       },
       {
         "tipo": "PEPB",
-        "total": 701,
+        "total": 702,
         "grupo": "excepcion"
       },
       {
         "tipo": "PEEX",
-        "total": 512,
+        "total": 513,
         "grupo": "excepcion"
       },
       {
         "tipo": "PEIN",
-        "total": 494,
+        "total": 498,
         "grupo": "excepcion"
       },
       {
@@ -1179,7 +1183,7 @@
       },
       {
         "tipo": "PEUR",
-        "total": 113,
+        "total": 114,
         "grupo": "excepcion"
       },
       {
@@ -1204,7 +1208,7 @@
       },
       {
         "tipo": "PEAC",
-        "total": 80,
+        "total": 81,
         "grupo": "excepcion"
       },
       {
@@ -1214,7 +1218,7 @@
       },
       {
         "tipo": "CS",
-        "total": 21,
+        "total": 22,
         "grupo": "otro"
       },
       {
@@ -1242,6 +1246,6 @@
         "grupo": "otro"
       }
     ],
-    "pe_total": 3117
+    "pe_total": 3126
   }
 }
