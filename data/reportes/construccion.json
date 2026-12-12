@@ -2,7 +2,7 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2026-12-12T05:28:00.408652-04:00",
+ "actualizado": "2026-12-12T07:29:25.902269-04:00",
  "actualizado_texto": "12 de diciembre de 2026",
  "kpis": {
   "abiertas": 80,
@@ -10,7 +10,7 @@
   "valor_texto": "RD$7.9 mil millones",
   "cierran_7_dias": 53
  },
- "resumen": "Hoy el sector construcción tiene 80 licitaciones abiertas por un valor estimado de RD$7.9 mil millones, encabezadas por la Dirección de Infraestructura Escolar con dos procesos que suman RD$3 mil millones para adecuaciones de centros educativos y aulas modulares a nivel nacional. También destacan la construcción del Hospital Materno Infantil La Vega del Servicio Nacional de Salud por RD$486.4 millones y las obras de recolección de aguas residuales en la Av. Jacobo Majluta de CAASD por RD$600 millones. De las 80 oportunidades, 53 cierran en los próximos siete días, por lo que conviene priorizar la revisión de pliegos esta misma semana.",
+ "resumen": "El sector construcción registra hoy 80 licitaciones abiertas por un valor estimado de RD$7.9 mil millones, con 53 procesos que cierran en los próximos siete días. Destacan la contratación de obras de adecuación en centros educativos de la Dirección de Infraestructura Escolar por RD$1.9 mil millones, que cierra el 14 de diciembre, junto a la construcción del Hospital Materno Infantil La Vega del Servicio Nacional de Salud por RD$486.4 millones, con cierre el 30 de diciembre, y las obras de recolección de aguas residuales en la Av. Jacobo Majluta de CAASD por RD$600 millones, que cierra el 18 de diciembre. Empresarios del sector deben priorizar la revisión de estos y otros procesos próximos a vencer para no perder oportunidades de participación.",
  "subsectores": [
   {
    "nombre": "Rehabilitación y mantenimiento de edificaciones",
@@ -102,21 +102,6 @@
  ],
  "licitaciones": [
   {
-   "referencia": "ADMOTB-DAF-CM-2026-0006",
-   "institucion": "Ayuntamiento Distrital La Otra Banda",
-   "descripcion": "CONSTRUCCION DE PARADORES FOTOGRAFICOS EL PEÑON DE LOS REYES Y EL BONAO",
-   "monto": 1061249.22,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.1 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-14T08:00:00-04:00",
-   "cierre_texto": "14 de diciembre, 8:00 a.m.",
-   "dias": 2,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "COREPOL-DAF-CM-2026-0013",
    "institucion": "Comité de Retiro de la Policia Nacional",
    "descripcion": "Adquisicion servicio de pintura interior y exterior",
@@ -128,6 +113,21 @@
    "cierre_texto": "14 de diciembre, 8:00 a.m.",
    "dias": 2,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "ADMOTB-DAF-CM-2026-0006",
+   "institucion": "Ayuntamiento Distrital La Otra Banda",
+   "descripcion": "CONSTRUCCION DE PARADORES FOTOGRAFICOS EL PEÑON DE LOS REYES Y EL BONAO",
+   "monto": 1061249.22,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.1 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-14T08:00:00-04:00",
+   "cierre_texto": "14 de diciembre, 8:00 a.m.",
+   "dias": 2,
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -342,21 +342,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INDESUR-DAF-CM-2026-0025",
-   "institucion": "Instituto para el desarrollo del Suroeste",
-   "descripcion": "CONSTRUCCIÓN DE ESTACIÓN DE BOMBEROS EN EL MUNICIPIO DE VILLA CENTRAL, PROVINCIA DE BARAHONA",
-   "monto": 12550630.3,
-   "moneda": "DOP",
-   "monto_texto": "RD$12.6 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-15T12:00:00-04:00",
-   "cierre_texto": "15 de diciembre, 12:00 p.m.",
-   "dias": 3,
-   "subsector": "Edificaciones y viviendas",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "HPIC-DAF-CM-2026-0097",
    "institucion": "Hospital Provincial Inmaculada Concepción",
    "descripcion": "Adquisición de servicios de mantenimiento y reparación de aires",
@@ -387,17 +372,17 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "HSLM-DAF-CM-2026-0268",
-   "institucion": "Hospital Materno Infantil San Lorenzo de Los Minas",
-   "descripcion": "SERVICIO DE INSTALACIÓN DE DUCTOS EN ACERO INOXIDABLE",
-   "monto": 1200000.0,
+   "referencia": "INDESUR-DAF-CM-2026-0025",
+   "institucion": "Instituto para el desarrollo del Suroeste",
+   "descripcion": "CONSTRUCCIÓN DE ESTACIÓN DE BOMBEROS EN EL MUNICIPIO DE VILLA CENTRAL, PROVINCIA DE BARAHONA",
+   "monto": 12550630.3,
    "moneda": "DOP",
-   "monto_texto": "RD$1.2 millones",
+   "monto_texto": "RD$12.6 millones",
    "monto_dudoso": false,
-   "cierre": "2026-12-15T13:00:00-04:00",
-   "cierre_texto": "15 de diciembre, 1:00 p.m.",
+   "cierre": "2026-12-15T12:00:00-04:00",
+   "cierre_texto": "15 de diciembre, 12:00 p.m.",
    "dias": 3,
-   "subsector": "Materiales y equipos de construcción",
+   "subsector": "Edificaciones y viviendas",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -408,6 +393,21 @@
    "monto": 1514485.0,
    "moneda": "DOP",
    "monto_texto": "RD$1.5 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-15T13:00:00-04:00",
+   "cierre_texto": "15 de diciembre, 1:00 p.m.",
+   "dias": 3,
+   "subsector": "Materiales y equipos de construcción",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "HSLM-DAF-CM-2026-0268",
+   "institucion": "Hospital Materno Infantil San Lorenzo de Los Minas",
+   "descripcion": "SERVICIO DE INSTALACIÓN DE DUCTOS EN ACERO INOXIDABLE",
+   "monto": 1200000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.2 millones",
    "monto_dudoso": false,
    "cierre": "2026-12-15T13:00:00-04:00",
    "cierre_texto": "15 de diciembre, 1:00 p.m.",
@@ -432,6 +432,21 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "DGII-DAF-CM-2026-0133",
+   "institucion": "Dirección General Impuestos Internos",
+   "descripcion": "Servicio de remoción e instalación de lona asfáltica y aplicación de pintura reflectante en techos del CAP y garitas de seguridad de la Sede Central y Administración Local Dajabón (DGII)",
+   "monto": 2010831.64,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-15T15:00:00-04:00",
+   "cierre_texto": "15 de diciembre, 3:00 p.m.",
+   "dias": 3,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "HSLM-DAF-CM-2026-0245",
    "institucion": "Hospital Materno Infantil San Lorenzo de Los Minas",
    "descripcion": "MANTENIMIENTO DE UNIDAD DE CLIMATIZACION DEL AREA DE ENFERMERIA",
@@ -447,12 +462,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "DGII-DAF-CM-2026-0133",
-   "institucion": "Dirección General Impuestos Internos",
-   "descripcion": "Servicio de remoción e instalación de lona asfáltica y aplicación de pintura reflectante en techos del CAP y garitas de seguridad de la Sede Central y Administración Local Dajabón (DGII)",
-   "monto": 2010831.64,
+   "referencia": "AGN-DAF-CM-2026-0064",
+   "institucion": "Archivo General de la Nacion",
+   "descripcion": "CONTRATACIÓN DE SERVICIO PARA EL MANTENIMIENTO DE LA LONA ASFÁLTICA Y RESANE DE LA JUNTA DE EXPANSIÓN DEL TECHO DE ESTE ARCHIVO GENERAL DE LA NACIÓN.",
+   "monto": 900000.0,
    "moneda": "DOP",
-   "monto_texto": "RD$2 millones",
+   "monto_texto": "RD$900,000",
    "monto_dudoso": false,
    "cierre": "2026-12-15T15:00:00-04:00",
    "cierre_texto": "15 de diciembre, 3:00 p.m.",
@@ -473,21 +488,6 @@
    "cierre_texto": "15 de diciembre, 3:00 p.m.",
    "dias": 3,
    "subsector": "Edificaciones y viviendas",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "AGN-DAF-CM-2026-0064",
-   "institucion": "Archivo General de la Nacion",
-   "descripcion": "CONTRATACIÓN DE SERVICIO PARA EL MANTENIMIENTO DE LA LONA ASFÁLTICA Y RESANE DE LA JUNTA DE EXPANSIÓN DEL TECHO DE ESTE ARCHIVO GENERAL DE LA NACIÓN.",
-   "monto": 900000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$900,000",
-   "monto_dudoso": false,
-   "cierre": "2026-12-15T15:00:00-04:00",
-   "cierre_texto": "15 de diciembre, 3:00 p.m.",
-   "dias": 3,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -522,21 +522,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MICM-DAF-CM-2026-0124",
-   "institucion": "Ministerio de Industria, Comercio y Mipymes",
-   "descripcion": "Contratación de mantenimientos preventivos, correctivos, predictivos y de emergencia para el sistema hidrosanitario de esta torre MICM - Compras Verdes- Exclusivo para MiPymes.",
-   "monto": 1699200.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.7 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-16T10:00:00-04:00",
-   "cierre_texto": "16 de diciembre, 10:00 a.m.",
-   "dias": 4,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "INEFI-CCC-CP-2026-0048",
    "institucion": "Instituto Nacional de Educacion Fisica",
    "descripcion": "SUMINISTRO E INSTALACION DE PISOS SINTETICOS PARA MULTIUSOS (ORDEN ABIERTA) EXCLUSIVAMENTE PARA MIPYMES MUJER",
@@ -549,6 +534,21 @@
    "dias": 4,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CP",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MICM-DAF-CM-2026-0124",
+   "institucion": "Ministerio de Industria, Comercio y Mipymes",
+   "descripcion": "Contratación de mantenimientos preventivos, correctivos, predictivos y de emergencia para el sistema hidrosanitario de esta torre MICM - Compras Verdes- Exclusivo para MiPymes.",
+   "monto": 1699200.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.7 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-16T10:00:00-04:00",
+   "cierre_texto": "16 de diciembre, 10:00 a.m.",
+   "dias": 4,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -642,21 +642,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "AGRICULTURA-CCC-CP-2026-0034",
-   "institucion": "Ministerio de Agricultura",
-   "descripcion": "SUMINISTRO, INSTALACIÓN Y PUESTA EN OPERACIÓN DE UN SISTEMA DE BOMBEO PARA RIEGO PARA LA ESTACIÓN EXPERIMENTAL BIO-ARROZ PALO VERDE, MONTECRISTI, DE LA DIRECCIÓN DEL ARROZ (BIO-ARROZ)",
-   "monto": 4602000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$4.6 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-17T10:00:00-04:00",
-   "cierre_texto": "17 de diciembre, 10:00 a.m.",
-   "dias": 5,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "Dpto. Aeroportuario-DAF-CM-2026-0036",
    "institucion": "Departamento Aeroportuario",
    "descripcion": "Mantenimiento Preventivo, Correctivo, Generadores Eléctricos y Ascensores",
@@ -672,18 +657,18 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "UASD-DAF-CM-2026-0079",
-   "institucion": "Universidad Autonoma de Santo Domingo",
-   "descripcion": "TRABAJOS DE IMPERMEABILIZACIÓN DE TECHOS EN EDIFICICACIONES DE LA UASD SEDE Y ALGUNOS RECINTOS (DESTINADO A MIPYMES)",
-   "monto": 53294443.42,
+   "referencia": "AGRICULTURA-CCC-CP-2026-0034",
+   "institucion": "Ministerio de Agricultura",
+   "descripcion": "SUMINISTRO, INSTALACIÓN Y PUESTA EN OPERACIÓN DE UN SISTEMA DE BOMBEO PARA RIEGO PARA LA ESTACIÓN EXPERIMENTAL BIO-ARROZ PALO VERDE, MONTECRISTI, DE LA DIRECCIÓN DEL ARROZ (BIO-ARROZ)",
+   "monto": 4602000.0,
    "moneda": "DOP",
-   "monto_texto": "RD$53.3 millones",
+   "monto_texto": "RD$4.6 millones",
    "monto_dudoso": false,
    "cierre": "2026-12-17T10:00:00-04:00",
    "cierre_texto": "17 de diciembre, 10:00 a.m.",
    "dias": 5,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CP",
    "url": "javascript:void(0);"
   },
   {
@@ -698,6 +683,21 @@
    "cierre_texto": "17 de diciembre, 10:00 a.m.",
    "dias": 5,
    "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "UASD-DAF-CM-2026-0079",
+   "institucion": "Universidad Autonoma de Santo Domingo",
+   "descripcion": "TRABAJOS DE IMPERMEABILIZACIÓN DE TECHOS EN EDIFICICACIONES DE LA UASD SEDE Y ALGUNOS RECINTOS (DESTINADO A MIPYMES)",
+   "monto": 53294443.42,
+   "moneda": "DOP",
+   "monto_texto": "RD$53.3 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-17T10:00:00-04:00",
+   "cierre_texto": "17 de diciembre, 10:00 a.m.",
+   "dias": 5,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -747,10 +747,10 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "SISALRIL-DAF-CM-2026-0054",
-   "institucion": "Superintendencia de Salud y Riesgos Laborales",
-   "descripcion": "Contratación del Servicio de mantenimiento preventivo y correctivo de los Generadores Eléctricos y Banco de Transformadores de la SISALRIL. Dirigido a MiPymes.",
-   "monto": 1550000.0,
+   "referencia": "DGAP-DAF-CM-2026-0285",
+   "institucion": "Dirección General de Aduanas y Puertos",
+   "descripcion": "Readecuación de baños comunes de Administración DGA en San Pedro de Macorís.",
+   "monto": 1611958.7,
    "moneda": "DOP",
    "monto_texto": "RD$1.6 millones",
    "monto_dudoso": false,
@@ -762,10 +762,10 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "DGAP-DAF-CM-2026-0285",
-   "institucion": "Dirección General de Aduanas y Puertos",
-   "descripcion": "Readecuación de baños comunes de Administración DGA en San Pedro de Macorís.",
-   "monto": 1611958.7,
+   "referencia": "SISALRIL-DAF-CM-2026-0054",
+   "institucion": "Superintendencia de Salud y Riesgos Laborales",
+   "descripcion": "Contratación del Servicio de mantenimiento preventivo y correctivo de los Generadores Eléctricos y Banco de Transformadores de la SISALRIL. Dirigido a MiPymes.",
+   "monto": 1550000.0,
    "moneda": "DOP",
    "monto_texto": "RD$1.6 millones",
    "monto_dudoso": false,
@@ -792,21 +792,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "DGAP-DAF-CM-2026-0286",
-   "institucion": "Dirección General de Aduanas y Puertos",
-   "descripcion": "Suministro e instalación de techo en plafón y readecuación de lobby, Adm. San Pedro de Macorís DGA.",
-   "monto": 1238901.79,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.2 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-17T13:00:00-04:00",
-   "cierre_texto": "17 de diciembre, 1:00 p.m.",
-   "dias": 5,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "INABIMA-DAF-CM-2026-0049",
    "institucion": "Instituto Nacional de Bienestar Magisterial",
    "descripcion": "CONTRTATACIÓN DE EMPRESA PARA CONSTRUCCIÓN DE ESCALERA DE EMERGENCIA",
@@ -818,6 +803,21 @@
    "cierre_texto": "17 de diciembre, 1:00 p.m.",
    "dias": 5,
    "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "DGAP-DAF-CM-2026-0286",
+   "institucion": "Dirección General de Aduanas y Puertos",
+   "descripcion": "Suministro e instalación de techo en plafón y readecuación de lobby, Adm. San Pedro de Macorís DGA.",
+   "monto": 1238901.79,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-17T13:00:00-04:00",
+   "cierre_texto": "17 de diciembre, 1:00 p.m.",
+   "dias": 5,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -912,21 +912,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "ISFODOSU-CCC-CP-2026-0017",
-   "institucion": "Instituto Superior de Formación Docente Salomé Ureña",
-   "descripcion": "Mantenimiento e Instalación de Recubrimiento de Superficie Sintética Suspendida para las Canchas Deportivas del Recinto Luís Napoleón Núñez Molina (LNNM), (Ítem Desierto del Proceso Ref. ISFODOSUCCC-L",
-   "monto": 6357659.49,
-   "moneda": "DOP",
-   "monto_texto": "RD$6.4 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-21T12:00:00-04:00",
-   "cierre_texto": "21 de diciembre, 12:00 p.m.",
-   "dias": 9,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "EDEESTE-CCC-LPN-2026-0026",
    "institucion": "Empresa Distribuidora de Electricidad del Este, S.A.",
    "descripcion": "Contratación de Obras de Rehabilitación de Redes de Distribución Eléctrica y Normalización de Suministros en los Circuitos INVI01, VIME03 e HI3804B, financiado por la Corporación Andina de Fomento (CA",
@@ -939,6 +924,21 @@
    "dias": 9,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "ISFODOSU-CCC-CP-2026-0017",
+   "institucion": "Instituto Superior de Formación Docente Salomé Ureña",
+   "descripcion": "Mantenimiento e Instalación de Recubrimiento de Superficie Sintética Suspendida para las Canchas Deportivas del Recinto Luís Napoleón Núñez Molina (LNNM), (Ítem Desierto del Proceso Ref. ISFODOSUCCC-L",
+   "monto": 6357659.49,
+   "moneda": "DOP",
+   "monto_texto": "RD$6.4 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-21T12:00:00-04:00",
+   "cierre_texto": "21 de diciembre, 12:00 p.m.",
+   "dias": 9,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CP",
    "url": "javascript:void(0);"
   },
   {
