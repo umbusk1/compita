@@ -1,25 +1,25 @@
 {
-  "ultima_actualizacion": "2026-12-14 17:03:44",
+  "ultima_actualizacion": "2026-12-14 20:22:39",
   "stats": {
-    "total": 75926,
+    "total": 76083,
     "por_estado": {
-      "abiertas": 75926,
+      "abiertas": 76083,
       "todas": {
         "Suspended": 7,
-        "NonAwarded": 141,
+        "NonAwarded": 142,
         "Canceled": 223,
         "Proceso cancelado": 59,
         "Proceso adjudicado y celebrado": 1904,
-        "Awarded": 22189,
-        "ClosedForReplies": 19681,
+        "Awarded": 22321,
+        "ClosedForReplies": 19730,
         "Proceso publicado": 510,
-        "Published": 30776,
+        "Published": 30751,
         "Proceso con etapa cerrada": 386,
         "Suspendido": 3,
         "Proceso desierto": 47
       }
     },
-    "promedio_diario": 279.1
+    "promedio_diario": 279.7
   },
   "por_dia": [
     {
@@ -972,23 +972,23 @@
     },
     {
       "fecha": "2026-12-14",
-      "cantidad": 321
+      "cantidad": 439
     },
     {
       "fecha": "2026-12-15",
-      "cantidad": 149
+      "cantidad": 154
     },
     {
       "fecha": "2026-12-16",
-      "cantidad": 115
+      "cantidad": 119
     },
     {
       "fecha": "2026-12-17",
-      "cantidad": 109
+      "cantidad": 112
     },
     {
       "fecha": "2026-12-18",
-      "cantidad": 43
+      "cantidad": 63
     },
     {
       "fecha": "2026-12-21",
@@ -996,7 +996,7 @@
     },
     {
       "fecha": "2026-12-22",
-      "cantidad": 6
+      "cantidad": 9
     },
     {
       "fecha": "2026-12-23",
@@ -1088,15 +1088,15 @@
     },
     {
       "fecha": "2027-02-02",
-      "cantidad": 11
+      "cantidad": 12
     },
     {
       "fecha": "2027-02-03",
-      "cantidad": 7
+      "cantidad": 9
     },
     {
       "fecha": "2027-02-04",
-      "cantidad": 3
+      "cantidad": 4
     },
     {
       "fecha": "2027-02-09",
@@ -1113,16 +1113,16 @@
   ],
   "competitividad": {
     "actualizado": "2026-12-14",
-    "total": 75926,
+    "total": 76083,
     "tipos": [
       {
         "tipo": "CD",
-        "total": 48489,
+        "total": 48617,
         "grupo": "directa"
       },
       {
         "tipo": "CM",
-        "total": 20149,
+        "total": 20166,
         "grupo": "competitivo",
         "prom": 5,
         "p25": 3,
@@ -1131,7 +1131,7 @@
       },
       {
         "tipo": "CP",
-        "total": 2504,
+        "total": 2505,
         "grupo": "competitivo",
         "prom": 9,
         "p25": 7,
@@ -1140,7 +1140,7 @@
       },
       {
         "tipo": "LPN",
-        "total": 1039,
+        "total": 1043,
         "grupo": "competitivo",
         "prom": 43,
         "p25": 42,
@@ -1154,22 +1154,22 @@
       },
       {
         "tipo": "PEPB",
-        "total": 707,
+        "total": 709,
         "grupo": "excepcion"
       },
       {
         "tipo": "PEEX",
-        "total": 516,
+        "total": 518,
         "grupo": "excepcion"
       },
       {
         "tipo": "PEIN",
-        "total": 501,
+        "total": 502,
         "grupo": "excepcion"
       },
       {
         "tipo": "DAF",
-        "total": 282,
+        "total": 283,
         "grupo": "otro"
       },
       {
@@ -1188,7 +1188,7 @@
       },
       {
         "tipo": "PEPS",
-        "total": 104,
+        "total": 105,
         "grupo": "excepcion"
       },
       {
@@ -1246,6 +1246,6 @@
         "grupo": "otro"
       }
     ],
-    "pe_total": 3141
+    "pe_total": 3147
   }
 }
