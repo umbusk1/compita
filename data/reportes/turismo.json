@@ -2,15 +2,15 @@
  "clave": "turismo",
  "titulo": "Turismo, hotelería y gastronomía",
  "subtitulo": "Hoteles, salones y catering para eventos del Estado, además de infraestructura turística",
- "actualizado": "2026-12-15T09:51:53.401752-04:00",
+ "actualizado": "2026-12-15T11:42:03.940922-04:00",
  "actualizado_texto": "15 de diciembre de 2026",
  "kpis": {
   "abiertas": 31,
-  "valor_total": 421948888,
-  "valor_texto": "RD$421.9 millones",
+  "valor_total": 383548888,
+  "valor_texto": "RD$383.5 millones",
   "cierran_7_dias": 24
  },
- "resumen": "El sector de turismo, hotelería y gastronomía registra hoy 31 licitaciones abiertas por un valor estimado de RD$421.9 millones, con 24 de ellas cerrando en los próximos siete días. Destaca la contratación de servicios de alimentación del Ministerio de Deportes, Educación Física y Recreación por RD$241.9 millones, muy por encima del resto del mercado, seguida por el Ministerio de la Vivienda, Hábitat y Edificaciones con RD$65 millones y el Ministerio de Relaciones Exteriores con RD$40 millones para producción de eventos. Empresarios del sector deben prestar atención a los plazos ajustados, ya que la mayoría de las oportunidades de menor monto, dirigidas en varios casos a MiPymes, cierran entre el 15 y el 17 de diciembre.",
+ "resumen": "Hoy el sector turismo, hotelería y gastronomía registra 31 licitaciones abiertas por un valor estimado de RD$383.5 millones, con 24 de ellas cerrando en los próximos 7 días. La oportunidad más destacada es la del Ministerio de Deportes, Educación Física y Recreación, que busca contratar servicios de alimentación para deportistas por RD$241.9 millones con cierre el 22 de enero, seguida por el Ministerio de la Vivienda, Hábitat y Edificaciones con RD$65 millones para alimentación de personal y el Ayuntamiento Santo Domingo Este con RD$18 millones en servicios de catering. Empresarios del sector deben prestar atención inmediata a las licitaciones que cierran este 15, 16 y 17 de diciembre, varias de ellas dirigidas específicamente a MiPymes en alimentación, montaje y organización de eventos.",
  "subsectores": [
   {
    "nombre": "Alimentación, catering y restaurantes",
@@ -28,8 +28,8 @@
  "cierres_por_dia": [
   {
    "fecha": "2026-12-15",
-   "cantidad": 8,
-   "valor": 50612000
+   "cantidad": 7,
+   "valor": 10612000
   },
   {
    "fecha": "2026-12-16",
@@ -48,8 +48,8 @@
   },
   {
    "fecha": "2026-12-21",
-   "cantidad": 1,
-   "valor": 2000000
+   "cantidad": 2,
+   "valor": 3600000
   },
   {
    "fecha": "2027-01-07",
@@ -58,21 +58,6 @@
   }
  ],
  "licitaciones": [
-  {
-   "referencia": "MIREX-CCC-LPN-2026-0005",
-   "institucion": "Ministerio de Relaciones Exteriores",
-   "descripcion": "Contratación de los Servicios de Producción de Eventos para Actividades de este Ministerio de Relaciones Exteriores (MIREX).",
-   "monto": 40000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$40 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-15T10:00:00-04:00",
-   "cierre_texto": "15 de diciembre, 10:00 a.m.",
-   "dias": 0,
-   "subsector": "Eventos y actividades",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
   {
    "referencia": "HRT-DAF-CM-2026-0112",
    "institucion": "Hospital Regional Taiwán",
@@ -419,6 +404,21 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "INEFI-DAF-CM-2026-0071",
+   "institucion": "Instituto Nacional de Educacion Fisica",
+   "descripcion": "PRODUCCION, MONTAJE Y LOGISTICA PARA INAUGURACION (EXCLUSIVAMENTE PARA MIPYMES MUJER)",
+   "monto": 1600000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.6 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-21T10:00:00-04:00",
+   "cierre_texto": "21 de diciembre, 10:00 a.m.",
+   "dias": 6,
+   "subsector": "Eventos y actividades",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "MIVHED-CCC-LPN-2026-0023",
    "institucion": "Ministerio de la Vivienda, Hábitat y Edificaciones",
    "descripcion": "Contratación del Servicio de Alimentación para el Personal de Servicios Generales y de Apoyo del Ministerio de la Vivienda, Hábitat y Edificaciones (MIVHED), Sede Central y Regional Santiago.",
@@ -527,8 +527,8 @@
  "mercado": {
   "desde": "enero de 2026",
   "total": {
-   "cantidad": 1779,
-   "valor": 5654814594,
+   "cantidad": 1780,
+   "valor": 5656414594,
    "valor_texto": "RD$5.7 mil millones"
   },
   "meses": [
@@ -612,9 +612,9 @@
    {
     "mes": "2026-12",
     "etiqueta": "Dic",
-    "cantidad": 95,
-    "valor": 407974118,
-    "valor_texto": "RD$408 millones"
+    "cantidad": 96,
+    "valor": 409574118,
+    "valor_texto": "RD$409.6 millones"
    }
   ],
   "instituciones": [
@@ -661,16 +661,16 @@
     "valor_texto": "RD$51.9 millones"
    },
    {
+    "nombre": "Instituto Nacional de Educacion Fisica",
+    "cantidad": 25,
+    "valor": 75639990,
+    "valor_texto": "RD$75.6 millones"
+   },
+   {
     "nombre": "Procuraduría General de la República",
     "cantidad": 24,
     "valor": 48950000,
     "valor_texto": "RD$49 millones"
-   },
-   {
-    "nombre": "Instituto Nacional de Educacion Fisica",
-    "cantidad": 24,
-    "valor": 74039990,
-    "valor_texto": "RD$74 millones"
    },
    {
     "nombre": "Ministerio de Turismo",
@@ -682,8 +682,8 @@
   "subsectores": [
    {
     "nombre": "Eventos y actividades",
-    "cantidad": 810,
-    "valor": 1934020763,
+    "cantidad": 811,
+    "valor": 1935620763,
     "valor_texto": "RD$1.9 mil millones"
    },
    {
@@ -715,7 +715,7 @@
    "mediana": 6,
    "p25": 5,
    "p75": 7,
-   "muestras": 1779
+   "muestras": 1780
   }
  }
 }
