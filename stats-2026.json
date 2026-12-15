@@ -1,25 +1,25 @@
 {
-  "ultima_actualizacion": "2026-12-15 11:37:03",
+  "ultima_actualizacion": "2026-12-15 13:24:22",
   "stats": {
-    "total": 76139,
+    "total": 76179,
     "por_estado": {
-      "abiertas": 76139,
+      "abiertas": 76179,
       "todas": {
         "Suspended": 7,
-        "NonAwarded": 142,
-        "Canceled": 223,
+        "NonAwarded": 145,
+        "Canceled": 224,
         "Proceso cancelado": 59,
         "Proceso adjudicado y celebrado": 1904,
-        "Awarded": 22364,
-        "ClosedForReplies": 19720,
+        "Awarded": 22419,
+        "ClosedForReplies": 19763,
         "Proceso publicado": 510,
-        "Published": 30774,
+        "Published": 30712,
         "Proceso con etapa cerrada": 386,
         "Suspendido": 3,
         "Proceso desierto": 47
       }
     },
-    "promedio_diario": 279.9
+    "promedio_diario": 280.1
   },
   "por_dia": [
     {
@@ -972,15 +972,15 @@
     },
     {
       "fecha": "2026-12-14",
-      "cantidad": 466
+      "cantidad": 465
     },
     {
       "fecha": "2026-12-15",
-      "cantidad": 158
+      "cantidad": 189
     },
     {
       "fecha": "2026-12-16",
-      "cantidad": 119
+      "cantidad": 122
     },
     {
       "fecha": "2026-12-17",
@@ -992,11 +992,11 @@
     },
     {
       "fecha": "2026-12-21",
-      "cantidad": 20
+      "cantidad": 25
     },
     {
       "fecha": "2026-12-22",
-      "cantidad": 12
+      "cantidad": 13
     },
     {
       "fecha": "2026-12-23",
@@ -1008,7 +1008,7 @@
     },
     {
       "fecha": "2026-12-28",
-      "cantidad": 5
+      "cantidad": 6
     },
     {
       "fecha": "2026-12-29",
@@ -1113,16 +1113,16 @@
   ],
   "competitividad": {
     "actualizado": "2026-12-15",
-    "total": 76139,
+    "total": 76179,
     "tipos": [
       {
         "tipo": "CD",
-        "total": 48645,
+        "total": 48678,
         "grupo": "directa"
       },
       {
         "tipo": "CM",
-        "total": 20186,
+        "total": 20192,
         "grupo": "competitivo",
         "prom": 5,
         "p25": 3,
@@ -1218,7 +1218,7 @@
       },
       {
         "tipo": "CS",
-        "total": 26,
+        "total": 27,
         "grupo": "otro"
       },
       {
