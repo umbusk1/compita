@@ -2,35 +2,26 @@
  "clave": "turismo",
  "titulo": "Turismo, hotelería y gastronomía",
  "subtitulo": "Hoteles, salones y catering para eventos del Estado, además de infraestructura turística",
- "actualizado": "2026-12-16T05:37:41.065082-04:00",
+ "actualizado": "2026-12-16T19:58:49.843656-04:00",
  "actualizado_texto": "16 de diciembre de 2026",
  "kpis": {
-  "abiertas": 26,
-  "valor_total": 374959947,
-  "valor_texto": "RD$375 millones",
-  "cierran_7_dias": 19
+  "abiertas": 20,
+  "valor_total": 371346027,
+  "valor_texto": "RD$371.3 millones",
+  "cierran_7_dias": 12
  },
- "resumen": "El sector turismo, hotelería y gastronomía mantiene 26 licitaciones abiertas por un valor total de RD$375 millones, con 19 de ellas cerrando en los próximos siete días. Destaca la contratación del Ministerio de Deportes, Educación Física y Recreación para alimentación de deportistas por RD$241.9 millones, muy por encima del resto, seguida por el Ministerio de la Vivienda, Hábitat y Edificaciones con RD$65 millones para su personal, y el Ayuntamiento Santo Domingo Este con RD$18 millones en servicios de catering. Con la mayoría de los procesos cerrando esta semana, las empresas del sector deben revisar pliegos y preparar ofertas sin demora.",
+ "resumen": "El sector de turismo, hotelería y gastronomía registra hoy 20 licitaciones abiertas por un valor estimado de RD$371.3 millones, lideradas por la contratación de alimentación para deportistas del Ministerio de Deportes, Educación Física y Recreación (RD$241.9 millones, cierra 22 de enero) y el servicio de alimentación del Ministerio de la Vivienda, Hábitat y Edificaciones (RD$65 millones, cierra 7 de enero). También destaca la contratación de catering del Ayuntamiento Santo Domingo Este, valorada en RD$18 millones y con cierre el 20 de enero. De las 20 oportunidades activas, 12 cierran en los próximos siete días, por lo que los empresarios interesados deben revisar plazos y requisitos sin demora.",
  "subsectores": [
   {
    "nombre": "Alimentación, catering y restaurantes",
-   "cantidad": 17
+   "cantidad": 14
   },
   {
    "nombre": "Eventos y actividades",
-   "cantidad": 8
-  },
-  {
-   "nombre": "Promoción y gestión turística",
-   "cantidad": 1
+   "cantidad": 6
   }
  ],
  "cierres_por_dia": [
-  {
-   "fecha": "2026-12-16",
-   "cantidad": 7,
-   "valor": 18831920
-  },
   {
    "fecha": "2026-12-17",
    "cantidad": 5,
@@ -53,111 +44,6 @@
   }
  ],
  "licitaciones": [
-  {
-   "referencia": "IDAC-CCC-CP-2026-0031",
-   "institucion": "Instituto Dominicano de Aviación Civíl",
-   "descripcion": "Contratación de agencia de viajes para gestión de reservas en hoteles a nivel nacional",
-   "monto": 10000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$10 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-16T10:00:00-04:00",
-   "cierre_texto": "16 de diciembre, 10:00 a.m.",
-   "dias": 0,
-   "subsector": "Promoción y gestión turística",
-   "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "MISPAS-DAF-CM-2026-0237",
-   "institucion": "Ministerio de Salud Pública y Asistencia Social",
-   "descripcion": "Servicios de Catering/Refrigerios, dirigidos a Mipymes Mujer,(Compras Verdes)",
-   "monto": 2010000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$2 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-16T10:40:00-04:00",
-   "cierre_texto": "16 de diciembre, 10:40 a.m.",
-   "dias": 0,
-   "subsector": "Alimentación, catering y restaurantes",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "IDAC-CCC-CP-2026-0038",
-   "institucion": "Instituto Dominicano de Aviación Civíl",
-   "descripcion": "CONTRATACIÓN DE EMPRESA PARA LOS SERVICIOS DE ALMUERZOS DEL PERSONAL DE SEGURIDAD DE LA INSTITUCION. DIRIGIDO A MIPYMES.",
-   "monto": 2825520.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$2.8 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-16T11:00:00-04:00",
-   "cierre_texto": "16 de diciembre, 11:00 a.m.",
-   "dias": 0,
-   "subsector": "Alimentación, catering y restaurantes",
-   "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "MINERD-DAF-CM-2026-0537",
-   "institucion": "Ministerio de Educación",
-   "descripcion": "Contratación de Servicio de salón, montaje y alimentación para encuentro institucional del Departamento de Organización de eventos. Dirigido a MiPymes.",
-   "monto": 2010000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$2 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-16T12:00:00-04:00",
-   "cierre_texto": "16 de diciembre, 12:00 p.m.",
-   "dias": 0,
-   "subsector": "Eventos y actividades",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "DCD-DAF-CM-2026-0031",
-   "institucion": "Defensa Civil Dominicana",
-   "descripcion": "Contratación de eventos; catering para almuerzo de cuatrocientos cincuenta (450) personas, dirigido a los directores provinciales y municipales de la Defensa Civil, que se llevará a cabo el 22 de dici",
-   "monto": 486400.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$486,400",
-   "monto_dudoso": false,
-   "cierre": "2026-12-16T12:30:00-04:00",
-   "cierre_texto": "16 de diciembre, 12:30 p.m.",
-   "dias": 0,
-   "subsector": "Alimentación, catering y restaurantes",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "DCD-DAF-CM-2026-0032",
-   "institucion": "Defensa Civil Dominicana",
-   "descripcion": "Contratación del servicio de alquiler de mobiliario, incluyendo sillas tipo Tiffany, mesas, cubertería, cristalería, mantelería, artículos decorativos, equipos de sonido y servicio de cuarenta (40) ca",
-   "monto": 700000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$700,000",
-   "monto_dudoso": false,
-   "cierre": "2026-12-16T16:40:00-04:00",
-   "cierre_texto": "16 de diciembre, 4:40 p.m.",
-   "dias": 0,
-   "subsector": "Eventos y actividades",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "HGDVC-DAF-CM-2026-0129",
-   "institucion": "Hospital General Dr. Vinicio Calventi",
-   "descripcion": "Servicio de Catering para Almuerzo Navideño Dirigido a Mipymes",
-   "monto": 800000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$800,000",
-   "monto_dudoso": false,
-   "cierre": "2026-12-16T17:50:00-04:00",
-   "cierre_texto": "16 de diciembre, 5:50 p.m.",
-   "dias": 0,
-   "subsector": "Alimentación, catering y restaurantes",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
   {
    "referencia": "ETED-DAF-CM-2026-0216",
    "institucion": "Empresa de Transmisión Eléctrica Dominicana",
@@ -429,6 +315,21 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "CULTURA-CCC-LPN-2026-0002",
+   "institucion": "Ministerio de Cultura",
+   "descripcion": "“CONTRATACIÓN DE SERVICIOS DE CATERING PARA SER UTILIZADOS EN DIFERENTES ACTIVIDADES DEL MINISTERIO Y SUS DEPENDENCIAS, BAJO EL CRITERIO DE COMPRAS SOSTENIBLES\".",
+   "monto": 15218000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$15.2 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-05T10:00:00-04:00",
+   "cierre_texto": "5 de febrero, 10:00 a.m.",
+   "dias": 51,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "SUPERATE-DAF-CM-2026-0097",
    "institucion": "Dirección de Desarrollo Social Supérate",
    "descripcion": "CONTRACION DE SERVICIOS DE MERIENDAS PARA CLUBES DE CHICAS, EN SANTO DOMINGO DIRIGIDO A MIPYMES.",
@@ -447,8 +348,8 @@
  "mercado": {
   "desde": "enero de 2026",
   "total": {
-   "cantidad": 1782,
-   "valor": 5658437653,
+   "cantidad": 1783,
+   "valor": 5673655653,
    "valor_texto": "RD$5.7 mil millones"
   },
   "meses": [
@@ -532,9 +433,9 @@
    {
     "mes": "2026-12",
     "etiqueta": "Dic",
-    "cantidad": 98,
-    "valor": 411597176,
-    "valor_texto": "RD$411.6 millones"
+    "cantidad": 99,
+    "valor": 426815176,
+    "valor_texto": "RD$426.8 millones"
    }
   ],
   "instituciones": [
@@ -593,10 +494,10 @@
     "valor_texto": "RD$49 millones"
    },
    {
-    "nombre": "Ministerio de Turismo",
-    "cantidad": 23,
-    "valor": 39673640,
-    "valor_texto": "RD$39.7 millones"
+    "nombre": "Ministerio de Cultura",
+    "cantidad": 24,
+    "valor": 58608255,
+    "valor_texto": "RD$58.6 millones"
    }
   ],
   "subsectores": [
@@ -608,8 +509,8 @@
    },
    {
     "nombre": "Alimentación, catering y restaurantes",
-    "cantidad": 746,
-    "valor": 2528824920,
+    "cantidad": 747,
+    "valor": 2544042920,
     "valor_texto": "RD$2.5 mil millones"
    },
    {
@@ -635,7 +536,7 @@
    "mediana": 6,
    "p25": 5,
    "p75": 7,
-   "muestras": 1782
+   "muestras": 1783
   }
  }
 }
