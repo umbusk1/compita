@@ -2,23 +2,23 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2026-12-17T20:59:08.710774-04:00",
- "actualizado_texto": "17 de diciembre de 2026",
+ "actualizado": "2026-12-18T17:53:37.211177-04:00",
+ "actualizado_texto": "18 de diciembre de 2026",
  "kpis": {
-  "abiertas": 74,
-  "valor_total": 8405562895,
-  "valor_texto": "RD$8.4 mil millones",
-  "cierran_7_dias": 38
+  "abiertas": 72,
+  "valor_total": 20629166558,
+  "valor_texto": "RD$20.6 mil millones",
+  "cierran_7_dias": 32
  },
- "resumen": "El sector construcción registra hoy 74 licitaciones abiertas por un valor estimado de RD$8.4 mil millones, con 38 de ellas cerrando en los próximos siete días. Entre las de mayor envergadura destacan la contratación de aulas modulares de la Dirección de Infraestructura Escolar por RD$1.1 mil millones, las obras de recolección de aguas residuales en la Av. Jacobo Majluta a cargo de CAASD por RD$600 millones, y la protección contra inundaciones del río Joba del INDRHI por RD$578.3 millones. Con más de la mitad de los procesos próximos a vencer, las empresas interesadas deben priorizar la revisión de pliegos y la preparación de ofertas sin demora.",
+ "resumen": "El sector construcción registra hoy 72 licitaciones abiertas por un valor estimado de RD$20.6 mil millones, con 32 de ellas cerrando en los próximos siete días. Destaca la contratación de obras viales y suministro de hormigón asfáltico del Ministerio de Obras Públicas y Comunicaciones por RD$12 mil millones, junto al suministro de aulas modulares de la Dirección de Infraestructura Escolar por RD$1.1 mil millones y la protección contra inundaciones del río Joba a cargo del Instituto Nacional de Recursos Hidráulicos por RD$578.3 millones. Empresarios del sector deben prestar atención a los plazos de cierre más inmediatos, pues varias oportunidades de alto valor vencen antes de mediados de febrero.",
  "subsectores": [
   {
-   "nombre": "Rehabilitación y mantenimiento de edificaciones",
-   "cantidad": 29
+   "nombre": "Obras civiles e infraestructura",
+   "cantidad": 28
   },
   {
-   "nombre": "Obras civiles e infraestructura",
-   "cantidad": 25
+   "nombre": "Rehabilitación y mantenimiento de edificaciones",
+   "cantidad": 27
   },
   {
    "nombre": "Materiales y equipos de construcción",
@@ -26,19 +26,14 @@
   },
   {
    "nombre": "Edificaciones y viviendas",
-   "cantidad": 6
+   "cantidad": 4
   },
   {
    "nombre": "Diseño, supervisión y estudios técnicos",
-   "cantidad": 2
+   "cantidad": 1
   }
  ],
  "cierres_por_dia": [
-  {
-   "fecha": "2026-12-18",
-   "cantidad": 10,
-   "valor": 635308525
-  },
   {
    "fecha": "2026-12-21",
    "cantidad": 11,
@@ -55,6 +50,11 @@
    "valor": 24460354
   },
   {
+   "fecha": "2026-12-24",
+   "cantidad": 4,
+   "valor": 6158350
+  },
+  {
    "fecha": "2026-12-28",
    "cantidad": 2,
    "valor": 54790409
@@ -66,8 +66,13 @@
   },
   {
    "fecha": "2026-12-30",
-   "cantidad": 2,
-   "valor": 499664853
+   "cantidad": 1,
+   "valor": 486381025
+  },
+  {
+   "fecha": "2027-01-05",
+   "cantidad": 1,
+   "valor": 13283828
   },
   {
    "fecha": "2027-01-06",
@@ -107,153 +112,18 @@
  ],
  "licitaciones": [
   {
-   "referencia": "EGEHID-DAF-CM-2026-0092",
-   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
-   "descripcion": "Terminación Casa de la Cultura, Municipio de Palenque, San Cristóbal",
-   "monto": 13530000.0,
+   "referencia": "MOPC-CCC-LPN-2026-0020",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMENTO DEL LABORATORIO PARA PRUEBAS Y ENSAYOS A MATERIALES DE CONSTRUCCIÓN Y SUELOS Y SUS COMPONENTES PARA LA DIRECCIÓN DE CALIDAD DE MATERIALES Y GEOTECNIA",
+   "monto": 55323244.03,
    "moneda": "DOP",
-   "monto_texto": "RD$13.5 millones",
+   "monto_texto": "RD$55.3 millones",
    "monto_dudoso": false,
-   "cierre": "2026-12-18T10:00:00-04:00",
-   "cierre_texto": "18 de diciembre, 10:00 a.m.",
-   "dias": 1,
-   "subsector": "Edificaciones y viviendas",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "CAASD-CCC-LPN-2026-0011",
-   "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
-   "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA LA RECOLECCIÓN DE AGUAS RESIDUALES AV. JACOBO MAJLUTA, FASE II",
-   "monto": 600000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$600 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-18T12:00:00-04:00",
-   "cierre_texto": "18 de diciembre, 12:00 p.m.",
-   "dias": 1,
-   "subsector": "Obras civiles e infraestructura",
+   "cierre": "2026-12-21T10:00:00-04:00",
+   "cierre_texto": "21 de diciembre, 10:00 a.m.",
+   "dias": 3,
+   "subsector": "Materiales y equipos de construcción",
    "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "CEMADOJA-DAF-CM-2026-0058",
-   "institucion": "Centro Educacion Medica de Amistad Dominico-Japonesa",
-   "descripcion": "CORRECION DE FALLA ESTRUCTURALES , SUSTITUCION DE MEMBRANAS ASFALTICAS Y DRENAJE PLUVIALES",
-   "monto": 1360637.3,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.4 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-18T12:00:00-04:00",
-   "cierre_texto": "18 de diciembre, 12:00 p.m.",
-   "dias": 1,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "JDMHD-DAF-CM-2026-0002",
-   "institucion": "Junta Municipal del Distrito de Hato Damas",
-   "descripcion": "Contratación para la construcción de bordillos correspondiente al Plan Nacional de Infraestructura Peatonal, para el Distrito Municipal Hato Damas.",
-   "monto": 4465646.69,
-   "moneda": "DOP",
-   "monto_texto": "RD$4.5 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-18T12:00:00-04:00",
-   "cierre_texto": "18 de diciembre, 12:00 p.m.",
-   "dias": 1,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "DGAP-DAF-CM-2026-0285",
-   "institucion": "Dirección General de Aduanas y Puertos",
-   "descripcion": "Readecuación de baños comunes de Administración DGA en San Pedro de Macorís.",
-   "monto": 1611958.7,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.6 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-18T12:00:00-04:00",
-   "cierre_texto": "18 de diciembre, 12:00 p.m.",
-   "dias": 1,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "TRABAJO-DAF-CM-2026-0055",
-   "institucion": "Ministerio de Trabajo",
-   "descripcion": "Contratación de los servicios de un ingeniero civil o compañía de ingeniería con el objetivo de realizar la supervisión de los trabajos de readecuación del quinto piso de la sede de este Ministerio",
-   "monto": 1600000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.6 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-18T13:00:00-04:00",
-   "cierre_texto": "18 de diciembre, 1:00 p.m.",
-   "dias": 1,
-   "subsector": "Diseño, supervisión y estudios técnicos",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "AMDTA-DAF-CM-2026-0001",
-   "institucion": "Ayuntamiento Municipal Tabara Arriba",
-   "descripcion": "PROYECTO DE CONSTRUCCION DEL PALACIO MUNICIPAL",
-   "monto": 10300000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$10.3 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-18T13:00:00-04:00",
-   "cierre_texto": "18 de diciembre, 1:00 p.m.",
-   "dias": 1,
-   "subsector": "Edificaciones y viviendas",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "UASD-DAF-CM-2026-0083",
-   "institucion": "Universidad Autonoma de Santo Domingo",
-   "descripcion": "SUSTITUCIÓN DE PUERTAS Y COLOCACIÓN DE SHUTTERS EN VENTANAS DE CAJA GENERAL, CENTRO DE SERVICIOS, SEDE",
-   "monto": 700000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$700,000",
-   "monto_dudoso": false,
-   "cierre": "2026-12-18T14:00:00-04:00",
-   "cierre_texto": "18 de diciembre, 2:00 p.m.",
-   "dias": 1,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "Inst. Nac. de Cancer-DAF-CM-2026-0309",
-   "institucion": "Instituto Nacional de Cancer 'Rosa E. Tavares'",
-   "descripcion": "Servicio de remozamiento para habilitacion del area de trasplante de médula ósea",
-   "monto": 1454627.17,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.5 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-18T16:00:00-04:00",
-   "cierre_texto": "18 de diciembre, 4:00 p.m.",
-   "dias": 1,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "AMJN-DAF-CM-2026-0003",
-   "institucion": "Ayuntamiento Municipal Jamao Al Norte",
-   "descripcion": "CONTRATACIÓN DE SERVICIOS PARA LA REPARACIÓN, SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DEL CUARTO FRÍO DE LA FUNERARIA",
-   "monto": 285655.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$285,655",
-   "monto_dudoso": false,
-   "cierre": "2026-12-18T16:20:00-04:00",
-   "cierre_texto": "18 de diciembre, 4:20 p.m.",
-   "dias": 1,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -266,7 +136,22 @@
    "monto_dudoso": false,
    "cierre": "2026-12-21T10:00:00-04:00",
    "cierre_texto": "21 de diciembre, 10:00 a.m.",
-   "dias": 4,
+   "dias": 3,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "EGEHID-DAF-CM-2026-0096",
+   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
+   "descripcion": "Demolición y reconstrucción de aceras y contenes, y recapeo de asfalto en el sector Los Nova, provincia San Cristóbal",
+   "monto": 4300000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$4.3 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-21T10:00:00-04:00",
+   "cierre_texto": "21 de diciembre, 10:00 a.m.",
+   "dias": 3,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -281,52 +166,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-21T10:00:00-04:00",
    "cierre_texto": "21 de diciembre, 10:00 a.m.",
-   "dias": 4,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "MOPC-CCC-LPN-2026-0020",
-   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
-   "descripcion": "SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMENTO DEL LABORATORIO PARA PRUEBAS Y ENSAYOS A MATERIALES DE CONSTRUCCIÓN Y SUELOS Y SUS COMPONENTES PARA LA DIRECCIÓN DE CALIDAD DE MATERIALES Y GEOTECNIA",
-   "monto": 55323244.03,
-   "moneda": "DOP",
-   "monto_texto": "RD$55.3 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-21T10:00:00-04:00",
-   "cierre_texto": "21 de diciembre, 10:00 a.m.",
-   "dias": 4,
-   "subsector": "Materiales y equipos de construcción",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "EGEHID-DAF-CM-2026-0096",
-   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
-   "descripcion": "Demolición y reconstrucción de aceras y contenes, y recapeo de asfalto en el sector Los Nova, provincia San Cristóbal",
-   "monto": 4300000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$4.3 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-21T10:00:00-04:00",
-   "cierre_texto": "21 de diciembre, 10:00 a.m.",
-   "dias": 4,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "HDMTD-DAF-CM-2026-0264",
-   "institucion": "Hospital General de Especialidades Dr. Mario Tolentino Dipp",
-   "descripcion": "SERVICIO READECUACION DE ESPACIO PARA AUDITORIA MEDICA",
-   "monto": 1680000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.7 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-21T11:00:00-04:00",
-   "cierre_texto": "21 de diciembre, 11:00 a.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -341,7 +181,22 @@
    "monto_dudoso": false,
    "cierre": "2026-12-21T11:00:00-04:00",
    "cierre_texto": "21 de diciembre, 11:00 a.m.",
-   "dias": 4,
+   "dias": 3,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "HDMTD-DAF-CM-2026-0264",
+   "institucion": "Hospital General de Especialidades Dr. Mario Tolentino Dipp",
+   "descripcion": "SERVICIO READECUACION DE ESPACIO PARA AUDITORIA MEDICA",
+   "monto": 1680000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.7 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-21T11:00:00-04:00",
+   "cierre_texto": "21 de diciembre, 11:00 a.m.",
+   "dias": 3,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -356,7 +211,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-21T12:00:00-04:00",
    "cierre_texto": "21 de diciembre, 12:00 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CP",
    "url": "javascript:void(0);"
@@ -371,7 +226,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-21T12:00:00-04:00",
    "cierre_texto": "21 de diciembre, 12:00 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -386,7 +241,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-21T13:00:00-04:00",
    "cierre_texto": "21 de diciembre, 1:00 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -401,7 +256,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-21T13:00:00-04:00",
    "cierre_texto": "21 de diciembre, 1:00 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -416,7 +271,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-21T15:00:00-04:00",
    "cierre_texto": "21 de diciembre, 3:00 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Diseño, supervisión y estudios técnicos",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -431,7 +286,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-22T09:00:00-04:00",
    "cierre_texto": "22 de diciembre, 9:00 a.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -446,7 +301,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-22T12:00:00-04:00",
    "cierre_texto": "22 de diciembre, 12:00 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -461,7 +316,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-22T13:00:00-04:00",
    "cierre_texto": "22 de diciembre, 1:00 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -476,7 +331,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-22T14:05:00-04:00",
    "cierre_texto": "22 de diciembre, 2:05 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -491,7 +346,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-22T15:00:00-04:00",
    "cierre_texto": "22 de diciembre, 3:00 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -506,7 +361,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-22T17:00:00-04:00",
    "cierre_texto": "22 de diciembre, 5:00 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -521,7 +376,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-22T17:59:00-04:00",
    "cierre_texto": "22 de diciembre, 5:59 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -536,7 +391,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T08:00:00-04:00",
    "cierre_texto": "23 de diciembre, 8:00 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -551,24 +406,9 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T09:00:00-04:00",
    "cierre_texto": "23 de diciembre, 9:00 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "JMLG-DAF-CM-2026-0022",
-   "institucion": "Junta Municipal de la Guáyiga",
-   "descripcion": "Contratación de obra para la colocación de bolardos (pilotillos) de hormigón y bancos en la Autopista Duarte Vieja, próximo al residencial Pablo Mella Morales, Distrito Municipal de La Guáyiga",
-   "monto": 1441396.52,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.4 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-23T10:00:00-04:00",
-   "cierre_texto": "23 de diciembre, 10:00 a.m.",
-   "dias": 6,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -581,8 +421,23 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T10:00:00-04:00",
    "cierre_texto": "23 de diciembre, 10:00 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Materiales y equipos de construcción",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "JMLG-DAF-CM-2026-0022",
+   "institucion": "Junta Municipal de la Guáyiga",
+   "descripcion": "Contratación de obra para la colocación de bolardos (pilotillos) de hormigón y bancos en la Autopista Duarte Vieja, próximo al residencial Pablo Mella Morales, Distrito Municipal de La Guáyiga",
+   "monto": 1441396.52,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.4 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-23T10:00:00-04:00",
+   "cierre_texto": "23 de diciembre, 10:00 a.m.",
+   "dias": 5,
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -596,7 +451,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T10:00:00-04:00",
    "cierre_texto": "23 de diciembre, 10:00 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -611,7 +466,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T10:30:00-04:00",
    "cierre_texto": "23 de diciembre, 10:30 a.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Edificaciones y viviendas",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -626,7 +481,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T13:30:00-04:00",
    "cierre_texto": "23 de diciembre, 1:30 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -641,7 +496,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T15:00:00-04:00",
    "cierre_texto": "23 de diciembre, 3:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -656,7 +511,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T16:00:00-04:00",
    "cierre_texto": "23 de diciembre, 4:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -671,8 +526,68 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T16:00:00-04:00",
    "cierre_texto": "23 de diciembre, 4:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Materiales y equipos de construcción",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "HRDAMG-DAF-CM-2026-0022",
+   "institucion": "Hospital Regional Dr. Angel Maria Gaton",
+   "descripcion": "SERVICÍO DE MANTENIMIENTO DE SISTEMA DE CLIMATIZACIÓN",
+   "monto": 1920000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.9 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-24T10:40:00-04:00",
+   "cierre_texto": "24 de diciembre, 10:40 a.m.",
+   "dias": 6,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "HSLM-DAF-CM-2026-0279",
+   "institucion": "Hospital Materno Infantil San Lorenzo de Los Minas",
+   "descripcion": "SERVICIO DE SUMINISTRO Y APLICACION DE MEMBRANA DE ASFALTO PARA EL TECHO DE DIFERENTES AREAS DE ESTE HOSPITAL",
+   "monto": 2010000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-24T12:00:00-04:00",
+   "cierre_texto": "24 de diciembre, 12:00 p.m.",
+   "dias": 6,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "HSLM-DAF-CM-2026-0280",
+   "institucion": "Hospital Materno Infantil San Lorenzo de Los Minas",
+   "descripcion": "SERVICIO DE MANTENIMIENTO DE DIFERENTES AREAS DE ESTE HOSPITAL",
+   "monto": 550000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$550,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-24T12:30:00-04:00",
+   "cierre_texto": "24 de diciembre, 12:30 p.m.",
+   "dias": 6,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "AYUNT LOS ALCARRIZOS-DAF-CM-2026-0073",
+   "institucion": "Ayuntamiento Municipal de Los Alcarrizos",
+   "descripcion": "CONSTRUCCION ACERAS, CONTENES Y BADENES EN LA CALLE 7 DEL SECTOR LOS AMERICANOS, EN LA CALLE 7 DESDE LA CALLE 9 HASTA LA ESCUELA FE Y ALEGRIA, EN LA REGION SUR II, DEL MUNICIPIO LOS ALCARRIZOS",
+   "monto": 1678350.06,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.7 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-24T17:00:00-04:00",
+   "cierre_texto": "24 de diciembre, 5:00 p.m.",
+   "dias": 6,
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -686,7 +601,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T12:00:00-04:00",
    "cierre_texto": "28 de diciembre, 12:00 p.m.",
-   "dias": 11,
+   "dias": 10,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -701,7 +616,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T14:00:00-04:00",
    "cierre_texto": "28 de diciembre, 2:00 p.m.",
-   "dias": 11,
+   "dias": 10,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -716,7 +631,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-29T09:00:00-04:00",
    "cierre_texto": "29 de diciembre, 9:00 a.m.",
-   "dias": 12,
+   "dias": 11,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -731,7 +646,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-29T10:00:00-04:00",
    "cierre_texto": "29 de diciembre, 10:00 a.m.",
-   "dias": 12,
+   "dias": 11,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -746,7 +661,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-30T10:00:00-04:00",
    "cierre_texto": "30 de diciembre, 10:00 a.m.",
-   "dias": 13,
+   "dias": 12,
    "subsector": "Edificaciones y viviendas",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -759,9 +674,9 @@
    "moneda": "DOP",
    "monto_texto": "RD$13.3 millones",
    "monto_dudoso": false,
-   "cierre": "2026-12-30T16:00:00-04:00",
-   "cierre_texto": "30 de diciembre, 4:00 p.m.",
-   "dias": 13,
+   "cierre": "2027-01-05T16:00:00-04:00",
+   "cierre_texto": "5 de enero, 4:00 p.m.",
+   "dias": 18,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -776,7 +691,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-06T09:30:00-04:00",
    "cierre_texto": "6 de enero, 9:30 a.m.",
-   "dias": 20,
+   "dias": 19,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -791,7 +706,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-06T10:00:00-04:00",
    "cierre_texto": "6 de enero, 10:00 a.m.",
-   "dias": 20,
+   "dias": 19,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -806,7 +721,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-06T12:00:00-04:00",
    "cierre_texto": "6 de enero, 12:00 p.m.",
-   "dias": 20,
+   "dias": 19,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -821,7 +736,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-07T10:00:00-04:00",
    "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 21,
+   "dias": 20,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -836,7 +751,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-11T10:00:00-04:00",
    "cierre_texto": "11 de enero, 10:00 a.m.",
-   "dias": 25,
+   "dias": 24,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -851,7 +766,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-12T10:00:00-04:00",
    "cierre_texto": "12 de enero, 10:00 a.m.",
-   "dias": 26,
+   "dias": 25,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -866,7 +781,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-12T10:00:00-04:00",
    "cierre_texto": "12 de enero, 10:00 a.m.",
-   "dias": 26,
+   "dias": 25,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CP",
    "url": "javascript:void(0);"
@@ -881,7 +796,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-12T12:00:00-04:00",
    "cierre_texto": "12 de enero, 12:00 p.m.",
-   "dias": 26,
+   "dias": 25,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -896,7 +811,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-13T10:00:00-04:00",
    "cierre_texto": "13 de enero, 10:00 a.m.",
-   "dias": 27,
+   "dias": 26,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -911,7 +826,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-14T09:10:00-04:00",
    "cierre_texto": "14 de enero, 9:10 a.m.",
-   "dias": 28,
+   "dias": 27,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -926,7 +841,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-15T10:00:00-04:00",
    "cierre_texto": "15 de enero, 10:00 a.m.",
-   "dias": 29,
+   "dias": 28,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CP",
    "url": "javascript:void(0);"
@@ -941,7 +856,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-19T10:00:00-04:00",
    "cierre_texto": "19 de enero, 10:00 a.m.",
-   "dias": 33,
+   "dias": 32,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -956,7 +871,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-22T10:00:00-04:00",
    "cierre_texto": "22 de enero, 10:00 a.m.",
-   "dias": 36,
+   "dias": 35,
    "subsector": "Edificaciones y viviendas",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -971,7 +886,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-26T11:00:00-04:00",
    "cierre_texto": "26 de enero, 11:00 a.m.",
-   "dias": 40,
+   "dias": 39,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -986,7 +901,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-28T10:00:00-04:00",
    "cierre_texto": "28 de enero, 10:00 a.m.",
-   "dias": 42,
+   "dias": 41,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1001,7 +916,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-28T10:00:00-04:00",
    "cierre_texto": "28 de enero, 10:00 a.m.",
-   "dias": 42,
+   "dias": 41,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CP",
    "url": "javascript:void(0);"
@@ -1016,7 +931,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-28T12:00:00-04:00",
    "cierre_texto": "28 de enero, 12:00 p.m.",
-   "dias": 42,
+   "dias": 41,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1031,7 +946,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-29T10:00:00-04:00",
    "cierre_texto": "29 de enero, 10:00 a.m.",
-   "dias": 43,
+   "dias": 42,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1046,7 +961,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-29T15:00:00-04:00",
    "cierre_texto": "29 de enero, 3:00 p.m.",
-   "dias": 43,
+   "dias": 42,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1061,7 +976,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-02T10:00:00-04:00",
    "cierre_texto": "2 de febrero, 10:00 a.m.",
-   "dias": 47,
+   "dias": 46,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1076,7 +991,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-03T10:00:00-04:00",
    "cierre_texto": "3 de febrero, 10:00 a.m.",
-   "dias": 48,
+   "dias": 47,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1091,7 +1006,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-04T09:00:00-04:00",
    "cierre_texto": "4 de febrero, 9:00 a.m.",
-   "dias": 49,
+   "dias": 48,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CP",
    "url": "javascript:void(0);"
@@ -1106,7 +1021,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-04T10:00:00-04:00",
    "cierre_texto": "4 de febrero, 10:00 a.m.",
-   "dias": 49,
+   "dias": 48,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1121,8 +1036,53 @@
    "monto_dudoso": false,
    "cierre": "2027-02-04T11:00:00-04:00",
    "cierre_texto": "4 de febrero, 11:00 a.m.",
-   "dias": 49,
+   "dias": 48,
    "subsector": "Materiales y equipos de construcción",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MOPC-CCC-LPN-2026-0028",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "“APLICACIÓN DE SEÑALIZACIÓN HORIZONTAL EN PINTURA DE TRÁFICO E INSTALACION DE VIALETAS A NIVEL NACIONAL.”",
+   "monto": 158090051.12,
+   "moneda": "DOP",
+   "monto_texto": "RD$158.1 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-08T10:00:00-04:00",
+   "cierre_texto": "8 de febrero, 10:00 a.m.",
+   "dias": 52,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "EGEHID-CCC-LPN-2026-0026",
+   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
+   "descripcion": "Suministro e instalación de cables URD del transformador de Potencia 23 MVA de la Central Hidroeléctrica Angostura.",
+   "monto": 14000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$14 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T10:00:00-04:00",
+   "cierre_texto": "9 de febrero, 10:00 a.m.",
+   "dias": 53,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MOPC-CCC-LPN-2026-0029",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "“CONFECCIÓN E INSTALACIÓN DE SEÑALIZACIÓN VERTICAL A NIVEL NACIONAL.”",
+   "monto": 680663785.9,
+   "moneda": "DOP",
+   "monto_texto": "RD$680.7 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T10:00:00-04:00",
+   "cierre_texto": "9 de febrero, 10:00 a.m.",
+   "dias": 53,
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
@@ -1136,38 +1096,8 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T10:00:00-04:00",
    "cierre_texto": "9 de febrero, 10:00 a.m.",
-   "dias": 54,
+   "dias": 53,
    "subsector": "Edificaciones y viviendas",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "INDRHI-CCC-LPN-2026-0007",
-   "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "CONSTRUCCIÓN DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE DEL RÍO JOBA, MUNICIPIO GASPAR HERNÁNDEZ, PROVINCIA ESPAILLAT.",
-   "monto": 578255633.15,
-   "moneda": "DOP",
-   "monto_texto": "RD$578.3 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-09T11:00:00-04:00",
-   "cierre_texto": "9 de febrero, 11:00 a.m.",
-   "dias": 54,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "INDRHI-CCC-LPN-2026-0009",
-   "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "CONSTRUCCIÓN ESTRUCTURAS DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE RÍO BANI (TRAMO II) PROVINCIA PERAVIA.",
-   "monto": 230754747.69,
-   "moneda": "DOP",
-   "monto_texto": "RD$230.8 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-09T11:00:00-04:00",
-   "cierre_texto": "9 de febrero, 11:00 a.m.",
-   "dias": 54,
-   "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
@@ -1181,7 +1111,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
-   "dias": 54,
+   "dias": 53,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1196,6 +1126,51 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
+   "dias": 53,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDRHI-CCC-LPN-2026-0009",
+   "institucion": "Instituto Nacional de Recursos Hidráulicos",
+   "descripcion": "CONSTRUCCIÓN ESTRUCTURAS DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE RÍO BANI (TRAMO II) PROVINCIA PERAVIA.",
+   "monto": 230754747.69,
+   "moneda": "DOP",
+   "monto_texto": "RD$230.8 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T11:00:00-04:00",
+   "cierre_texto": "9 de febrero, 11:00 a.m.",
+   "dias": 53,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDRHI-CCC-LPN-2026-0007",
+   "institucion": "Instituto Nacional de Recursos Hidráulicos",
+   "descripcion": "CONSTRUCCIÓN DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE DEL RÍO JOBA, MUNICIPIO GASPAR HERNÁNDEZ, PROVINCIA ESPAILLAT.",
+   "monto": 578255633.15,
+   "moneda": "DOP",
+   "monto_texto": "RD$578.3 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T11:00:00-04:00",
+   "cierre_texto": "9 de febrero, 11:00 a.m.",
+   "dias": 53,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MOPC-CCC-LPN-2026-0032",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "CONTRATACIÓN DE TRABAJOS DE OBRAS VIALES Y SUMINISTRO DE HORMIGÓN ASFÁLTICO CALIENTE A NIVEL NACIONAL.",
+   "monto": 12000000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$12 mil millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-10T10:00:00-04:00",
+   "cierre_texto": "10 de febrero, 10:00 a.m.",
    "dias": 54,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
@@ -1211,7 +1186,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-16T10:00:00-04:00",
    "cierre_texto": "16 de febrero, 10:00 a.m.",
-   "dias": 61,
+   "dias": 60,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1220,9 +1195,9 @@
  "mercado": {
   "desde": "enero de 2026",
   "total": {
-   "cantidad": 3131,
-   "valor": 107277678862,
-   "valor_texto": "RD$107.3 mil millones"
+   "cantidad": 3139,
+   "valor": 120136591049,
+   "valor_texto": "RD$120.1 mil millones"
   },
   "meses": [
    {
@@ -1305,9 +1280,9 @@
    {
     "mes": "2026-12",
     "etiqueta": "Dic",
-    "cantidad": 152,
-    "valor": 5558224286,
-    "valor_texto": "RD$5.6 mil millones"
+    "cantidad": 160,
+    "valor": 18417136473,
+    "valor_texto": "RD$18.4 mil millones"
    }
   ],
   "instituciones": [
@@ -1325,9 +1300,9 @@
    },
    {
     "nombre": "Ayuntamiento Municipal de Los Alcarrizos",
-    "cantidad": 43,
-    "valor": 448251400,
-    "valor_texto": "RD$448.3 millones"
+    "cantidad": 44,
+    "valor": 449929750,
+    "valor_texto": "RD$449.9 millones"
    },
    {
     "nombre": "Instituto Superior de Formación Docente Salomé Ureña",
@@ -1375,15 +1350,15 @@
   "subsectores": [
    {
     "nombre": "Rehabilitación y mantenimiento de edificaciones",
-    "cantidad": 1331,
-    "valor": 20277072791,
+    "cantidad": 1334,
+    "valor": 20281552791,
     "valor_texto": "RD$20.3 mil millones"
    },
    {
     "nombre": "Obras civiles e infraestructura",
-    "cantidad": 871,
-    "valor": 70041162311,
-    "valor_texto": "RD$70 mil millones"
+    "cantidad": 876,
+    "valor": 82895594498,
+    "valor_texto": "RD$82.9 mil millones"
    },
    {
     "nombre": "Materiales y equipos de construcción",
@@ -1408,7 +1383,7 @@
    "mediana": 6,
    "p25": 6,
    "p75": 8,
-   "muestras": 3131
+   "muestras": 3139
   }
  }
 }
