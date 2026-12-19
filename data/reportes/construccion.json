@@ -2,15 +2,15 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2026-12-18T17:53:37.211177-04:00",
+ "actualizado": "2026-12-18T20:53:20.868428-04:00",
  "actualizado_texto": "18 de diciembre de 2026",
  "kpis": {
-  "abiertas": 72,
-  "valor_total": 20629166558,
+  "abiertas": 73,
+  "valor_total": 20630866558,
   "valor_texto": "RD$20.6 mil millones",
-  "cierran_7_dias": 32
+  "cierran_7_dias": 33
  },
- "resumen": "El sector construcción registra hoy 72 licitaciones abiertas por un valor estimado de RD$20.6 mil millones, con 32 de ellas cerrando en los próximos siete días. Destaca la contratación de obras viales y suministro de hormigón asfáltico del Ministerio de Obras Públicas y Comunicaciones por RD$12 mil millones, junto al suministro de aulas modulares de la Dirección de Infraestructura Escolar por RD$1.1 mil millones y la protección contra inundaciones del río Joba a cargo del Instituto Nacional de Recursos Hidráulicos por RD$578.3 millones. Empresarios del sector deben prestar atención a los plazos de cierre más inmediatos, pues varias oportunidades de alto valor vencen antes de mediados de febrero.",
+ "resumen": "El sector construcción mantiene hoy 73 licitaciones abiertas por un valor estimado de RD$20.6 mil millones, con 33 procesos que cierran en los próximos 7 días. Destaca la contratación del Ministerio de Obras Públicas y Comunicaciones para trabajos de obras viales y suministro de hormigón asfáltico a nivel nacional, valorada en RD$12 mil millones y con cierre el 10 de febrero, junto a la confección e instalación de señalización vertical del mismo ministerio por RD$680.7 millones. También sobresale la obra de protección contra inundaciones del río Joba, a cargo del Instituto Nacional de Recursos Hidráulicos, por RD$578.3 millones, con cierre el 9 de febrero. Empresarios del sector deben prestar atención particular a los procesos que vencen esta semana, dado el alto volumen de oportunidades en juego.",
  "subsectores": [
   {
    "nombre": "Obras civiles e infraestructura",
@@ -18,7 +18,7 @@
   },
   {
    "nombre": "Rehabilitación y mantenimiento de edificaciones",
-   "cantidad": 27
+   "cantidad": 28
   },
   {
    "nombre": "Materiales y equipos de construcción",
@@ -51,8 +51,8 @@
   },
   {
    "fecha": "2026-12-24",
-   "cantidad": 4,
-   "valor": 6158350
+   "cantidad": 5,
+   "valor": 7858350
   },
   {
    "fecha": "2026-12-28",
@@ -112,27 +112,12 @@
  ],
  "licitaciones": [
   {
-   "referencia": "MOPC-CCC-LPN-2026-0020",
-   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
-   "descripcion": "SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMENTO DEL LABORATORIO PARA PRUEBAS Y ENSAYOS A MATERIALES DE CONSTRUCCIÓN Y SUELOS Y SUS COMPONENTES PARA LA DIRECCIÓN DE CALIDAD DE MATERIALES Y GEOTECNIA",
-   "monto": 55323244.03,
+   "referencia": "EGEHID-DAF-CM-2026-0096",
+   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
+   "descripcion": "Demolición y reconstrucción de aceras y contenes, y recapeo de asfalto en el sector Los Nova, provincia San Cristóbal",
+   "monto": 4300000.0,
    "moneda": "DOP",
-   "monto_texto": "RD$55.3 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-21T10:00:00-04:00",
-   "cierre_texto": "21 de diciembre, 10:00 a.m.",
-   "dias": 3,
-   "subsector": "Materiales y equipos de construcción",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "INAPA-DAF-CM-2026-0046",
-   "institucion": "Instituto Nacional de Aguas Potables y Alcantarillados",
-   "descripcion": "CONTRATACION DEL SERVICIO DE INSTALACION Y ORGANIZACION DE CABLEADO ESTRUCTURADO, PARA OPTIMIZAR LA ESTABILIDAD DE LOS SERVICIOS TECNOLOGICOS DEL INAPA",
-   "monto": 1800000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.8 millones",
+   "monto_texto": "RD$4.3 millones",
    "monto_dudoso": false,
    "cierre": "2026-12-21T10:00:00-04:00",
    "cierre_texto": "21 de diciembre, 10:00 a.m.",
@@ -142,12 +127,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "EGEHID-DAF-CM-2026-0096",
-   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
-   "descripcion": "Demolición y reconstrucción de aceras y contenes, y recapeo de asfalto en el sector Los Nova, provincia San Cristóbal",
-   "monto": 4300000.0,
+   "referencia": "INAPA-DAF-CM-2026-0046",
+   "institucion": "Instituto Nacional de Aguas Potables y Alcantarillados",
+   "descripcion": "CONTRATACION DEL SERVICIO DE INSTALACION Y ORGANIZACION DE CABLEADO ESTRUCTURADO, PARA OPTIMIZAR LA ESTABILIDAD DE LOS SERVICIOS TECNOLOGICOS DEL INAPA",
+   "monto": 1800000.0,
    "moneda": "DOP",
-   "monto_texto": "RD$4.3 millones",
+   "monto_texto": "RD$1.8 millones",
    "monto_dudoso": false,
    "cierre": "2026-12-21T10:00:00-04:00",
    "cierre_texto": "21 de diciembre, 10:00 a.m.",
@@ -169,6 +154,21 @@
    "dias": 3,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MOPC-CCC-LPN-2026-0020",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMENTO DEL LABORATORIO PARA PRUEBAS Y ENSAYOS A MATERIALES DE CONSTRUCCIÓN Y SUELOS Y SUS COMPONENTES PARA LA DIRECCIÓN DE CALIDAD DE MATERIALES Y GEOTECNIA",
+   "monto": 55323244.03,
+   "moneda": "DOP",
+   "monto_texto": "RD$55.3 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-21T10:00:00-04:00",
+   "cierre_texto": "21 de diciembre, 10:00 a.m.",
+   "dias": 3,
+   "subsector": "Materiales y equipos de construcción",
+   "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
   {
@@ -232,21 +232,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "AYUNT. MATA FARFAN-DAF-CM-2026-0001",
-   "institucion": "AYUNTAMIENTO MUNICIPAL DE LAS MATAS DE FARFAN",
-   "descripcion": "CONSTRUCCION DEL “PARQUE DUARTE SECTOR LOS MULTIS CIUDAD Y MUNICIPIO LAS MATAS DE FARFAN",
-   "monto": 19999904.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$20 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-21T13:00:00-04:00",
-   "cierre_texto": "21 de diciembre, 1:00 p.m.",
-   "dias": 3,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "HTDDC-DAF-CM-2026-0266",
    "institucion": "Hospital Traumatológico Dr. Darío Contreras",
    "descripcion": "SOLICITUD DE CONTRATACION PARA EL DESMONTE Y SUSTITUCION DE POSTE DE ILUMINACION EXTERIOR",
@@ -258,6 +243,21 @@
    "cierre_texto": "21 de diciembre, 1:00 p.m.",
    "dias": 3,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "AYUNT. MATA FARFAN-DAF-CM-2026-0001",
+   "institucion": "AYUNTAMIENTO MUNICIPAL DE LAS MATAS DE FARFAN",
+   "descripcion": "CONSTRUCCION DEL “PARQUE DUARTE SECTOR LOS MULTIS CIUDAD Y MUNICIPIO LAS MATAS DE FARFAN",
+   "monto": 19999904.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$20 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-21T13:00:00-04:00",
+   "cierre_texto": "21 de diciembre, 1:00 p.m.",
+   "dias": 3,
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -412,21 +412,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "PROCURADURIA-DAF-CM-2026-0221",
-   "institucion": "Procuraduría General de la República",
-   "descripcion": "SUMINISTRO DE MATERIALES ELECTRICOS, PARA LA PGR",
-   "monto": 2009846.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$2 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-23T10:00:00-04:00",
-   "cierre_texto": "23 de diciembre, 10:00 a.m.",
-   "dias": 5,
-   "subsector": "Materiales y equipos de construcción",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "JMLG-DAF-CM-2026-0022",
    "institucion": "Junta Municipal de la Guáyiga",
    "descripcion": "Contratación de obra para la colocación de bolardos (pilotillos) de hormigón y bancos en la Autopista Duarte Vieja, próximo al residencial Pablo Mella Morales, Distrito Municipal de La Guáyiga",
@@ -438,6 +423,21 @@
    "cierre_texto": "23 de diciembre, 10:00 a.m.",
    "dias": 5,
    "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "PROCURADURIA-DAF-CM-2026-0221",
+   "institucion": "Procuraduría General de la República",
+   "descripcion": "SUMINISTRO DE MATERIALES ELECTRICOS, PARA LA PGR",
+   "monto": 2009846.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-23T10:00:00-04:00",
+   "cierre_texto": "23 de diciembre, 10:00 a.m.",
+   "dias": 5,
+   "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -502,12 +502,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "CAASD-DAF-CM-2026-0130",
+   "referencia": "CAASD-DAF-CM-2026-0131",
    "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
-   "descripcion": "ADQUISICIÓN DE TUBOS (PVC) PARA SER UTILIZADOS EN LAS CORRECCIONES DE AVERÍAS EN EL GRAN SANTO DOMINGO. DIRIGIDO A MIPYMES",
-   "monto": 1816801.8,
+   "descripcion": "CONTRATACIÓN DE SERVICIO DE REPARACIÓN DE TRANSMISIÓN PARA SER UTILIZADO EN EL EQUIPO NO. 1 DE PLANTA DE TRATAMIENTO LOS TRES BRAZOS",
+   "monto": 1067900.0,
    "moneda": "DOP",
-   "monto_texto": "RD$1.8 millones",
+   "monto_texto": "RD$1.1 millones",
    "monto_dudoso": false,
    "cierre": "2026-12-23T16:00:00-04:00",
    "cierre_texto": "23 de diciembre, 4:00 p.m.",
@@ -517,12 +517,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "CAASD-DAF-CM-2026-0131",
+   "referencia": "CAASD-DAF-CM-2026-0130",
    "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
-   "descripcion": "CONTRATACIÓN DE SERVICIO DE REPARACIÓN DE TRANSMISIÓN PARA SER UTILIZADO EN EL EQUIPO NO. 1 DE PLANTA DE TRATAMIENTO LOS TRES BRAZOS",
-   "monto": 1067900.0,
+   "descripcion": "ADQUISICIÓN DE TUBOS (PVC) PARA SER UTILIZADOS EN LAS CORRECCIONES DE AVERÍAS EN EL GRAN SANTO DOMINGO. DIRIGIDO A MIPYMES",
+   "monto": 1816801.8,
    "moneda": "DOP",
-   "monto_texto": "RD$1.1 millones",
+   "monto_texto": "RD$1.8 millones",
    "monto_dudoso": false,
    "cierre": "2026-12-23T16:00:00-04:00",
    "cierre_texto": "23 de diciembre, 4:00 p.m.",
@@ -588,6 +588,21 @@
    "cierre_texto": "24 de diciembre, 5:00 p.m.",
    "dias": 6,
    "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "AYUNTAMIENTO STGO-DAF-CM-2026-0141",
+   "institucion": "Ayuntamiento Santiago de los Caballeros",
+   "descripcion": "CONTRATACIÓN DE EMPRESA PARA EL REMOZAMIENTO DE MUROS, REATAS Y BARANDAS EN EL MUNICIPIO DE SANTIAGO A REQUERIMIENTO DE LA DIRECCIÓN DE OBRAS PÚBLICAS MUNICIPALES",
+   "monto": 1700000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.7 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-24T18:00:00-04:00",
+   "cierre_texto": "24 de diciembre, 6:00 p.m.",
+   "dias": 6,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -757,21 +772,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MOPC-CCC-LPN-2026-0025",
-   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
-   "descripcion": "INSTALACIÓN DE BOYAS CANALIZADORAS DE TRANSITO Y COMO REDUCTORES DE VELOCIDAD Y SEÑALES VERTICALES PREVENTIVAS A NIVEL NACIONAL",
-   "monto": 256935822.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$256.9 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-12T10:00:00-04:00",
-   "cierre_texto": "12 de enero, 10:00 a.m.",
-   "dias": 25,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "INEFI-CCC-CP-2026-0049",
    "institucion": "Instituto Nacional de Educacion Fisica",
    "descripcion": "ADECUACION Y/O HABILITACION DE INSTALACIONES DEPORTIVAS EN CENTROS EDUCATIVOS A NIVEL NACIONAL",
@@ -784,6 +784,21 @@
    "dias": 25,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CP",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MOPC-CCC-LPN-2026-0025",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "INSTALACIÓN DE BOYAS CANALIZADORAS DE TRANSITO Y COMO REDUCTORES DE VELOCIDAD Y SEÑALES VERTICALES PREVENTIVAS A NIVEL NACIONAL",
+   "monto": 256935822.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$256.9 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-12T10:00:00-04:00",
+   "cierre_texto": "12 de enero, 10:00 a.m.",
+   "dias": 25,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
   {
@@ -892,21 +907,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "CEIZTUR-CCC-LPN-2026-0008",
-   "institucion": "Comité Ejecutor de Infraesctrutura de Zona Turísticas",
-   "descripcion": "Reconstrucción plaza de vendedores playa Arroyo Salado, municipio Cabrera, provincia María Trinidad Sánchez",
-   "monto": 260000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$260 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-28T10:00:00-04:00",
-   "cierre_texto": "28 de enero, 10:00 a.m.",
-   "dias": 41,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "INAPA-CCC-CP-2026-0043",
    "institucion": "Instituto Nacional de Aguas Potables y Alcantarillados",
    "descripcion": "CONSTRUCCION DE DOS DEPOSITOS REGULADORES DE HORMIGON ARMADO EN EL ACUEDUCTO DEL MUNICIPIO SANTA CRUZ DE EL SEIBO, PROVINCIA EL SEIBO, SNIP 17677",
@@ -919,6 +919,21 @@
    "dias": 41,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CP",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "CEIZTUR-CCC-LPN-2026-0008",
+   "institucion": "Comité Ejecutor de Infraesctrutura de Zona Turísticas",
+   "descripcion": "Reconstrucción plaza de vendedores playa Arroyo Salado, municipio Cabrera, provincia María Trinidad Sánchez",
+   "monto": 260000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$260 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-28T10:00:00-04:00",
+   "cierre_texto": "28 de enero, 10:00 a.m.",
+   "dias": 41,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
   {
@@ -1057,21 +1072,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "EGEHID-CCC-LPN-2026-0026",
-   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
-   "descripcion": "Suministro e instalación de cables URD del transformador de Potencia 23 MVA de la Central Hidroeléctrica Angostura.",
-   "monto": 14000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$14 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-09T10:00:00-04:00",
-   "cierre_texto": "9 de febrero, 10:00 a.m.",
-   "dias": 53,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "MOPC-CCC-LPN-2026-0029",
    "institucion": "Ministerio de Obras Públicas y Comunicaciones",
    "descripcion": "“CONFECCIÓN E INSTALACIÓN DE SEÑALIZACIÓN VERTICAL A NIVEL NACIONAL.”",
@@ -1102,27 +1102,27 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INDRHI-CCC-LPN-2026-0008",
-   "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "MEJORAMIENTO CAÑADA GRANDE (ETAPA II) EN EL MUNICIPIO SAN FRANCISCO DE MACORIS, PROVINCIA DUARTE",
-   "monto": 393458586.89,
+   "referencia": "EGEHID-CCC-LPN-2026-0026",
+   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
+   "descripcion": "Suministro e instalación de cables URD del transformador de Potencia 23 MVA de la Central Hidroeléctrica Angostura.",
+   "monto": 14000000.0,
    "moneda": "DOP",
-   "monto_texto": "RD$393.5 millones",
+   "monto_texto": "RD$14 millones",
    "monto_dudoso": false,
-   "cierre": "2027-02-09T11:00:00-04:00",
-   "cierre_texto": "9 de febrero, 11:00 a.m.",
+   "cierre": "2027-02-09T10:00:00-04:00",
+   "cierre_texto": "9 de febrero, 10:00 a.m.",
    "dias": 53,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INDRHI-CCC-LPN-2026-0010",
+   "referencia": "INDRHI-CCC-LPN-2026-0007",
    "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "CONSTRUCCION OBRAS DE PROTECCION ANTE CRECIDA DEL RIO CAMÚ, MUNICIPIO MONTELLANO, PROVINCIA PUERTO PLATA",
-   "monto": 404222393.65,
+   "descripcion": "CONSTRUCCIÓN DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE DEL RÍO JOBA, MUNICIPIO GASPAR HERNÁNDEZ, PROVINCIA ESPAILLAT.",
+   "monto": 578255633.15,
    "moneda": "DOP",
-   "monto_texto": "RD$404.2 millones",
+   "monto_texto": "RD$578.3 millones",
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
@@ -1147,12 +1147,27 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INDRHI-CCC-LPN-2026-0007",
+   "referencia": "INDRHI-CCC-LPN-2026-0010",
    "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "CONSTRUCCIÓN DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE DEL RÍO JOBA, MUNICIPIO GASPAR HERNÁNDEZ, PROVINCIA ESPAILLAT.",
-   "monto": 578255633.15,
+   "descripcion": "CONSTRUCCION OBRAS DE PROTECCION ANTE CRECIDA DEL RIO CAMÚ, MUNICIPIO MONTELLANO, PROVINCIA PUERTO PLATA",
+   "monto": 404222393.65,
    "moneda": "DOP",
-   "monto_texto": "RD$578.3 millones",
+   "monto_texto": "RD$404.2 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T11:00:00-04:00",
+   "cierre_texto": "9 de febrero, 11:00 a.m.",
+   "dias": 53,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDRHI-CCC-LPN-2026-0008",
+   "institucion": "Instituto Nacional de Recursos Hidráulicos",
+   "descripcion": "MEJORAMIENTO CAÑADA GRANDE (ETAPA II) EN EL MUNICIPIO SAN FRANCISCO DE MACORIS, PROVINCIA DUARTE",
+   "monto": 393458586.89,
+   "moneda": "DOP",
+   "monto_texto": "RD$393.5 millones",
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
@@ -1195,8 +1210,8 @@
  "mercado": {
   "desde": "enero de 2026",
   "total": {
-   "cantidad": 3139,
-   "valor": 120136591049,
+   "cantidad": 3140,
+   "valor": 120138291049,
    "valor_texto": "RD$120.1 mil millones"
   },
   "meses": [
@@ -1280,8 +1295,8 @@
    {
     "mes": "2026-12",
     "etiqueta": "Dic",
-    "cantidad": 160,
-    "valor": 18417136473,
+    "cantidad": 161,
+    "valor": 18418836473,
     "valor_texto": "RD$18.4 mil millones"
    }
   ],
@@ -1350,8 +1365,8 @@
   "subsectores": [
    {
     "nombre": "Rehabilitación y mantenimiento de edificaciones",
-    "cantidad": 1334,
-    "valor": 20281552791,
+    "cantidad": 1335,
+    "valor": 20283252791,
     "valor_texto": "RD$20.3 mil millones"
    },
    {
@@ -1383,7 +1398,7 @@
    "mediana": 6,
    "p25": 6,
    "p75": 8,
-   "muestras": 3139
+   "muestras": 3140
   }
  }
 }

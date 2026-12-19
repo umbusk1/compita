@@ -2,7 +2,7 @@
  "clave": "turismo",
  "titulo": "Turismo, hotelería y gastronomía",
  "subtitulo": "Hoteles, salones y catering para eventos del Estado, además de infraestructura turística",
- "actualizado": "2026-12-18T17:53:41.229344-04:00",
+ "actualizado": "2026-12-18T20:53:24.489217-04:00",
  "actualizado_texto": "18 de diciembre de 2026",
  "kpis": {
   "abiertas": 35,
@@ -10,7 +10,7 @@
   "valor_texto": "RD$409.9 millones",
   "cierran_7_dias": 26
  },
- "resumen": "El sector turismo, hotelería y gastronomía registra hoy 35 licitaciones abiertas por un valor estimado de RD$409.9 millones, con 26 procesos que cierran en los próximos siete días. La mayor oportunidad proviene del Ministerio de Deportes, Educación Física y Recreación, con RD$241.9 millones para alimentación de deportistas con cierre el 22 de enero, seguida por el Ministerio de la Vivienda, Hábitat y Edificaciones con RD$65 millones para servicios de alimentación con cierre el 7 de enero. El Ministerio de Educación concentra además una veintena de procesos más pequeños, de RD$2 millones cada uno, orientados a MiPymes para servicios de salón, montaje y alimentación, la mayoría con cierre el 23 y 24 de diciembre.",
+ "resumen": "El sector de turismo, hotelería y gastronomía registra hoy 35 licitaciones abiertas por un valor estimado de RD$409.9 millones, con 26 procesos que cierran en los próximos siete días. Destaca la contratación del Ministerio de Deportes, Educación Física y Recreación para servicios de alimentación a deportistas en 2027, valorada en RD$241.9 millones, junto a la del Ministerio de la Vivienda, Hábitat y Edificaciones por RD$65 millones y la del Ayuntamiento Santo Domingo Este por RD$18 millones para catering institucional. El Ministerio de Educación concentra además un numeroso grupo de oportunidades menores dirigidas a MiPymes, con varias licitaciones de alimentación, salón y montaje que cierran el 23 y 24 de diciembre.",
  "subsectores": [
   {
    "nombre": "Eventos y actividades",
@@ -210,9 +210,9 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MINERD-DAF-CM-2026-0490",
+   "referencia": "MINERD-DAF-CM-2026-0498",
    "institucion": "Ministerio de Educación",
-   "descripcion": "Contratación servicios de alimentación solicitado por el Departamento de Eventos. Dirigido a MiPymes",
+   "descripcion": "Contratación servicios de alimentación solicitado por el Departamento de Educación Modalidad Técnico Profesional. Dirigido a MiPymes.",
    "monto": 2010000.0,
    "moneda": "DOP",
    "monto_texto": "RD$2 millones",
@@ -225,9 +225,9 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MINERD-DAF-CM-2026-0498",
+   "referencia": "MINERD-DAF-CM-2026-0490",
    "institucion": "Ministerio de Educación",
-   "descripcion": "Contratación servicios de alimentación solicitado por el Departamento de Educación Modalidad Técnico Profesional. Dirigido a MiPymes.",
+   "descripcion": "Contratación servicios de alimentación solicitado por el Departamento de Eventos. Dirigido a MiPymes",
    "monto": 2010000.0,
    "moneda": "DOP",
    "monto_texto": "RD$2 millones",
