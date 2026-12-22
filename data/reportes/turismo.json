@@ -2,15 +2,15 @@
  "clave": "turismo",
  "titulo": "Turismo, hotelería y gastronomía",
  "subtitulo": "Hoteles, salones y catering para eventos del Estado, además de infraestructura turística",
- "actualizado": "2026-12-18T20:53:24.489217-04:00",
- "actualizado_texto": "18 de diciembre de 2026",
+ "actualizado": "2026-12-21T20:27:01.758376-04:00",
+ "actualizado_texto": "21 de diciembre de 2026",
  "kpis": {
-  "abiertas": 35,
-  "valor_total": 409923843,
-  "valor_texto": "RD$409.9 millones",
+  "abiertas": 37,
+  "valor_total": 434187820,
+  "valor_texto": "RD$434.2 millones",
   "cierran_7_dias": 26
  },
- "resumen": "El sector de turismo, hotelería y gastronomía registra hoy 35 licitaciones abiertas por un valor estimado de RD$409.9 millones, con 26 procesos que cierran en los próximos siete días. Destaca la contratación del Ministerio de Deportes, Educación Física y Recreación para servicios de alimentación a deportistas en 2027, valorada en RD$241.9 millones, junto a la del Ministerio de la Vivienda, Hábitat y Edificaciones por RD$65 millones y la del Ayuntamiento Santo Domingo Este por RD$18 millones para catering institucional. El Ministerio de Educación concentra además un numeroso grupo de oportunidades menores dirigidas a MiPymes, con varias licitaciones de alimentación, salón y montaje que cierran el 23 y 24 de diciembre.",
+ "resumen": "El sector de turismo, hotelería y gastronomía registra hoy 37 licitaciones abiertas por un valor estimado de RD$434.2 millones, con 26 de ellas cerrando en los próximos siete días. Destaca la contratación del Ministerio de Deportes, Educación Física y Recreación para alimentación de deportistas durante 2027, valorada en RD$241.9 millones, seguida por el Ministerio de la Vivienda, Hábitat y Edificaciones con RD$65 millones para su personal de servicios generales, y el Seguro Nacional de Salud con RD$24 millones para aprovisionamiento de alimentos por desmonte. Además, el Ministerio de Educación concentra un alto volumen de procesos menores dirigidos a MiPymes para servicios de salón, alimentación y montaje, con cierres programados para el 23 y 24 de diciembre.",
  "subsectores": [
   {
    "nombre": "Eventos y actividades",
@@ -18,15 +18,10 @@
   },
   {
    "nombre": "Alimentación, catering y restaurantes",
-   "cantidad": 16
+   "cantidad": 18
   }
  ],
  "cierres_por_dia": [
-  {
-   "fecha": "2026-12-21",
-   "cantidad": 4,
-   "valor": 5623059
-  },
   {
    "fecha": "2026-12-23",
    "cantidad": 20,
@@ -38,69 +33,39 @@
    "valor": 4020000
   },
   {
+   "fecha": "2026-12-28",
+   "cantidad": 4,
+   "valor": 3901099
+  },
+  {
+   "fecha": "2026-12-29",
+   "cantidad": 1,
+   "valor": 1985937
+  },
+  {
    "fecha": "2027-01-07",
    "cantidad": 1,
    "valor": 65000000
+  },
+  {
+   "fecha": "2027-01-20",
+   "cantidad": 1,
+   "valor": 18000000
   }
  ],
  "licitaciones": [
   {
-   "referencia": "MISPAS-DAF-CM-2026-0239",
-   "institucion": "Ministerio de Salud Pública y Asistencia Social",
-   "descripcion": "Servicios de Catering/Refrigerios, dirigidos a Mipymes,(Compras Verdes)",
+   "referencia": "MINERD-DAF-CM-2026-0553",
+   "institucion": "Ministerio de Educación",
+   "descripcion": "“Contratación de servicios de salón equipado y alimentación para taller participativo de planificación, dirigido a MIPYMES”.",
    "monto": 2000000.0,
    "moneda": "DOP",
    "monto_texto": "RD$2 millones",
    "monto_dudoso": false,
-   "cierre": "2026-12-21T09:00:00-04:00",
-   "cierre_texto": "21 de diciembre, 9:00 a.m.",
-   "dias": 3,
-   "subsector": "Alimentación, catering y restaurantes",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "INEFI-DAF-CM-2026-0071",
-   "institucion": "Instituto Nacional de Educacion Fisica",
-   "descripcion": "PRODUCCION, MONTAJE Y LOGISTICA PARA INAUGURACION (EXCLUSIVAMENTE PARA MIPYMES MUJER)",
-   "monto": 1600000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.6 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-21T10:00:00-04:00",
-   "cierre_texto": "21 de diciembre, 10:00 a.m.",
-   "dias": 3,
+   "cierre": "2026-12-23T12:00:00-04:00",
+   "cierre_texto": "23 de diciembre, 12:00 p.m.",
+   "dias": 2,
    "subsector": "Eventos y actividades",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "DGAP-DAF-CM-2026-0284",
-   "institucion": "Dirección General de Aduanas y Puertos",
-   "descripcion": "Servicio de alquiler de carpas de comedor provisional, Edificio Sede DGA.",
-   "monto": 1023060.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$1 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-21T12:00:00-04:00",
-   "cierre_texto": "21 de diciembre, 12:00 p.m.",
-   "dias": 3,
-   "subsector": "Eventos y actividades",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "MERCADOM-DAF-CM-2026-0047",
-   "institucion": "Mercados Dominicanos de Abasto Agropecuario",
-   "descripcion": "ADQ DE SERVICIO DE ALMUERZO OPERATIVO",
-   "monto": 999999.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$999,999",
-   "monto_dudoso": false,
-   "cierre": "2026-12-21T12:20:00-04:00",
-   "cierre_texto": "21 de diciembre, 12:20 p.m.",
-   "dias": 3,
-   "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -114,22 +79,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T12:00:00-04:00",
    "cierre_texto": "23 de diciembre, 12:00 p.m.",
-   "dias": 5,
-   "subsector": "Eventos y actividades",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "MINERD-DAF-CM-2026-0553",
-   "institucion": "Ministerio de Educación",
-   "descripcion": "“Contratación de servicios de salón equipado y alimentación para taller participativo de planificación, dirigido a MIPYMES”.",
-   "monto": 2000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$2 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-23T12:00:00-04:00",
-   "cierre_texto": "23 de diciembre, 12:00 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -144,7 +94,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T12:40:00-04:00",
    "cierre_texto": "23 de diciembre, 12:40 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -159,7 +109,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T13:00:00-04:00",
    "cierre_texto": "23 de diciembre, 1:00 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -174,7 +124,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T13:30:00-04:00",
    "cierre_texto": "23 de diciembre, 1:30 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -189,23 +139,8 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T13:50:00-04:00",
    "cierre_texto": "23 de diciembre, 1:50 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Eventos y actividades",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "MINERD-DAF-CM-2026-0544",
-   "institucion": "Ministerio de Educación",
-   "descripcion": "Contratación de servicio de alimentación y montaje para el taller promoviendo la salud emocional, dirigida a MiPymes",
-   "monto": 2010000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$2 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-23T14:00:00-04:00",
-   "cierre_texto": "23 de diciembre, 2:00 p.m.",
-   "dias": 5,
-   "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -219,7 +154,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T14:00:00-04:00",
    "cierre_texto": "23 de diciembre, 2:00 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -234,7 +169,22 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T14:00:00-04:00",
    "cierre_texto": "23 de diciembre, 2:00 p.m.",
-   "dias": 5,
+   "dias": 2,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MINERD-DAF-CM-2026-0544",
+   "institucion": "Ministerio de Educación",
+   "descripcion": "Contratación de servicio de alimentación y montaje para el taller promoviendo la salud emocional, dirigida a MiPymes",
+   "monto": 2010000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-23T14:00:00-04:00",
+   "cierre_texto": "23 de diciembre, 2:00 p.m.",
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -249,7 +199,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T14:40:00-04:00",
    "cierre_texto": "23 de diciembre, 2:40 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -264,7 +214,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T15:00:00-04:00",
    "cierre_texto": "23 de diciembre, 3:00 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -279,7 +229,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T15:00:00-04:00",
    "cierre_texto": "23 de diciembre, 3:00 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -294,7 +244,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T15:10:00-04:00",
    "cierre_texto": "23 de diciembre, 3:10 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -309,7 +259,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T15:10:00-04:00",
    "cierre_texto": "23 de diciembre, 3:10 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -324,7 +274,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T15:15:00-04:00",
    "cierre_texto": "23 de diciembre, 3:15 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -339,7 +289,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T15:30:00-04:00",
    "cierre_texto": "23 de diciembre, 3:30 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -354,22 +304,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T16:00:00-04:00",
    "cierre_texto": "23 de diciembre, 4:00 p.m.",
-   "dias": 5,
-   "subsector": "Alimentación, catering y restaurantes",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "MINERD-DAF-CM-2026-0530",
-   "institucion": "Ministerio de Educación",
-   "descripcion": "Contratación de Servicio de alimentación y montaje para la realización del encuentro de socialización e intercambio de prácticas educativas del Departamento de educación modalidad en artes. Dirigido a",
-   "monto": 2010000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$2 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-23T16:15:00-04:00",
-   "cierre_texto": "23 de diciembre, 4:15 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -384,8 +319,23 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T16:15:00-04:00",
    "cierre_texto": "23 de diciembre, 4:15 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Eventos y actividades",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MINERD-DAF-CM-2026-0530",
+   "institucion": "Ministerio de Educación",
+   "descripcion": "Contratación de Servicio de alimentación y montaje para la realización del encuentro de socialización e intercambio de prácticas educativas del Departamento de educación modalidad en artes. Dirigido a",
+   "monto": 2010000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-23T16:15:00-04:00",
+   "cierre_texto": "23 de diciembre, 4:15 p.m.",
+   "dias": 2,
+   "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -399,7 +349,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-23T17:50:00-04:00",
    "cierre_texto": "23 de diciembre, 5:50 p.m.",
-   "dias": 5,
+   "dias": 2,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -414,7 +364,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-24T14:00:00-04:00",
    "cierre_texto": "24 de diciembre, 2:00 p.m.",
-   "dias": 6,
+   "dias": 3,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -429,8 +379,83 @@
    "monto_dudoso": false,
    "cierre": "2026-12-24T16:00:00-04:00",
    "cierre_texto": "24 de diciembre, 4:00 p.m.",
-   "dias": 6,
+   "dias": 3,
    "subsector": "Eventos y actividades",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "DGAP-DAF-CM-2026-0294",
+   "institucion": "Dirección General de Aduanas y Puertos",
+   "descripcion": "Contratacion Servicio de Integración (teambuilding)",
+   "monto": 599999.1,
+   "moneda": "DOP",
+   "monto_texto": "RD$599,999",
+   "monto_dudoso": false,
+   "cierre": "2026-12-28T10:00:00-04:00",
+   "cierre_texto": "28 de diciembre, 10:00 a.m.",
+   "dias": 7,
+   "subsector": "Eventos y actividades",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "SRSCNO-DAF-CM-2026-0099",
+   "institucion": "Servicio Regional de Salud Cibao Noroeste, R-4",
+   "descripcion": "ALMUERZOS Y REFRIGERIOS (1er. Trimestre año 2027)",
+   "monto": 925000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$925,000",
+   "monto_dudoso": false,
+   "cierre": "2026-12-28T11:48:00-04:00",
+   "cierre_texto": "28 de diciembre, 11:48 a.m.",
+   "dias": 7,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "AMJN-DAF-CM-2026-0005",
+   "institucion": "Ayuntamiento Municipal Jamao Al Norte",
+   "descripcion": "ADQUISICIÓN DE DOS (2) CARPAS DE 6 X 6 METROS Y DOSCIENTAS CINCUENTA Y CINCO (255) SILLAS PLÁSTICAS SIN BRAZOS PARA USO DE LA FUNERARIA MUNICIPAL DE JAMAO AL NORTE.",
+   "monto": 366099.6,
+   "moneda": "DOP",
+   "monto_texto": "RD$366,100",
+   "monto_dudoso": false,
+   "cierre": "2026-12-28T15:30:00-04:00",
+   "cierre_texto": "28 de diciembre, 3:30 p.m.",
+   "dias": 7,
+   "subsector": "Eventos y actividades",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MINERD-DAF-CM-2026-0569",
+   "institucion": "Ministerio de Educación",
+   "descripcion": "Contratación de Servicio de alimentación y montaje para jornada de socialización del Departamento de presupuesto. Dirigido a MiPymes.",
+   "monto": 2010000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-28T16:00:00-04:00",
+   "cierre_texto": "28 de diciembre, 4:00 p.m.",
+   "dias": 7,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "EGEHID-DAF-CM-2026-0095",
+   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
+   "descripcion": "Aquisición de raciones alimenticias para el personal militar de las diferentes Presas Y Centrales Hidroeléctricas",
+   "monto": 1985937.45,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-29T17:00:00-04:00",
+   "cierre_texto": "29 de diciembre, 5:00 p.m.",
+   "dias": 8,
+   "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -444,7 +469,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-07T10:00:00-04:00",
    "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 20,
+   "dias": 17,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -459,7 +484,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-20T08:00:00-04:00",
    "cierre_texto": "20 de enero, 8:00 a.m.",
-   "dias": 33,
+   "dias": 30,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -474,7 +499,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-22T11:00:00-04:00",
    "cierre_texto": "22 de enero, 11:00 a.m.",
-   "dias": 35,
+   "dias": 32,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -489,7 +514,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-26T09:00:00-04:00",
    "cierre_texto": "26 de enero, 9:00 a.m.",
-   "dias": 39,
+   "dias": 36,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -504,7 +529,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-26T10:00:00-04:00",
    "cierre_texto": "26 de enero, 10:00 a.m.",
-   "dias": 39,
+   "dias": 36,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -519,7 +544,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-04T10:00:00-04:00",
    "cierre_texto": "4 de febrero, 10:00 a.m.",
-   "dias": 48,
+   "dias": 45,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -534,7 +559,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-05T10:00:00-04:00",
    "cierre_texto": "5 de febrero, 10:00 a.m.",
-   "dias": 49,
+   "dias": 46,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -549,7 +574,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T09:00:00-04:00",
    "cierre_texto": "9 de febrero, 9:00 a.m.",
-   "dias": 53,
+   "dias": 50,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -564,8 +589,23 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T10:00:00-04:00",
    "cierre_texto": "9 de febrero, 10:00 a.m.",
-   "dias": 53,
+   "dias": 50,
    "subsector": "Eventos y actividades",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "ARS SENASA-CCC-LPN-2026-0013",
+   "institucion": "Seguro Nacional de Salud (SENASA)",
+   "descripcion": "Contratación de Servicios de Aprovisionamiento de Alimentos para el Seguro Nacional de Salud (SeNaSa), por Desmonte.",
+   "monto": 24000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$24 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T12:00:00-04:00",
+   "cierre_texto": "9 de febrero, 12:00 p.m.",
+   "dias": 50,
+   "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
   }
@@ -573,9 +613,9 @@
  "mercado": {
   "desde": "enero de 2026",
   "total": {
-   "cantidad": 1806,
-   "valor": 5724248163,
-   "valor_texto": "RD$5.7 mil millones"
+   "cantidad": 1812,
+   "valor": 5754135199,
+   "valor_texto": "RD$5.8 mil millones"
   },
   "meses": [
    {
@@ -658,16 +698,16 @@
    {
     "mes": "2026-12",
     "etiqueta": "Dic",
-    "cantidad": 122,
-    "valor": 477407686,
-    "valor_texto": "RD$477.4 millones"
+    "cantidad": 128,
+    "valor": 507294723,
+    "valor_texto": "RD$507.3 millones"
    }
   ],
   "instituciones": [
    {
     "nombre": "Ministerio de Educación",
-    "cantidad": 337,
-    "valor": 1723343218,
+    "cantidad": 338,
+    "valor": 1725353218,
     "valor_texto": "RD$1.7 mil millones"
    },
    {
@@ -728,14 +768,14 @@
   "subsectores": [
    {
     "nombre": "Eventos y actividades",
-    "cantidad": 829,
-    "valor": 1975176333,
+    "cantidad": 831,
+    "valor": 1976142432,
     "valor_texto": "RD$2 mil millones"
    },
    {
     "nombre": "Alimentación, catering y restaurantes",
-    "cantidad": 753,
-    "valor": 2556102920,
+    "cantidad": 757,
+    "valor": 2585023857,
     "valor_texto": "RD$2.6 mil millones"
    },
    {
@@ -761,7 +801,7 @@
    "mediana": 6,
    "p25": 5,
    "p75": 7,
-   "muestras": 1806
+   "muestras": 1812
   }
  }
 }
