@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-22 22:16:16",
+  "ultima_actualizacion": "2026-12-23 00:52:10",
   "stats": {
     "total": 77988,
     "por_estado": {
@@ -10,8 +10,8 @@
         "Canceled": 244,
         "Proceso cancelado": 59,
         "Proceso adjudicado y celebrado": 1904,
-        "Awarded": 23734,
-        "ClosedForReplies": 20229,
+        "Awarded": 23739,
+        "ClosedForReplies": 20224,
         "Proceso publicado": 510,
         "Published": 30708,
         "Proceso con etapa cerrada": 386,
@@ -1136,7 +1136,7 @@
     }
   ],
   "competitividad": {
-    "actualizado": "2026-12-22",
+    "actualizado": "2026-12-23",
     "total": 77988,
     "tipos": [
       {
