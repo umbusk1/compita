@@ -2,7 +2,7 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2026-12-22T18:58:49.546961-04:00",
+ "actualizado": "2026-12-22T21:44:32.782505-04:00",
  "actualizado_texto": "22 de diciembre de 2026",
  "kpis": {
   "abiertas": 67,
@@ -10,7 +10,7 @@
   "valor_texto": "RD$20.6 mil millones",
   "cierran_7_dias": 30
  },
- "resumen": "Hoy el sector construcción presenta 67 licitaciones abiertas por un valor estimado total de RD$20.6 mil millones, con 30 de ellas cerrando en los próximos 7 días. Entre las de mayor envergadura destaca la contratación de obras viales y suministro de hormigón asfáltico del Ministerio de Obras Públicas y Comunicaciones, valorada en RD$12 mil millones y con cierre el 10 de febrero, seguida por el suministro de aulas modulares de la Dirección de Infraestructura Escolar por RD$1.1 mil millones y la señalización vertical a nivel nacional del mismo ministerio por RD$680.7 millones. Las empresas interesadas deben prestar especial atención a los plazos próximos, dado que un tercio de las oportunidades activas requiere presentación de ofertas antes de que finalice la semana.",
+ "resumen": "El sector construcción mantiene hoy 67 licitaciones abiertas por un valor estimado de RD$20.6 mil millones, con el Ministerio de Obras Públicas y Comunicaciones liderando la oferta con su licitación de obras viales y suministro de hormigón asfáltico de RD$12 mil millones, que cierra el 10 de febrero. Le siguen en magnitud la contratación de aulas modulares de la Dirección de Infraestructura Escolar por RD$1.1 mil millones, con cierre el 22 de enero, y las obras de protección contra inundaciones del Río Joba a cargo del Instituto Nacional de Recursos Hidráulicos, valoradas en RD$578.3 millones y con cierre el 9 de febrero. De las 67 oportunidades vigentes, 30 cierran en los próximos siete días, por lo que las empresas interesadas deben revisar sus plazos con urgencia.",
  "subsectores": [
   {
    "nombre": "Obras civiles e infraestructura",
@@ -613,21 +613,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "EGEHID-CCC-CP-2026-0019",
-   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
-   "descripcion": "Adquisición e Instalación de Ascensores para el Edificio Principal de EGEHID",
-   "monto": 4126000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$4.1 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-07T10:00:00-04:00",
-   "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 16,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "CAASD-CCC-LPN-2026-0017",
    "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
    "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL MANTENIMIENTO Y REACONDICIONAMIENTO DE LOS DEPÓSITOS REGULADORES EN LA JURISDICCIÓN DE ESTA CORPORACIÓN",
@@ -640,6 +625,21 @@
    "dias": 16,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "EGEHID-CCC-CP-2026-0019",
+   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
+   "descripcion": "Adquisición e Instalación de Ascensores para el Edificio Principal de EGEHID",
+   "monto": 4126000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$4.1 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-07T10:00:00-04:00",
+   "cierre_texto": "7 de enero, 10:00 a.m.",
+   "dias": 16,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CP",
    "url": "javascript:void(0);"
   },
   {
@@ -973,21 +973,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MOPC-CCC-LPN-2026-0029",
-   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
-   "descripcion": "“CONFECCIÓN E INSTALACIÓN DE SEÑALIZACIÓN VERTICAL A NIVEL NACIONAL.”",
-   "monto": 680663785.9,
-   "moneda": "DOP",
-   "monto_texto": "RD$680.7 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-09T10:00:00-04:00",
-   "cierre_texto": "9 de febrero, 10:00 a.m.",
-   "dias": 49,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "MIVHED-CCC-LPN-2026-0019",
    "institucion": "Ministerio de la Vivienda, Hábitat y Edificaciones",
    "descripcion": "Construcción de Cinco Edificios Multifamiliares de Reposición del Proyecto Habitacional Dr. Leocadio Peña.",
@@ -1012,6 +997,36 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T10:00:00-04:00",
    "cierre_texto": "9 de febrero, 10:00 a.m.",
+   "dias": 49,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MOPC-CCC-LPN-2026-0029",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "“CONFECCIÓN E INSTALACIÓN DE SEÑALIZACIÓN VERTICAL A NIVEL NACIONAL.”",
+   "monto": 680663785.9,
+   "moneda": "DOP",
+   "monto_texto": "RD$680.7 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T10:00:00-04:00",
+   "cierre_texto": "9 de febrero, 10:00 a.m.",
+   "dias": 49,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDRHI-CCC-LPN-2026-0010",
+   "institucion": "Instituto Nacional de Recursos Hidráulicos",
+   "descripcion": "CONSTRUCCION OBRAS DE PROTECCION ANTE CRECIDA DEL RIO CAMÚ, MUNICIPIO MONTELLANO, PROVINCIA PUERTO PLATA",
+   "monto": 404222393.65,
+   "moneda": "DOP",
+   "monto_texto": "RD$404.2 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T11:00:00-04:00",
+   "cierre_texto": "9 de febrero, 11:00 a.m.",
    "dias": 49,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
@@ -1054,21 +1069,6 @@
    "monto": 393458586.89,
    "moneda": "DOP",
    "monto_texto": "RD$393.5 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-09T11:00:00-04:00",
-   "cierre_texto": "9 de febrero, 11:00 a.m.",
-   "dias": 49,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "INDRHI-CCC-LPN-2026-0010",
-   "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "CONSTRUCCION OBRAS DE PROTECCION ANTE CRECIDA DEL RIO CAMÚ, MUNICIPIO MONTELLANO, PROVINCIA PUERTO PLATA",
-   "monto": 404222393.65,
-   "moneda": "DOP",
-   "monto_texto": "RD$404.2 millones",
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
