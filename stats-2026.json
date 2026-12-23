@@ -1,25 +1,25 @@
 {
-  "ultima_actualizacion": "2026-12-23 17:04:03",
+  "ultima_actualizacion": "2026-12-23 20:05:44",
   "stats": {
-    "total": 78081,
+    "total": 78131,
     "por_estado": {
-      "abiertas": 78081,
+      "abiertas": 78131,
       "todas": {
-        "Suspended": 7,
+        "Suspended": 8,
         "NonAwarded": 158,
-        "Canceled": 244,
+        "Canceled": 245,
         "Proceso cancelado": 59,
         "Proceso adjudicado y celebrado": 1904,
-        "Awarded": 23821,
-        "ClosedForReplies": 20254,
+        "Awarded": 23878,
+        "ClosedForReplies": 20272,
         "Proceso publicado": 510,
-        "Published": 30688,
+        "Published": 30661,
         "Proceso con etapa cerrada": 386,
         "Suspendido": 3,
         "Proceso desierto": 47
       }
     },
-    "promedio_diario": 280.9
+    "promedio_diario": 281.0
   },
   "por_dia": [
     {
@@ -1000,7 +1000,7 @@
     },
     {
       "fecha": "2026-12-23",
-      "cantidad": 171
+      "cantidad": 216
     },
     {
       "fecha": "2026-12-24",
@@ -1016,11 +1016,11 @@
     },
     {
       "fecha": "2026-12-30",
-      "cantidad": 18
+      "cantidad": 19
     },
     {
       "fecha": "2026-12-31",
-      "cantidad": 2
+      "cantidad": 4
     },
     {
       "fecha": "2027-01-05",
@@ -1068,7 +1068,7 @@
     },
     {
       "fecha": "2027-01-20",
-      "cantidad": 3
+      "cantidad": 4
     },
     {
       "fecha": "2027-01-22",
@@ -1132,21 +1132,21 @@
     },
     {
       "fecha": "2027-02-16",
-      "cantidad": 4
+      "cantidad": 5
     }
   ],
   "competitividad": {
     "actualizado": "2026-12-23",
-    "total": 78081,
+    "total": 78131,
     "tipos": [
       {
         "tipo": "CD",
-        "total": 50103,
+        "total": 50148,
         "grupo": "directa"
       },
       {
         "tipo": "CM",
-        "total": 20514,
+        "total": 20517,
         "grupo": "competitivo",
         "prom": 5,
         "p25": 3,
@@ -1164,7 +1164,7 @@
       },
       {
         "tipo": "LPN",
-        "total": 1088,
+        "total": 1089,
         "grupo": "competitivo",
         "prom": 43,
         "p25": 43,
@@ -1227,7 +1227,7 @@
       },
       {
         "tipo": "LPA",
-        "total": 93,
+        "total": 94,
         "grupo": "otro"
       },
       {
