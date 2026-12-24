@@ -1,19 +1,19 @@
 {
-  "ultima_actualizacion": "2026-12-24 14:37:18",
+  "ultima_actualizacion": "2026-12-24 17:05:30",
   "stats": {
-    "total": 78191,
+    "total": 78211,
     "por_estado": {
-      "abiertas": 78191,
+      "abiertas": 78211,
       "todas": {
         "Suspended": 8,
         "NonAwarded": 160,
         "Canceled": 245,
         "Proceso cancelado": 59,
         "Proceso adjudicado y celebrado": 1904,
-        "Awarded": 23929,
-        "ClosedForReplies": 20292,
+        "Awarded": 23937,
+        "ClosedForReplies": 20297,
         "Proceso publicado": 510,
-        "Published": 30648,
+        "Published": 30655,
         "Proceso con etapa cerrada": 386,
         "Suspendido": 3,
         "Proceso desierto": 47
@@ -1004,7 +1004,7 @@
     },
     {
       "fecha": "2026-12-24",
-      "cantidad": 49
+      "cantidad": 61
     },
     {
       "fecha": "2026-12-28",
@@ -1020,7 +1020,7 @@
     },
     {
       "fecha": "2026-12-31",
-      "cantidad": 7
+      "cantidad": 14
     },
     {
       "fecha": "2027-01-05",
@@ -1048,7 +1048,7 @@
     },
     {
       "fecha": "2027-01-13",
-      "cantidad": 11
+      "cantidad": 12
     },
     {
       "fecha": "2027-01-14",
@@ -1137,16 +1137,16 @@
   ],
   "competitividad": {
     "actualizado": "2026-12-24",
-    "total": 78191,
+    "total": 78211,
     "tipos": [
       {
         "tipo": "CD",
-        "total": 50180,
+        "total": 50192,
         "grupo": "directa"
       },
       {
         "tipo": "CM",
-        "total": 20533,
+        "total": 20540,
         "grupo": "competitivo",
         "prom": 5,
         "p25": 3,
@@ -1242,7 +1242,7 @@
       },
       {
         "tipo": "CS",
-        "total": 57,
+        "total": 58,
         "grupo": "otro"
       },
       {
