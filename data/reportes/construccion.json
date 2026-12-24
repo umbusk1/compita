@@ -2,19 +2,19 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2026-12-23T18:51:23.418173-04:00",
+ "actualizado": "2026-12-23T21:52:55.749582-04:00",
  "actualizado_texto": "23 de diciembre de 2026",
  "kpis": {
-  "abiertas": 65,
-  "valor_total": 27337865843,
-  "valor_texto": "RD$27.3 mil millones",
+  "abiertas": 67,
+  "valor_total": 27393473114,
+  "valor_texto": "RD$27.4 mil millones",
   "cierran_7_dias": 23
  },
- "resumen": "El mercado de construcción pública mantiene hoy 65 licitaciones abiertas por un valor estimado de RD$27.3 mil millones, con 23 procesos que cierran en los próximos siete días. Destaca la contratación del Ministerio de Obras Públicas y Comunicaciones para obras viales y suministro de hormigón asfáltico a nivel nacional, por RD$12 mil millones, junto a dos licitaciones de la Corporación del Acueducto y Alcantarillado de Santo Domingo para el sistema pluvial y sanitario de Santo Domingo Oeste (RD$3.4 mil millones) y la distribución de agua potable en la zona norte (RD$2 mil millones). Empresarios del sector deben prestar atención a los plazos cercanos, pues varias oportunidades de alto valor cierran entre el 9 y el 16 de febrero.",
+ "resumen": "El mercado de construcción pública mantiene hoy 67 licitaciones abiertas por un valor estimado de RD$27.4 mil millones, con el Ministerio de Obras Públicas y Comunicaciones liderando con su contratación de obras viales y hormigón asfáltico a nivel nacional por RD$12 mil millones, seguido de la CAASD con RD$3.4 mil millones para el sistema pluvial y sanitario de Santo Domingo Oeste y RD$2 mil millones para el acueducto de la Barrera de Sa. De las oportunidades vigentes, 23 cierran en los próximos siete días, por lo que las empresas interesadas deben revisar sus plazos con urgencia. Entre estas destacan también la señalización horizontal del MOPC por RD$832.2 millones y las obras de protección contra inundaciones del río Joba a cargo del INDRHI por RD$578.3 millones.",
  "subsectores": [
   {
    "nombre": "Obras civiles e infraestructura",
-   "cantidad": 31
+   "cantidad": 33
   },
   {
    "nombre": "Rehabilitación y mantenimiento de edificaciones",
@@ -102,8 +102,8 @@
   },
   {
    "fecha": "2027-01-22",
-   "cantidad": 1,
-   "valor": 1100970608
+   "cantidad": 2,
+   "valor": 1130418132
   }
  ],
  "licitaciones": [
@@ -228,12 +228,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "DIE-DAF-CM-2026-0047",
-   "institucion": "Dirección Infraestructura Escolar",
-   "descripcion": "CONTRATACIÓN DE OBRAS PARA MANTENIMIENTO CORRECTIVO DE VARIOS CENTROS EN EDUCATIVOS EN LA PROVINCIA SAN CRISTOBAL, DIRIGIDO EXCLUSIVAMENTE A MIPYMES",
-   "monto": 52798777.5,
+   "referencia": "IDAC-DAF-CM-2026-0123",
+   "institucion": "Instituto Dominicano de Aviación Civíl",
+   "descripcion": "READECUACIÓN DE LAS OFICINAS DEL IDAC EN LA TERMINAL DEL AEROPUERTO INTERNACIONAL DE LAS AMERICAS JOSE FRANCISCO PEÑA GOMEZ (AILA-JFPG",
+   "monto": 4790409.26,
    "moneda": "DOP",
-   "monto_texto": "RD$52.8 millones",
+   "monto_texto": "RD$4.8 millones",
    "monto_dudoso": false,
    "cierre": "2026-12-28T14:00:00-04:00",
    "cierre_texto": "28 de diciembre, 2:00 p.m.",
@@ -243,12 +243,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "IDAC-DAF-CM-2026-0123",
-   "institucion": "Instituto Dominicano de Aviación Civíl",
-   "descripcion": "READECUACIÓN DE LAS OFICINAS DEL IDAC EN LA TERMINAL DEL AEROPUERTO INTERNACIONAL DE LAS AMERICAS JOSE FRANCISCO PEÑA GOMEZ (AILA-JFPG",
-   "monto": 4790409.26,
+   "referencia": "DIE-DAF-CM-2026-0047",
+   "institucion": "Dirección Infraestructura Escolar",
+   "descripcion": "CONTRATACIÓN DE OBRAS PARA MANTENIMIENTO CORRECTIVO DE VARIOS CENTROS EN EDUCATIVOS EN LA PROVINCIA SAN CRISTOBAL, DIRIGIDO EXCLUSIVAMENTE A MIPYMES",
+   "monto": 52798777.5,
    "moneda": "DOP",
-   "monto_texto": "RD$4.8 millones",
+   "monto_texto": "RD$52.8 millones",
    "monto_dudoso": false,
    "cierre": "2026-12-28T14:00:00-04:00",
    "cierre_texto": "28 de diciembre, 2:00 p.m.",
@@ -303,17 +303,17 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "ISFODOSU-DAF-CM-2026-0323",
-   "institucion": "Instituto Superior de Formación Docente Salomé Ureña",
-   "descripcion": "VRG- Contratación de servicio para la readecuación de espacios para la Rectoría del ISFODOSU.",
-   "monto": 1893202.62,
+   "referencia": "DGAP-DAF-CM-2026-0288",
+   "institucion": "Dirección General de Aduanas y Puertos",
+   "descripcion": "Suministro e Instalación de Mobiliarios para el Departamento de Ingeneria y Mantenimiento de la DGA. Proceso dirigido a MIPYMES",
+   "monto": 1454350.0,
    "moneda": "DOP",
-   "monto_texto": "RD$1.9 millones",
+   "monto_texto": "RD$1.5 millones",
    "monto_dudoso": false,
    "cierre": "2026-12-29T10:00:00-04:00",
    "cierre_texto": "29 de diciembre, 10:00 a.m.",
    "dias": 6,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -333,17 +333,17 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "DGAP-DAF-CM-2026-0288",
-   "institucion": "Dirección General de Aduanas y Puertos",
-   "descripcion": "Suministro e Instalación de Mobiliarios para el Departamento de Ingeneria y Mantenimiento de la DGA. Proceso dirigido a MIPYMES",
-   "monto": 1454350.0,
+   "referencia": "ISFODOSU-DAF-CM-2026-0323",
+   "institucion": "Instituto Superior de Formación Docente Salomé Ureña",
+   "descripcion": "VRG- Contratación de servicio para la readecuación de espacios para la Rectoría del ISFODOSU.",
+   "monto": 1893202.62,
    "moneda": "DOP",
-   "monto_texto": "RD$1.5 millones",
+   "monto_texto": "RD$1.9 millones",
    "monto_dudoso": false,
    "cierre": "2026-12-29T10:00:00-04:00",
    "cierre_texto": "29 de diciembre, 10:00 a.m.",
    "dias": 6,
-   "subsector": "Materiales y equipos de construcción",
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -708,6 +708,21 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "INDESUR-DAF-CM-2026-0028",
+   "institucion": "Instituto para el desarrollo del Suroeste",
+   "descripcion": "CONSTRUCCIÓN DEL ACUEDUCTO Y ELECTRIFICACIÓN EN ANGOSTURA, AC-151",
+   "monto": 29447524.32,
+   "moneda": "DOP",
+   "monto_texto": "RD$29.4 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-22T12:00:00-04:00",
+   "cierre_texto": "22 de enero, 12:00 p.m.",
+   "dias": 30,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "ASDO-CCC-LPN-2026-0008",
    "institucion": "Ayuntamiento Santo Domingo Oeste",
    "descripcion": "ADQUISICIÓN DE LUMINARIAS DECORATIVAS PARA SER COLOCADAS EN LA AVE. 27 DE FEBRERO",
@@ -719,21 +734,6 @@
    "cierre_texto": "26 de enero, 11:00 a.m.",
    "dias": 34,
    "subsector": "Materiales y equipos de construcción",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "CEIZTUR-CCC-LPN-2026-0008",
-   "institucion": "Comité Ejecutor de Infraesctrutura de Zona Turísticas",
-   "descripcion": "Reconstrucción plaza de vendedores playa Arroyo Salado, municipio Cabrera, provincia María Trinidad Sánchez",
-   "monto": 260000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$260 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-28T10:00:00-04:00",
-   "cierre_texto": "28 de enero, 10:00 a.m.",
-   "dias": 36,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
@@ -753,6 +753,21 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "CEIZTUR-CCC-LPN-2026-0008",
+   "institucion": "Comité Ejecutor de Infraesctrutura de Zona Turísticas",
+   "descripcion": "Reconstrucción plaza de vendedores playa Arroyo Salado, municipio Cabrera, provincia María Trinidad Sánchez",
+   "monto": 260000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$260 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-28T10:00:00-04:00",
+   "cierre_texto": "28 de enero, 10:00 a.m.",
+   "dias": 36,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "CAASD-CCC-LPN-2026-0021",
    "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
    "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL ENCAUZAMIENTO CAÑADA ARROYO HONDO",
@@ -765,6 +780,21 @@
    "dias": 36,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDESUR-DAF-CM-2026-0027",
+   "institucion": "Instituto para el desarrollo del Suroeste",
+   "descripcion": "CONSTRUCCION DE ACERAS, CONTENES, BADENES Y AFIRMADO DE CALLES EN ANGOSTURA, AC-151",
+   "monto": 26159746.87,
+   "moneda": "DOP",
+   "monto_texto": "RD$26.2 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-28T12:00:00-04:00",
+   "cierre_texto": "28 de enero, 12:00 p.m.",
+   "dias": 36,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -888,21 +918,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "EGEHID-CCC-LPN-2026-0026",
-   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
-   "descripcion": "Suministro e instalación de cables URD del transformador de Potencia 23 MVA de la Central Hidroeléctrica Angostura.",
-   "monto": 14000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$14 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-09T10:00:00-04:00",
-   "cierre_texto": "9 de febrero, 10:00 a.m.",
-   "dias": 48,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "MIVHED-CCC-LPN-2026-0019",
    "institucion": "Ministerio de la Vivienda, Hábitat y Edificaciones",
    "descripcion": "Construcción de Cinco Edificios Multifamiliares de Reposición del Proyecto Habitacional Dr. Leocadio Peña.",
@@ -933,27 +948,27 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INDRHI-CCC-LPN-2026-0009",
-   "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "CONSTRUCCIÓN ESTRUCTURAS DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE RÍO BANI (TRAMO II) PROVINCIA PERAVIA.",
-   "monto": 230754747.69,
+   "referencia": "EGEHID-CCC-LPN-2026-0026",
+   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
+   "descripcion": "Suministro e instalación de cables URD del transformador de Potencia 23 MVA de la Central Hidroeléctrica Angostura.",
+   "monto": 14000000.0,
    "moneda": "DOP",
-   "monto_texto": "RD$230.8 millones",
+   "monto_texto": "RD$14 millones",
    "monto_dudoso": false,
-   "cierre": "2027-02-09T11:00:00-04:00",
-   "cierre_texto": "9 de febrero, 11:00 a.m.",
+   "cierre": "2027-02-09T10:00:00-04:00",
+   "cierre_texto": "9 de febrero, 10:00 a.m.",
    "dias": 48,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INDRHI-CCC-LPN-2026-0008",
+   "referencia": "INDRHI-CCC-LPN-2026-0007",
    "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "MEJORAMIENTO CAÑADA GRANDE (ETAPA II) EN EL MUNICIPIO SAN FRANCISCO DE MACORIS, PROVINCIA DUARTE",
-   "monto": 393458586.89,
+   "descripcion": "CONSTRUCCIÓN DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE DEL RÍO JOBA, MUNICIPIO GASPAR HERNÁNDEZ, PROVINCIA ESPAILLAT.",
+   "monto": 578255633.15,
    "moneda": "DOP",
-   "monto_texto": "RD$393.5 millones",
+   "monto_texto": "RD$578.3 millones",
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
@@ -978,12 +993,27 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INDRHI-CCC-LPN-2026-0007",
+   "referencia": "INDRHI-CCC-LPN-2026-0008",
    "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "CONSTRUCCIÓN DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE DEL RÍO JOBA, MUNICIPIO GASPAR HERNÁNDEZ, PROVINCIA ESPAILLAT.",
-   "monto": 578255633.15,
+   "descripcion": "MEJORAMIENTO CAÑADA GRANDE (ETAPA II) EN EL MUNICIPIO SAN FRANCISCO DE MACORIS, PROVINCIA DUARTE",
+   "monto": 393458586.89,
    "moneda": "DOP",
-   "monto_texto": "RD$578.3 millones",
+   "monto_texto": "RD$393.5 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T11:00:00-04:00",
+   "cierre_texto": "9 de febrero, 11:00 a.m.",
+   "dias": 48,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDRHI-CCC-LPN-2026-0009",
+   "institucion": "Instituto Nacional de Recursos Hidráulicos",
+   "descripcion": "CONSTRUCCIÓN ESTRUCTURAS DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE RÍO BANI (TRAMO II) PROVINCIA PERAVIA.",
+   "monto": 230754747.69,
+   "moneda": "DOP",
+   "monto_texto": "RD$230.8 millones",
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
@@ -1023,12 +1053,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MOPC-CCC-LPN-2026-0031",
-   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
-   "descripcion": "“APLICACIÓN DE SEÑALIZACIÓN HORIZONTAL EN PINTURA TERMOPLÁSTICA Y DISPOSITIVOS DE SEGURIDAD VIAL A NIVEL NACIONAL.”",
-   "monto": 832216409.08,
+   "referencia": "CEIZTUR-CCC-LPN-2026-0010",
+   "institucion": "Comité Ejecutor de Infraesctrutura de Zona Turísticas",
+   "descripcion": "Reconstrucción Vía de Acceso a Río Partido, Distrito Municipal Jamao Afuera, Municipio Salcedo, Provincia Hermanas Mirabal",
+   "monto": 520000000.0,
    "moneda": "DOP",
-   "monto_texto": "RD$832.2 millones",
+   "monto_texto": "RD$520 millones",
    "monto_dudoso": false,
    "cierre": "2027-02-12T10:00:00-04:00",
    "cierre_texto": "12 de febrero, 10:00 a.m.",
@@ -1038,12 +1068,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "CEIZTUR-CCC-LPN-2026-0010",
-   "institucion": "Comité Ejecutor de Infraesctrutura de Zona Turísticas",
-   "descripcion": "Reconstrucción Vía de Acceso a Río Partido, Distrito Municipal Jamao Afuera, Municipio Salcedo, Provincia Hermanas Mirabal",
-   "monto": 520000000.0,
+   "referencia": "MOPC-CCC-LPN-2026-0031",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "“APLICACIÓN DE SEÑALIZACIÓN HORIZONTAL EN PINTURA TERMOPLÁSTICA Y DISPOSITIVOS DE SEGURIDAD VIAL A NIVEL NACIONAL.”",
+   "monto": 832216409.08,
    "moneda": "DOP",
-   "monto_texto": "RD$520 millones",
+   "monto_texto": "RD$832.2 millones",
    "monto_dudoso": false,
    "cierre": "2027-02-12T10:00:00-04:00",
    "cierre_texto": "12 de febrero, 10:00 a.m.",
@@ -1086,8 +1116,8 @@
  "mercado": {
   "desde": "enero de 2026",
   "total": {
-   "cantidad": 3159,
-   "valor": 127076781652,
+   "cantidad": 3161,
+   "valor": 127132388924,
    "valor_texto": "RD$127.1 mil millones"
   },
   "meses": [
@@ -1171,8 +1201,8 @@
    {
     "mes": "2026-12",
     "etiqueta": "Dic",
-    "cantidad": 180,
-    "valor": 25357327077,
+    "cantidad": 182,
+    "valor": 25412934348,
     "valor_texto": "RD$25.4 mil millones"
    }
   ],
@@ -1247,9 +1277,9 @@
    },
    {
     "nombre": "Obras civiles e infraestructura",
-    "cantidad": 887,
-    "valor": 89701911377,
-    "valor_texto": "RD$89.7 mil millones"
+    "cantidad": 889,
+    "valor": 89757518648,
+    "valor_texto": "RD$89.8 mil millones"
    },
    {
     "nombre": "Materiales y equipos de construcción",
@@ -1274,7 +1304,7 @@
    "mediana": 6,
    "p25": 6,
    "p75": 8,
-   "muestras": 3159
+   "muestras": 3161
   }
  }
 }
