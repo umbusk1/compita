@@ -2,7 +2,7 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2026-12-24T18:47:40.129261-04:00",
+ "actualizado": "2026-12-24T21:46:41.464935-04:00",
  "actualizado_texto": "24 de diciembre de 2026",
  "kpis": {
   "abiertas": 66,
@@ -10,7 +10,7 @@
   "valor_texto": "RD$27.5 mil millones",
   "cierran_7_dias": 21
  },
- "resumen": "Hoy el sector construcción registra 66 licitaciones abiertas por un valor estimado de RD$27.5 mil millones, con 21 procesos que cierran en los próximos 7 días. Destaca la contratación de obras viales y suministro de hormigón asfáltico del Ministerio de Obras Públicas y Comunicaciones, valorada en RD$12 mil millones, junto a dos licitaciones de la Corporación del Acueducto y Alcantarillado de Santo Domingo por RD$3.4 mil millones y RD$2 mil millones para mejoras en sistemas pluviales, sanitarios y de agua potable. Empresarios del sector deben prestar atención a los cierres inminentes, ya que varias de estas oportunidades de alto valor vencen entre el 9 y el 16 de febrero.",
+ "resumen": "El sector construcción mantiene hoy 66 licitaciones abiertas por un valor estimado de RD$27.5 mil millones, con 21 procesos que cierran en los próximos siete días. Destaca la contratación de obras viales y suministro de hormigón asfáltico del Ministerio de Obras Públicas y Comunicaciones, valorada en RD$12 mil millones, junto al mejoramiento del sistema pluvial y sanitario de Santo Domingo Oeste de CAASD por RD$3.4 mil millones y el mejoramiento de distribución de agua potable de la zona norte, también de CAASD, por RD$2 mil millones. Las empresas interesadas deben actuar con rapidez dado el volumen de cierres inminentes y la magnitud de los montos en juego.",
  "subsectores": [
   {
    "nombre": "Obras civiles e infraestructura",
@@ -228,21 +228,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "DGAP-DAF-CM-2026-0288",
-   "institucion": "Dirección General de Aduanas y Puertos",
-   "descripcion": "Suministro e Instalación de Mobiliarios para el Departamento de Ingeneria y Mantenimiento de la DGA. Proceso dirigido a MIPYMES",
-   "monto": 1454350.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.5 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-29T10:00:00-04:00",
-   "cierre_texto": "29 de diciembre, 10:00 a.m.",
-   "dias": 5,
-   "subsector": "Materiales y equipos de construcción",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "ARS SENASA-DAF-CM-2026-0078",
    "institucion": "Seguro Nacional de Salud (SENASA)",
    "descripcion": "Suministro e instalación de ventanas, cristales y pisos para el Seguro Nacional de Salud (SeNaSa), Dirigido A MiPymes.",
@@ -254,6 +239,21 @@
    "cierre_texto": "29 de diciembre, 10:00 a.m.",
    "dias": 5,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "DGAP-DAF-CM-2026-0288",
+   "institucion": "Dirección General de Aduanas y Puertos",
+   "descripcion": "Suministro e Instalación de Mobiliarios para el Departamento de Ingeneria y Mantenimiento de la DGA. Proceso dirigido a MIPYMES",
+   "monto": 1454350.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.5 millones",
+   "monto_dudoso": false,
+   "cierre": "2026-12-29T10:00:00-04:00",
+   "cierre_texto": "29 de diciembre, 10:00 a.m.",
+   "dias": 5,
+   "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -588,21 +588,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INAPA-CCC-LPN-2026-0048",
-   "institucion": "Instituto Nacional de Aguas Potables y Alcantarillados",
-   "descripcion": "CONSTRUCCION NUEVA OBRA DE TOMA Y LINEA DE ADUCCION ACUEDUCTO DEL MUNICIPIO BONAO, PROVINCIA MONSEÑOR NOUEL, SNIP 17478",
-   "monto": 490496096.93,
-   "moneda": "DOP",
-   "monto_texto": "RD$490.5 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-13T10:00:00-04:00",
-   "cierre_texto": "13 de enero, 10:00 a.m.",
-   "dias": 20,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "ISFODOSU-DAF-CM-2026-0323",
    "institucion": "Instituto Superior de Formación Docente Salomé Ureña",
    "descripcion": "VRG- Contratación de servicio para la readecuación de espacios para la Rectoría del ISFODOSU.",
@@ -615,6 +600,21 @@
    "dias": 20,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INAPA-CCC-LPN-2026-0048",
+   "institucion": "Instituto Nacional de Aguas Potables y Alcantarillados",
+   "descripcion": "CONSTRUCCION NUEVA OBRA DE TOMA Y LINEA DE ADUCCION ACUEDUCTO DEL MUNICIPIO BONAO, PROVINCIA MONSEÑOR NOUEL, SNIP 17478",
+   "monto": 490496096.93,
+   "moneda": "DOP",
+   "monto_texto": "RD$490.5 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-13T10:00:00-04:00",
+   "cierre_texto": "13 de enero, 10:00 a.m.",
+   "dias": 20,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
   {
@@ -633,21 +633,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MICM-DAF-CM-2026-0171",
-   "institucion": "Ministerio de Industria, Comercio y Mipymes",
-   "descripcion": "Habilitación de espacios en varias áreas del MICM-Proceso en el marco de cumplimiento del Decreto 617-22, la Política de Compras Verdes y el Sistema de Gestión Ambiental del MICM",
-   "monto": 612456.38,
-   "moneda": "DOP",
-   "monto_texto": "RD$612,456",
-   "monto_dudoso": false,
-   "cierre": "2027-01-15T10:00:00-04:00",
-   "cierre_texto": "15 de enero, 10:00 a.m.",
-   "dias": 22,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "URBE-CCC-CP-2026-0009",
    "institucion": "Unidad Ejecutora para la Readecuación de Barrios y Entornos (URBE)",
    "descripcion": "REHABILITACIÓN CASA DEL CLUB DE COMERCIO PUERTO PLATA, 2da CONVOCATORIA",
@@ -660,6 +645,21 @@
    "dias": 22,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CP",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MICM-DAF-CM-2026-0171",
+   "institucion": "Ministerio de Industria, Comercio y Mipymes",
+   "descripcion": "Habilitación de espacios en varias áreas del MICM-Proceso en el marco de cumplimiento del Decreto 617-22, la Política de Compras Verdes y el Sistema de Gestión Ambiental del MICM",
+   "monto": 612456.38,
+   "moneda": "DOP",
+   "monto_texto": "RD$612,456",
+   "monto_dudoso": false,
+   "cierre": "2027-01-15T10:00:00-04:00",
+   "cierre_texto": "15 de enero, 10:00 a.m.",
+   "dias": 22,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -903,6 +903,21 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "MOPC-CCC-LPN-2026-0029",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "“CONFECCIÓN E INSTALACIÓN DE SEÑALIZACIÓN VERTICAL A NIVEL NACIONAL.”",
+   "monto": 680663785.9,
+   "moneda": "DOP",
+   "monto_texto": "RD$680.7 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T10:00:00-04:00",
+   "cierre_texto": "9 de febrero, 10:00 a.m.",
+   "dias": 47,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "EGEHID-CCC-LPN-2026-0026",
    "institucion": "Empresa de Generación Hidroélectrica Dominicana",
    "descripcion": "Suministro e instalación de cables URD del transformador de Potencia 23 MVA de la Central Hidroeléctrica Angostura.",
@@ -933,15 +948,15 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MOPC-CCC-LPN-2026-0029",
-   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
-   "descripcion": "“CONFECCIÓN E INSTALACIÓN DE SEÑALIZACIÓN VERTICAL A NIVEL NACIONAL.”",
-   "monto": 680663785.9,
+   "referencia": "INDRHI-CCC-LPN-2026-0007",
+   "institucion": "Instituto Nacional de Recursos Hidráulicos",
+   "descripcion": "CONSTRUCCIÓN DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE DEL RÍO JOBA, MUNICIPIO GASPAR HERNÁNDEZ, PROVINCIA ESPAILLAT.",
+   "monto": 578255633.15,
    "moneda": "DOP",
-   "monto_texto": "RD$680.7 millones",
+   "monto_texto": "RD$578.3 millones",
    "monto_dudoso": false,
-   "cierre": "2027-02-09T10:00:00-04:00",
-   "cierre_texto": "9 de febrero, 10:00 a.m.",
+   "cierre": "2027-02-09T11:00:00-04:00",
+   "cierre_texto": "9 de febrero, 11:00 a.m.",
    "dias": 47,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
@@ -954,21 +969,6 @@
    "monto": 404222393.65,
    "moneda": "DOP",
    "monto_texto": "RD$404.2 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-09T11:00:00-04:00",
-   "cierre_texto": "9 de febrero, 11:00 a.m.",
-   "dias": 47,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "INDRHI-CCC-LPN-2026-0007",
-   "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "CONSTRUCCIÓN DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE DEL RÍO JOBA, MUNICIPIO GASPAR HERNÁNDEZ, PROVINCIA ESPAILLAT.",
-   "monto": 578255633.15,
-   "moneda": "DOP",
-   "monto_texto": "RD$578.3 millones",
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
@@ -1038,21 +1038,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MOPC-CCC-LPN-2026-0031",
-   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
-   "descripcion": "“APLICACIÓN DE SEÑALIZACIÓN HORIZONTAL EN PINTURA TERMOPLÁSTICA Y DISPOSITIVOS DE SEGURIDAD VIAL A NIVEL NACIONAL.”",
-   "monto": 832216409.08,
-   "moneda": "DOP",
-   "monto_texto": "RD$832.2 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-12T10:00:00-04:00",
-   "cierre_texto": "12 de febrero, 10:00 a.m.",
-   "dias": 50,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "CEIZTUR-CCC-LPN-2026-0010",
    "institucion": "Comité Ejecutor de Infraesctrutura de Zona Turísticas",
    "descripcion": "Reconstrucción Vía de Acceso a Río Partido, Distrito Municipal Jamao Afuera, Municipio Salcedo, Provincia Hermanas Mirabal",
@@ -1068,16 +1053,16 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "CAASD-CCC-LPN-2026-0026",
-   "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
-   "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL MEJORAMIENTO DEL SISTEMA PLUVIAL Y SANITARIO DEL MUNICIPIO SANTO DOMINGO OESTE",
-   "monto": 3380486560.37,
+   "referencia": "MOPC-CCC-LPN-2026-0031",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "“APLICACIÓN DE SEÑALIZACIÓN HORIZONTAL EN PINTURA TERMOPLÁSTICA Y DISPOSITIVOS DE SEGURIDAD VIAL A NIVEL NACIONAL.”",
+   "monto": 832216409.08,
    "moneda": "DOP",
-   "monto_texto": "RD$3.4 mil millones",
+   "monto_texto": "RD$832.2 millones",
    "monto_dudoso": false,
-   "cierre": "2027-02-16T10:00:00-04:00",
-   "cierre_texto": "16 de febrero, 10:00 a.m.",
-   "dias": 54,
+   "cierre": "2027-02-12T10:00:00-04:00",
+   "cierre_texto": "12 de febrero, 10:00 a.m.",
+   "dias": 50,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1094,6 +1079,21 @@
    "cierre_texto": "16 de febrero, 10:00 a.m.",
    "dias": 54,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "CAASD-CCC-LPN-2026-0026",
+   "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
+   "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL MEJORAMIENTO DEL SISTEMA PLUVIAL Y SANITARIO DEL MUNICIPIO SANTO DOMINGO OESTE",
+   "monto": 3380486560.37,
+   "moneda": "DOP",
+   "monto_texto": "RD$3.4 mil millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-16T10:00:00-04:00",
+   "cierre_texto": "16 de febrero, 10:00 a.m.",
+   "dias": 54,
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
   }
