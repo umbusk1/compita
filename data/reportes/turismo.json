@@ -2,15 +2,15 @@
  "clave": "turismo",
  "titulo": "Turismo, hotelería y gastronomía",
  "subtitulo": "Hoteles, salones y catering para eventos del Estado, además de infraestructura turística",
- "actualizado": "2026-12-24T21:46:46.097562-04:00",
- "actualizado_texto": "24 de diciembre de 2026",
+ "actualizado": "2026-12-25T18:47:43.607869-04:00",
+ "actualizado_texto": "25 de diciembre de 2026",
  "kpis": {
   "abiertas": 17,
   "valor_total": 395297820,
   "valor_texto": "RD$395.3 millones",
   "cierran_7_dias": 7
  },
- "resumen": "El sector turismo, hotelería y gastronomía registra hoy 17 licitaciones abiertas por un valor estimado de RD$395.3 millones, con 7 de ellas cerrando en los próximos siete días. Destaca la contratación de servicios de alimentación del Ministerio de Deportes, Educación Física y Recreación por RD$241.9 millones con cierre el 22 de enero, seguida por la del Ministerio de la Vivienda, Hábitat y Edificaciones por RD$65 millones que cierra el 7 de enero, y la del Seguro Nacional de Salud (SeNaSa) por RD$24 millones con fecha límite el 9 de febrero. Empresarios del rubro deben prestar atención a los plazos cercanos, ya que varias oportunidades menores dirigidas a MiPymes, como las del Ministerio de Educación y la Dirección de Desarrollo Social Supérate, cierran antes de que termine diciembre.",
+ "resumen": "El sector turismo, hotelería y gastronomía registra hoy 17 licitaciones abiertas por un valor estimado de RD$395.3 millones, con 7 procesos cerrando en los próximos 7 días. Destaca la contratación de alimentación del Ministerio de Deportes por RD$241.9 millones, que cierra el 22 de enero, seguida por el servicio de alimentación del Ministerio de la Vivienda por RD$65 millones, con cierre el 7 de enero, y el aprovisionamiento de alimentos de SeNaSa por RD$24 millones, con fecha límite el 9 de febrero. Empresarios del sector deben prestar atención particular a los plazos inmediatos, pues varias oportunidades de menor cuantía dirigidas a MiPymes cierran esta misma semana.",
  "subsectores": [
   {
    "nombre": "Alimentación, catering y restaurantes",
@@ -64,7 +64,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T10:00:00-04:00",
    "cierre_texto": "28 de diciembre, 10:00 a.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -79,7 +79,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T11:48:00-04:00",
    "cierre_texto": "28 de diciembre, 11:48 a.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -94,7 +94,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T15:30:00-04:00",
    "cierre_texto": "28 de diciembre, 3:30 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -109,7 +109,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T16:00:00-04:00",
    "cierre_texto": "28 de diciembre, 4:00 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -124,7 +124,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-29T17:00:00-04:00",
    "cierre_texto": "29 de diciembre, 5:00 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -139,7 +139,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-30T12:00:00-04:00",
    "cierre_texto": "30 de diciembre, 12:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -154,7 +154,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-30T14:20:00-04:00",
    "cierre_texto": "30 de diciembre, 2:20 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -169,7 +169,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-07T10:00:00-04:00",
    "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 14,
+   "dias": 13,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -184,7 +184,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-20T08:00:00-04:00",
    "cierre_texto": "20 de enero, 8:00 a.m.",
-   "dias": 27,
+   "dias": 26,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -199,7 +199,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-22T11:00:00-04:00",
    "cierre_texto": "22 de enero, 11:00 a.m.",
-   "dias": 29,
+   "dias": 28,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -214,7 +214,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-26T09:00:00-04:00",
    "cierre_texto": "26 de enero, 9:00 a.m.",
-   "dias": 33,
+   "dias": 32,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -229,7 +229,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-26T10:00:00-04:00",
    "cierre_texto": "26 de enero, 10:00 a.m.",
-   "dias": 33,
+   "dias": 32,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -244,7 +244,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-04T10:00:00-04:00",
    "cierre_texto": "4 de febrero, 10:00 a.m.",
-   "dias": 42,
+   "dias": 41,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -259,7 +259,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-05T10:00:00-04:00",
    "cierre_texto": "5 de febrero, 10:00 a.m.",
-   "dias": 43,
+   "dias": 42,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -274,7 +274,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T09:00:00-04:00",
    "cierre_texto": "9 de febrero, 9:00 a.m.",
-   "dias": 47,
+   "dias": 46,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -289,7 +289,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T10:00:00-04:00",
    "cierre_texto": "9 de febrero, 10:00 a.m.",
-   "dias": 47,
+   "dias": 46,
    "subsector": "Eventos y actividades",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -304,7 +304,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T12:00:00-04:00",
    "cierre_texto": "9 de febrero, 12:00 p.m.",
-   "dias": 47,
+   "dias": 46,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"

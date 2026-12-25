@@ -2,15 +2,15 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2026-12-24T21:46:41.464935-04:00",
- "actualizado_texto": "24 de diciembre de 2026",
+ "actualizado": "2026-12-25T18:47:40.185097-04:00",
+ "actualizado_texto": "25 de diciembre de 2026",
  "kpis": {
   "abiertas": 66,
   "valor_total": 27538515291,
   "valor_texto": "RD$27.5 mil millones",
   "cierran_7_dias": 21
  },
- "resumen": "El sector construcción mantiene hoy 66 licitaciones abiertas por un valor estimado de RD$27.5 mil millones, con 21 procesos que cierran en los próximos siete días. Destaca la contratación de obras viales y suministro de hormigón asfáltico del Ministerio de Obras Públicas y Comunicaciones, valorada en RD$12 mil millones, junto al mejoramiento del sistema pluvial y sanitario de Santo Domingo Oeste de CAASD por RD$3.4 mil millones y el mejoramiento de distribución de agua potable de la zona norte, también de CAASD, por RD$2 mil millones. Las empresas interesadas deben actuar con rapidez dado el volumen de cierres inminentes y la magnitud de los montos en juego.",
+ "resumen": "El sector construcción abre la semana con 66 licitaciones activas por un total de RD$27.5 mil millones, encabezadas por la megalicitación de obras viales del Ministerio de Obras Públicas y Comunicaciones (RD$12 mil millones, cierra el 10 de febrero) y dos proyectos de la Corporación del Acueducto y Alcantarillado de Santo Domingo que suman más de RD$5.4 mil millones en mejoramiento pluvial, sanitario y de agua potable. A estos se agrega el suministro de aulas modulares de la Dirección de Infraestructura Escolar por RD$1.1 mil millones. De las 66 oportunidades vigentes, 21 cierran en los próximos siete días, por lo que las empresas interesadas deben revisar plazos con urgencia.",
  "subsectores": [
   {
    "nombre": "Obras civiles e infraestructura",
@@ -117,7 +117,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T12:00:00-04:00",
    "cierre_texto": "28 de diciembre, 12:00 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -132,7 +132,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T13:10:00-04:00",
    "cierre_texto": "28 de diciembre, 1:10 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -147,7 +147,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T13:50:00-04:00",
    "cierre_texto": "28 de diciembre, 1:50 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -162,7 +162,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T14:00:00-04:00",
    "cierre_texto": "28 de diciembre, 2:00 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -177,7 +177,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T14:00:00-04:00",
    "cierre_texto": "28 de diciembre, 2:00 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -192,7 +192,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T16:00:00-04:00",
    "cierre_texto": "28 de diciembre, 4:00 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -207,7 +207,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-28T17:00:00-04:00",
    "cierre_texto": "28 de diciembre, 5:00 p.m.",
-   "dias": 4,
+   "dias": 3,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -222,7 +222,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-29T09:00:00-04:00",
    "cierre_texto": "29 de diciembre, 9:00 a.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -237,7 +237,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-29T10:00:00-04:00",
    "cierre_texto": "29 de diciembre, 10:00 a.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -252,7 +252,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-29T10:00:00-04:00",
    "cierre_texto": "29 de diciembre, 10:00 a.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -267,7 +267,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-29T12:00:00-04:00",
    "cierre_texto": "29 de diciembre, 12:00 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -282,7 +282,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-29T14:00:00-04:00",
    "cierre_texto": "29 de diciembre, 2:00 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -297,7 +297,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-29T15:30:00-04:00",
    "cierre_texto": "29 de diciembre, 3:30 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Edificaciones y viviendas",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -312,7 +312,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-29T17:00:00-04:00",
    "cierre_texto": "29 de diciembre, 5:00 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Edificaciones y viviendas",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -327,7 +327,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-29T18:00:00-04:00",
    "cierre_texto": "29 de diciembre, 6:00 p.m.",
-   "dias": 5,
+   "dias": 4,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -342,7 +342,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-30T12:00:00-04:00",
    "cierre_texto": "30 de diciembre, 12:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -357,7 +357,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-30T17:00:00-04:00",
    "cierre_texto": "30 de diciembre, 5:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -372,7 +372,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-31T08:00:00-04:00",
    "cierre_texto": "31 de diciembre, 8:00 a.m.",
-   "dias": 7,
+   "dias": 6,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -387,7 +387,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-31T08:04:00-04:00",
    "cierre_texto": "31 de diciembre, 8:04 a.m.",
-   "dias": 7,
+   "dias": 6,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -402,7 +402,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-31T10:00:00-04:00",
    "cierre_texto": "31 de diciembre, 10:00 a.m.",
-   "dias": 7,
+   "dias": 6,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -417,7 +417,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-31T12:00:00-04:00",
    "cierre_texto": "31 de diciembre, 12:00 p.m.",
-   "dias": 7,
+   "dias": 6,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -432,7 +432,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-05T16:00:00-04:00",
    "cierre_texto": "5 de enero, 4:00 p.m.",
-   "dias": 12,
+   "dias": 11,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -447,7 +447,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-06T09:30:00-04:00",
    "cierre_texto": "6 de enero, 9:30 a.m.",
-   "dias": 13,
+   "dias": 12,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -462,7 +462,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-06T10:00:00-04:00",
    "cierre_texto": "6 de enero, 10:00 a.m.",
-   "dias": 13,
+   "dias": 12,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -477,7 +477,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-06T12:00:00-04:00",
    "cierre_texto": "6 de enero, 12:00 p.m.",
-   "dias": 13,
+   "dias": 12,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -492,7 +492,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-07T10:00:00-04:00",
    "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 14,
+   "dias": 13,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CP",
    "url": "javascript:void(0);"
@@ -507,7 +507,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-07T10:00:00-04:00",
    "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 14,
+   "dias": 13,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -522,7 +522,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-08T10:30:00-04:00",
    "cierre_texto": "8 de enero, 10:30 a.m.",
-   "dias": 15,
+   "dias": 14,
    "subsector": "Edificaciones y viviendas",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -537,7 +537,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-11T10:00:00-04:00",
    "cierre_texto": "11 de enero, 10:00 a.m.",
-   "dias": 18,
+   "dias": 17,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -552,7 +552,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-12T10:00:00-04:00",
    "cierre_texto": "12 de enero, 10:00 a.m.",
-   "dias": 19,
+   "dias": 18,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -567,7 +567,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-12T10:00:00-04:00",
    "cierre_texto": "12 de enero, 10:00 a.m.",
-   "dias": 19,
+   "dias": 18,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CP",
    "url": "javascript:void(0);"
@@ -582,7 +582,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-12T12:00:00-04:00",
    "cierre_texto": "12 de enero, 12:00 p.m.",
-   "dias": 19,
+   "dias": 18,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -597,7 +597,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-13T10:00:00-04:00",
    "cierre_texto": "13 de enero, 10:00 a.m.",
-   "dias": 20,
+   "dias": 19,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -612,7 +612,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-13T10:00:00-04:00",
    "cierre_texto": "13 de enero, 10:00 a.m.",
-   "dias": 20,
+   "dias": 19,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -627,8 +627,23 @@
    "monto_dudoso": false,
    "cierre": "2027-01-14T09:10:00-04:00",
    "cierre_texto": "14 de enero, 9:10 a.m.",
-   "dias": 21,
+   "dias": 20,
    "subsector": "Materiales y equipos de construcción",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MICM-DAF-CM-2026-0171",
+   "institucion": "Ministerio de Industria, Comercio y Mipymes",
+   "descripcion": "Habilitación de espacios en varias áreas del MICM-Proceso en el marco de cumplimiento del Decreto 617-22, la Política de Compras Verdes y el Sistema de Gestión Ambiental del MICM",
+   "monto": 612456.38,
+   "moneda": "DOP",
+   "monto_texto": "RD$612,456",
+   "monto_dudoso": false,
+   "cierre": "2027-01-15T10:00:00-04:00",
+   "cierre_texto": "15 de enero, 10:00 a.m.",
+   "dias": 21,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -642,24 +657,9 @@
    "monto_dudoso": false,
    "cierre": "2027-01-15T10:00:00-04:00",
    "cierre_texto": "15 de enero, 10:00 a.m.",
-   "dias": 22,
+   "dias": 21,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "MICM-DAF-CM-2026-0171",
-   "institucion": "Ministerio de Industria, Comercio y Mipymes",
-   "descripcion": "Habilitación de espacios en varias áreas del MICM-Proceso en el marco de cumplimiento del Decreto 617-22, la Política de Compras Verdes y el Sistema de Gestión Ambiental del MICM",
-   "monto": 612456.38,
-   "moneda": "DOP",
-   "monto_texto": "RD$612,456",
-   "monto_dudoso": false,
-   "cierre": "2027-01-15T10:00:00-04:00",
-   "cierre_texto": "15 de enero, 10:00 a.m.",
-   "dias": 22,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -672,7 +672,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-19T10:00:00-04:00",
    "cierre_texto": "19 de enero, 10:00 a.m.",
-   "dias": 26,
+   "dias": 25,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -687,7 +687,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-22T10:00:00-04:00",
    "cierre_texto": "22 de enero, 10:00 a.m.",
-   "dias": 29,
+   "dias": 28,
    "subsector": "Edificaciones y viviendas",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -702,7 +702,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-22T12:00:00-04:00",
    "cierre_texto": "22 de enero, 12:00 p.m.",
-   "dias": 29,
+   "dias": 28,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -717,7 +717,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-26T11:00:00-04:00",
    "cierre_texto": "26 de enero, 11:00 a.m.",
-   "dias": 33,
+   "dias": 32,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -732,7 +732,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-28T10:00:00-04:00",
    "cierre_texto": "28 de enero, 10:00 a.m.",
-   "dias": 35,
+   "dias": 34,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -747,7 +747,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-28T10:00:00-04:00",
    "cierre_texto": "28 de enero, 10:00 a.m.",
-   "dias": 35,
+   "dias": 34,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CP",
    "url": "javascript:void(0);"
@@ -762,7 +762,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-28T12:00:00-04:00",
    "cierre_texto": "28 de enero, 12:00 p.m.",
-   "dias": 35,
+   "dias": 34,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -777,7 +777,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-28T12:00:00-04:00",
    "cierre_texto": "28 de enero, 12:00 p.m.",
-   "dias": 35,
+   "dias": 34,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -792,7 +792,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-29T10:00:00-04:00",
    "cierre_texto": "29 de enero, 10:00 a.m.",
-   "dias": 36,
+   "dias": 35,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -807,7 +807,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-29T15:00:00-04:00",
    "cierre_texto": "29 de enero, 3:00 p.m.",
-   "dias": 36,
+   "dias": 35,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -822,7 +822,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-02T10:00:00-04:00",
    "cierre_texto": "2 de febrero, 10:00 a.m.",
-   "dias": 40,
+   "dias": 39,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -837,7 +837,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-03T10:00:00-04:00",
    "cierre_texto": "3 de febrero, 10:00 a.m.",
-   "dias": 41,
+   "dias": 40,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -852,7 +852,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-04T09:00:00-04:00",
    "cierre_texto": "4 de febrero, 9:00 a.m.",
-   "dias": 42,
+   "dias": 41,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "CP",
    "url": "javascript:void(0);"
@@ -867,7 +867,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-04T10:00:00-04:00",
    "cierre_texto": "4 de febrero, 10:00 a.m.",
-   "dias": 42,
+   "dias": 41,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -882,7 +882,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-04T11:00:00-04:00",
    "cierre_texto": "4 de febrero, 11:00 a.m.",
-   "dias": 42,
+   "dias": 41,
    "subsector": "Materiales y equipos de construcción",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -897,22 +897,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-08T10:00:00-04:00",
    "cierre_texto": "8 de febrero, 10:00 a.m.",
-   "dias": 46,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "MOPC-CCC-LPN-2026-0029",
-   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
-   "descripcion": "“CONFECCIÓN E INSTALACIÓN DE SEÑALIZACIÓN VERTICAL A NIVEL NACIONAL.”",
-   "monto": 680663785.9,
-   "moneda": "DOP",
-   "monto_texto": "RD$680.7 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-09T10:00:00-04:00",
-   "cierre_texto": "9 de febrero, 10:00 a.m.",
-   "dias": 47,
+   "dias": 45,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -927,7 +912,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T10:00:00-04:00",
    "cierre_texto": "9 de febrero, 10:00 a.m.",
-   "dias": 47,
+   "dias": 46,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -942,8 +927,23 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T10:00:00-04:00",
    "cierre_texto": "9 de febrero, 10:00 a.m.",
-   "dias": 47,
+   "dias": 46,
    "subsector": "Edificaciones y viviendas",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MOPC-CCC-LPN-2026-0029",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "“CONFECCIÓN E INSTALACIÓN DE SEÑALIZACIÓN VERTICAL A NIVEL NACIONAL.”",
+   "monto": 680663785.9,
+   "moneda": "DOP",
+   "monto_texto": "RD$680.7 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T10:00:00-04:00",
+   "cierre_texto": "9 de febrero, 10:00 a.m.",
+   "dias": 46,
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
@@ -957,22 +957,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
-   "dias": 47,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "INDRHI-CCC-LPN-2026-0010",
-   "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "CONSTRUCCION OBRAS DE PROTECCION ANTE CRECIDA DEL RIO CAMÚ, MUNICIPIO MONTELLANO, PROVINCIA PUERTO PLATA",
-   "monto": 404222393.65,
-   "moneda": "DOP",
-   "monto_texto": "RD$404.2 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-09T11:00:00-04:00",
-   "cierre_texto": "9 de febrero, 11:00 a.m.",
-   "dias": 47,
+   "dias": 46,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -987,7 +972,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
-   "dias": 47,
+   "dias": 46,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1002,7 +987,22 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
-   "dias": 47,
+   "dias": 46,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDRHI-CCC-LPN-2026-0010",
+   "institucion": "Instituto Nacional de Recursos Hidráulicos",
+   "descripcion": "CONSTRUCCION OBRAS DE PROTECCION ANTE CRECIDA DEL RIO CAMÚ, MUNICIPIO MONTELLANO, PROVINCIA PUERTO PLATA",
+   "monto": 404222393.65,
+   "moneda": "DOP",
+   "monto_texto": "RD$404.2 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T11:00:00-04:00",
+   "cierre_texto": "9 de febrero, 11:00 a.m.",
+   "dias": 46,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1017,7 +1017,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-10T10:00:00-04:00",
    "cierre_texto": "10 de febrero, 10:00 a.m.",
-   "dias": 48,
+   "dias": 47,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1032,7 +1032,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-11T16:40:00-04:00",
    "cierre_texto": "11 de febrero, 4:40 p.m.",
-   "dias": 49,
+   "dias": 48,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1047,7 +1047,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-12T10:00:00-04:00",
    "cierre_texto": "12 de febrero, 10:00 a.m.",
-   "dias": 50,
+   "dias": 49,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1062,7 +1062,22 @@
    "monto_dudoso": false,
    "cierre": "2027-02-12T10:00:00-04:00",
    "cierre_texto": "12 de febrero, 10:00 a.m.",
-   "dias": 50,
+   "dias": 49,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "CAASD-CCC-LPN-2026-0026",
+   "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
+   "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL MEJORAMIENTO DEL SISTEMA PLUVIAL Y SANITARIO DEL MUNICIPIO SANTO DOMINGO OESTE",
+   "monto": 3380486560.37,
+   "moneda": "DOP",
+   "monto_texto": "RD$3.4 mil millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-16T10:00:00-04:00",
+   "cierre_texto": "16 de febrero, 10:00 a.m.",
+   "dias": 53,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -1077,23 +1092,8 @@
    "monto_dudoso": false,
    "cierre": "2027-02-16T10:00:00-04:00",
    "cierre_texto": "16 de febrero, 10:00 a.m.",
-   "dias": 54,
+   "dias": 53,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "CAASD-CCC-LPN-2026-0026",
-   "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
-   "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL MEJORAMIENTO DEL SISTEMA PLUVIAL Y SANITARIO DEL MUNICIPIO SANTO DOMINGO OESTE",
-   "monto": 3380486560.37,
-   "moneda": "DOP",
-   "monto_texto": "RD$3.4 mil millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-16T10:00:00-04:00",
-   "cierre_texto": "16 de febrero, 10:00 a.m.",
-   "dias": 54,
-   "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
   }
