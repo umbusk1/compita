@@ -2,7 +2,7 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2026-12-28T21:47:48.572968-04:00",
+ "actualizado": "2026-12-28T23:59:00.041795-04:00",
  "actualizado_texto": "28 de diciembre de 2026",
  "kpis": {
   "abiertas": 69,
@@ -10,7 +10,7 @@
   "valor_texto": "RD$28.4 mil millones",
   "cierran_7_dias": 13
  },
- "resumen": "Hoy el sector construcción tiene 69 licitaciones abiertas por un valor estimado de RD$28.4 mil millones, con 13 procesos que cierran en los próximos 7 días. Destaca la contratación de obras viales y suministro de hormigón asfáltico del Ministerio de Obras Públicas y Comunicaciones por RD$12 mil millones, junto a los dos grandes proyectos de la Corporación del Acueducto y Alcantarillado de Santo Domingo para mejoramiento pluvial y sanitario en Santo Domingo Oeste (RD$3.4 mil millones) y distribución de agua potable en la zona norte (RD$2 mil millones). Los empresarios interesados deben prestar atención a los plazos inmediatos, ya que varias de estas oportunidades cierran entre el 9 y el 16 de febrero.",
+ "resumen": "Hoy el sector construcción tiene 69 licitaciones abiertas por un valor estimado de RD$28.4 mil millones, con el Ministerio de Obras Públicas y Comunicaciones liderando con su contratación de obras viales y hormigón asfáltico a nivel nacional por RD$12 mil millones, seguido por la Corporación del Acueducto y Alcantarillado de Santo Domingo con dos obras de mejoramiento pluvial, sanitario y de agua potable por RD$3.4 mil millones y RD$2 mil millones respectivamente. De las 69 oportunidades, 13 cierran en los próximos siete días, por lo que las empresas interesadas deben actuar con rapidez. Entre estas, destaca también el Instituto Nacional de Recursos Hidráulicos con sus proyectos de protección contra inundaciones en los ríos Joba y Camú, por RD$578.3 millones y RD$404.2 millones.",
  "subsectores": [
   {
    "nombre": "Obras civiles e infraestructura",
@@ -382,21 +382,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "EGEHID-CCC-CP-2026-0019",
-   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
-   "descripcion": "Adquisición e Instalación de Ascensores para el Edificio Principal de EGEHID",
-   "monto": 4126000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$4.1 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-07T10:00:00-04:00",
-   "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 10,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "MIVHED-DAF-CM-2026-0086",
    "institucion": "Ministerio de la Vivienda, Hábitat y Edificaciones",
    "descripcion": "CONSTRUCCIÓN DE MATADERO MUNICIPAL EN SAN JUAN DE LA MAGUANA.",
@@ -409,6 +394,21 @@
    "dias": 10,
    "subsector": "Edificaciones y viviendas",
    "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "EGEHID-CCC-CP-2026-0019",
+   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
+   "descripcion": "Adquisición e Instalación de Ascensores para el Edificio Principal de EGEHID",
+   "monto": 4126000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$4.1 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-07T10:00:00-04:00",
+   "cierre_texto": "7 de enero, 10:00 a.m.",
+   "dias": 10,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CP",
    "url": "javascript:void(0);"
   },
   {
@@ -472,6 +472,21 @@
    "url": "javascript:void(0);"
   },
   {
+   "referencia": "CAASD-CCC-LPN-2026-0017",
+   "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
+   "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL MANTENIMIENTO Y REACONDICIONAMIENTO DE LOS DEPÓSITOS REGULADORES EN LA JURISDICCIÓN DE ESTA CORPORACIÓN",
+   "monto": 226855826.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$226.9 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-12T10:00:00-04:00",
+   "cierre_texto": "12 de enero, 10:00 a.m.",
+   "dias": 15,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
    "referencia": "INEFI-CCC-CP-2026-0049",
    "institucion": "Instituto Nacional de Educacion Fisica",
    "descripcion": "ADECUACION Y/O HABILITACION DE INSTALACIONES DEPORTIVAS EN CENTROS EDUCATIVOS A NIVEL NACIONAL",
@@ -493,21 +508,6 @@
    "monto": 256935822.0,
    "moneda": "DOP",
    "monto_texto": "RD$256.9 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-12T10:00:00-04:00",
-   "cierre_texto": "12 de enero, 10:00 a.m.",
-   "dias": 15,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "CAASD-CCC-LPN-2026-0017",
-   "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
-   "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL MANTENIMIENTO Y REACONDICIONAMIENTO DE LOS DEPÓSITOS REGULADORES EN LA JURISDICCIÓN DE ESTA CORPORACIÓN",
-   "monto": 226855826.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$226.9 millones",
    "monto_dudoso": false,
    "cierre": "2027-01-12T10:00:00-04:00",
    "cierre_texto": "12 de enero, 10:00 a.m.",
@@ -652,21 +652,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "ASDO-CCC-LPN-2026-0008",
-   "institucion": "Ayuntamiento Santo Domingo Oeste",
-   "descripcion": "ADQUISICIÓN DE LUMINARIAS DECORATIVAS PARA SER COLOCADAS EN LA AVE. 27 DE FEBRERO",
-   "monto": 9600000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$9.6 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-26T11:00:00-04:00",
-   "cierre_texto": "26 de enero, 11:00 a.m.",
-   "dias": 29,
-   "subsector": "Materiales y equipos de construcción",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "IDAC-DAF-CM-2026-0118",
    "institucion": "Instituto Dominicano de Aviación Civíl",
    "descripcion": "Contratación de empresa para la reparación de plafones exteriores y movilización de abejas en el Edificio Norge Botello.",
@@ -679,6 +664,21 @@
    "dias": 29,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "ASDO-CCC-LPN-2026-0008",
+   "institucion": "Ayuntamiento Santo Domingo Oeste",
+   "descripcion": "ADQUISICIÓN DE LUMINARIAS DECORATIVAS PARA SER COLOCADAS EN LA AVE. 27 DE FEBRERO",
+   "monto": 9600000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$9.6 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-26T11:00:00-04:00",
+   "cierre_texto": "26 de enero, 11:00 a.m.",
+   "dias": 29,
+   "subsector": "Materiales y equipos de construcción",
+   "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
   {
@@ -892,21 +892,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MOPC-CCC-LPN-2026-0029",
-   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
-   "descripcion": "“CONFECCIÓN E INSTALACIÓN DE SEÑALIZACIÓN VERTICAL A NIVEL NACIONAL.”",
-   "monto": 680663785.9,
-   "moneda": "DOP",
-   "monto_texto": "RD$680.7 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-09T10:00:00-04:00",
-   "cierre_texto": "9 de febrero, 10:00 a.m.",
-   "dias": 43,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "EGEHID-CCC-LPN-2026-0026",
    "institucion": "Empresa de Generación Hidroélectrica Dominicana",
    "descripcion": "Suministro e instalación de cables URD del transformador de Potencia 23 MVA de la Central Hidroeléctrica Angostura.",
@@ -937,15 +922,15 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INDRHI-CCC-LPN-2026-0009",
-   "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "CONSTRUCCIÓN ESTRUCTURAS DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE RÍO BANI (TRAMO II) PROVINCIA PERAVIA.",
-   "monto": 230754747.69,
+   "referencia": "MOPC-CCC-LPN-2026-0029",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "“CONFECCIÓN E INSTALACIÓN DE SEÑALIZACIÓN VERTICAL A NIVEL NACIONAL.”",
+   "monto": 680663785.9,
    "moneda": "DOP",
-   "monto_texto": "RD$230.8 millones",
+   "monto_texto": "RD$680.7 millones",
    "monto_dudoso": false,
-   "cierre": "2027-02-09T11:00:00-04:00",
-   "cierre_texto": "9 de febrero, 11:00 a.m.",
+   "cierre": "2027-02-09T10:00:00-04:00",
+   "cierre_texto": "9 de febrero, 10:00 a.m.",
    "dias": 43,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
@@ -988,6 +973,21 @@
    "monto": 404222393.65,
    "moneda": "DOP",
    "monto_texto": "RD$404.2 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T11:00:00-04:00",
+   "cierre_texto": "9 de febrero, 11:00 a.m.",
+   "dias": 43,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDRHI-CCC-LPN-2026-0009",
+   "institucion": "Instituto Nacional de Recursos Hidráulicos",
+   "descripcion": "CONSTRUCCIÓN ESTRUCTURAS DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE RÍO BANI (TRAMO II) PROVINCIA PERAVIA.",
+   "monto": 230754747.69,
+   "moneda": "DOP",
+   "monto_texto": "RD$230.8 millones",
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
