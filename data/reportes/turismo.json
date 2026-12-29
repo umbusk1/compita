@@ -2,31 +2,26 @@
  "clave": "turismo",
  "titulo": "Turismo, hotelería y gastronomía",
  "subtitulo": "Hoteles, salones y catering para eventos del Estado, además de infraestructura turística",
- "actualizado": "2026-12-28T23:59:03.762901-04:00",
- "actualizado_texto": "28 de diciembre de 2026",
+ "actualizado": "2026-12-29T19:29:31.125750-04:00",
+ "actualizado_texto": "29 de diciembre de 2026",
  "kpis": {
   "abiertas": 15,
-  "valor_total": 393314003,
-  "valor_texto": "RD$393.3 millones",
+  "valor_total": 392328066,
+  "valor_texto": "RD$392.3 millones",
   "cierran_7_dias": 3
  },
- "resumen": "El sector turismo, hotelería y gastronomía registra hoy 15 licitaciones abiertas por un total de RD$393.3 millones, encabezadas por el Ministerio de Deportes con RD$241.9 millones para alimentación de deportistas y el Ministerio de la Vivienda con RD$65 millones para servicios de alimentación de su personal. También destaca el Ayuntamiento Santo Domingo Este, que busca una empresa de catering por RD$18 millones para sus actividades institucionales. Tres procesos cierran en los próximos siete días, por lo que las empresas interesadas deben revisar plazos y preparar sus propuestas con prontitud.",
+ "resumen": "El sector de turismo, hotelería y gastronomía registra hoy 15 licitaciones abiertas por un valor estimado total de RD$392.3 millones, con el Ministerio de Deportes liderando el monto más alto gracias a su contratación de alimentación para deportistas por RD$241.9 millones, seguido por el Ministerio de Vivienda con RD$65 millones y el Ayuntamiento Santo Domingo Este con RD$18 millones para servicios de catering. Otras oportunidades relevantes incluyen al Ministerio de Cultura, con RD$15.2 millones para catering institucional, y a la Dirección General de Contrataciones Públicas, con RD$9.9 millones en alimentación para colaboradores. Tres procesos cierran en los próximos siete días, por lo que las empresas interesadas deben revisar plazos y preparar sus ofertas sin demora.",
  "subsectores": [
   {
    "nombre": "Alimentación, catering y restaurantes",
-   "cantidad": 11
+   "cantidad": 10
   },
   {
    "nombre": "Eventos y actividades",
-   "cantidad": 4
+   "cantidad": 5
   }
  ],
  "cierres_por_dia": [
-  {
-   "fecha": "2026-12-29",
-   "cantidad": 1,
-   "valor": 1985937
-  },
   {
    "fecha": "2026-12-30",
    "cantidad": 2,
@@ -39,8 +34,8 @@
   },
   {
    "fecha": "2027-01-06",
-   "cantidad": 1,
-   "valor": 1200000
+   "cantidad": 2,
+   "valor": 2200000
   },
   {
    "fecha": "2027-01-07",
@@ -65,21 +60,6 @@
  ],
  "licitaciones": [
   {
-   "referencia": "EGEHID-DAF-CM-2026-0095",
-   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
-   "descripcion": "Aquisición de raciones alimenticias para el personal militar de las diferentes Presas Y Centrales Hidroeléctricas",
-   "monto": 1985937.45,
-   "moneda": "DOP",
-   "monto_texto": "RD$2 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-29T17:00:00-04:00",
-   "cierre_texto": "29 de diciembre, 5:00 p.m.",
-   "dias": 1,
-   "subsector": "Alimentación, catering y restaurantes",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "MINERD-DAF-CM-2026-0494",
    "institucion": "Ministerio de Educación",
    "descripcion": "Contratación de servicio de catering y montaje para apertura de 3 centros educativos EJE Metropolitano del país. Dirigido a MiPymes.",
@@ -89,7 +69,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-30T12:00:00-04:00",
    "cierre_texto": "30 de diciembre, 12:00 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -104,7 +84,7 @@
    "monto_dudoso": false,
    "cierre": "2026-12-30T14:20:00-04:00",
    "cierre_texto": "30 de diciembre, 2:20 p.m.",
-   "dias": 2,
+   "dias": 1,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -119,7 +99,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-05T12:00:00-04:00",
    "cierre_texto": "5 de enero, 12:00 p.m.",
-   "dias": 8,
+   "dias": 7,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -134,8 +114,23 @@
    "monto_dudoso": false,
    "cierre": "2027-01-06T17:00:00-04:00",
    "cierre_texto": "6 de enero, 5:00 p.m.",
-   "dias": 9,
+   "dias": 8,
    "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "AYUNTAMIENTO STGO-DAF-CM-2026-0145",
+   "institucion": "Ayuntamiento Santiago de los Caballeros",
+   "descripcion": "CONTRATACIÓN DE SERVICIO DE SALONES Y HOSPEDAJE PARA LAS ACTIVIDADES DE LA INSTITUCIÓN A REQUERIMIENTO DE LOS DEPARTAMENTOS DE TURISMO Y PROTOCOLO",
+   "monto": 1000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-06T18:00:00-04:00",
+   "cierre_texto": "6 de enero, 6:00 p.m.",
+   "dias": 8,
+   "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -149,7 +144,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-07T10:00:00-04:00",
    "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 10,
+   "dias": 9,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -164,7 +159,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-20T08:00:00-04:00",
    "cierre_texto": "20 de enero, 8:00 a.m.",
-   "dias": 23,
+   "dias": 22,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -179,7 +174,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-22T11:00:00-04:00",
    "cierre_texto": "22 de enero, 11:00 a.m.",
-   "dias": 25,
+   "dias": 24,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -194,7 +189,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-26T09:00:00-04:00",
    "cierre_texto": "26 de enero, 9:00 a.m.",
-   "dias": 29,
+   "dias": 28,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -209,7 +204,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-26T10:00:00-04:00",
    "cierre_texto": "26 de enero, 10:00 a.m.",
-   "dias": 29,
+   "dias": 28,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -224,7 +219,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-04T10:00:00-04:00",
    "cierre_texto": "4 de febrero, 10:00 a.m.",
-   "dias": 38,
+   "dias": 37,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -239,7 +234,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-05T10:00:00-04:00",
    "cierre_texto": "5 de febrero, 10:00 a.m.",
-   "dias": 39,
+   "dias": 38,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -254,7 +249,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T09:00:00-04:00",
    "cierre_texto": "9 de febrero, 9:00 a.m.",
-   "dias": 43,
+   "dias": 42,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -269,7 +264,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T10:00:00-04:00",
    "cierre_texto": "9 de febrero, 10:00 a.m.",
-   "dias": 43,
+   "dias": 42,
    "subsector": "Eventos y actividades",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -284,7 +279,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T12:00:00-04:00",
    "cierre_texto": "9 de febrero, 12:00 p.m.",
-   "dias": 43,
+   "dias": 42,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -293,8 +288,8 @@
  "mercado": {
   "desde": "enero de 2026",
   "total": {
-   "cantidad": 1816,
-   "valor": 5760062481,
+   "cantidad": 1817,
+   "valor": 5761062481,
    "valor_texto": "RD$5.8 mil millones"
   },
   "meses": [
@@ -378,9 +373,9 @@
    {
     "mes": "2026-12",
     "etiqueta": "Dic",
-    "cantidad": 132,
-    "valor": 513222005,
-    "valor_texto": "RD$513.2 millones"
+    "cantidad": 133,
+    "valor": 514222005,
+    "valor_texto": "RD$514.2 millones"
    }
   ],
   "instituciones": [
@@ -448,8 +443,8 @@
   "subsectores": [
    {
     "nombre": "Eventos y actividades",
-    "cantidad": 834,
-    "valor": 1980869714,
+    "cantidad": 835,
+    "valor": 1981869714,
     "valor_texto": "RD$2 mil millones"
    },
    {
@@ -481,7 +476,7 @@
    "mediana": 6,
    "p25": 5,
    "p75": 7,
-   "muestras": 1816
+   "muestras": 1817
   }
  }
 }
