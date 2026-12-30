@@ -2,31 +2,26 @@
  "clave": "turismo",
  "titulo": "Turismo, hotelería y gastronomía",
  "subtitulo": "Hoteles, salones y catering para eventos del Estado, además de infraestructura turística",
- "actualizado": "2026-12-29T22:12:59.227548-04:00",
- "actualizado_texto": "29 de diciembre de 2026",
+ "actualizado": "2026-12-30T19:32:18.527994-04:00",
+ "actualizado_texto": "30 de diciembre de 2026",
  "kpis": {
   "abiertas": 15,
-  "valor_total": 392328066,
-  "valor_texto": "RD$392.3 millones",
+  "valor_total": 448870971,
+  "valor_texto": "RD$448.9 millones",
   "cierran_7_dias": 3
  },
- "resumen": "El sector turismo, hotelería y gastronomía registra hoy 15 licitaciones abiertas por un valor estimado de RD$392.3 millones, encabezadas por la contratación de alimentación del Ministerio de Deportes (RD$241.9 millones) y la del Ministerio de la Vivienda (RD$65 millones). También destaca la licitación de aprovisionamiento de alimentos del Seguro Nacional de Salud, valorada en RD$24 millones. De las 15 oportunidades activas, 3 cierran en los próximos 7 días, por lo que conviene revisar sus pliegos sin demora.",
+ "resumen": "El sector de turismo, hotelería y gastronomía registra hoy 15 licitaciones abiertas por un valor estimado de RD$448.9 millones, con el Ministerio de Deportes, Educación Física y Recreación a la cabeza con RD$241.9 millones para alimentación de deportistas, seguido del Ministerio de la Vivienda, Hábitat y Edificaciones con RD$65 millones y el Ministerio de Relaciones Exteriores con RD$59 millones en servicios de almuerzos y cenas. Tres procesos cierran en los próximos siete días, entre ellos el del Ministerio de la Vivienda el 7 de enero y el del Ayuntamiento Santiago de los Caballeros ese mismo día para alquiler de vallas del Carnaval 2027. Los empresarios interesados en catering, alimentación y gestión de eventos cuentan con oportunidades tanto en instituciones centrales como en ayuntamientos y programas sociales a lo largo de enero y febrero.",
  "subsectores": [
   {
    "nombre": "Alimentación, catering y restaurantes",
-   "cantidad": 10
+   "cantidad": 11
   },
   {
    "nombre": "Eventos y actividades",
-   "cantidad": 5
+   "cantidad": 4
   }
  ],
  "cierres_por_dia": [
-  {
-   "fecha": "2026-12-30",
-   "cantidad": 2,
-   "valor": 4010000
-  },
   {
    "fecha": "2027-01-05",
    "cantidad": 1,
@@ -39,8 +34,8 @@
   },
   {
    "fecha": "2027-01-07",
-   "cantidad": 1,
-   "valor": 65000000
+   "cantidad": 2,
+   "valor": 66552905
   },
   {
    "fecha": "2027-01-20",
@@ -60,36 +55,6 @@
  ],
  "licitaciones": [
   {
-   "referencia": "MINERD-DAF-CM-2026-0494",
-   "institucion": "Ministerio de Educación",
-   "descripcion": "Contratación de servicio de catering y montaje para apertura de 3 centros educativos EJE Metropolitano del país. Dirigido a MiPymes.",
-   "monto": 2010000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$2 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-30T12:00:00-04:00",
-   "cierre_texto": "30 de diciembre, 12:00 p.m.",
-   "dias": 1,
-   "subsector": "Eventos y actividades",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "MINERD-DAF-CM-2026-0570",
-   "institucion": "Ministerio de Educación",
-   "descripcion": "Contratación de servicios de montaje, salón de eventos, y catering para Taller de Socialización del Protocolo de Supervisión y Fiscalización de Obras de Infraestructura Escolar, dirigida a MIPYMES",
-   "monto": 2000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$2 millones",
-   "monto_dudoso": false,
-   "cierre": "2026-12-30T14:20:00-04:00",
-   "cierre_texto": "30 de diciembre, 2:20 p.m.",
-   "dias": 1,
-   "subsector": "Eventos y actividades",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "INM-RD-DAF-CM-2026-0021",
    "institucion": "Instituto Nacional de Migración",
    "descripcion": "Contratación de Servicio de gestión de evento en salón de conferencia en hotel para celebración de aniversario INM RD.",
@@ -99,7 +64,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-05T12:00:00-04:00",
    "cierre_texto": "5 de enero, 12:00 p.m.",
-   "dias": 7,
+   "dias": 6,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -114,7 +79,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-06T17:00:00-04:00",
    "cierre_texto": "6 de enero, 5:00 p.m.",
-   "dias": 8,
+   "dias": 7,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -129,7 +94,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-06T18:00:00-04:00",
    "cierre_texto": "6 de enero, 6:00 p.m.",
-   "dias": 8,
+   "dias": 7,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -144,9 +109,24 @@
    "monto_dudoso": false,
    "cierre": "2027-01-07T10:00:00-04:00",
    "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 9,
+   "dias": 8,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "AYUNTAMIENTO STGO-DAF-CM-2026-0150",
+   "institucion": "Ayuntamiento Santiago de los Caballeros",
+   "descripcion": "CONTRATACIÓN DE SERVICIO DE ALQUILER VALLAS DE SEGURIDAD PARA EL CARNAVAL DE SANTIAGO 2027 A REQUERIMIENTO DEL DEPARTAMENTO DE CULTURA Y EDUCACIÓN CIUDADANA",
+   "monto": 1552905.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.6 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-07T18:00:00-04:00",
+   "cierre_texto": "7 de enero, 6:00 p.m.",
+   "dias": 8,
+   "subsector": "Eventos y actividades",
+   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -159,7 +139,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-20T08:00:00-04:00",
    "cierre_texto": "20 de enero, 8:00 a.m.",
-   "dias": 22,
+   "dias": 21,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -174,7 +154,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-22T11:00:00-04:00",
    "cierre_texto": "22 de enero, 11:00 a.m.",
-   "dias": 24,
+   "dias": 23,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -189,7 +169,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-26T09:00:00-04:00",
    "cierre_texto": "26 de enero, 9:00 a.m.",
-   "dias": 28,
+   "dias": 27,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -204,7 +184,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-26T10:00:00-04:00",
    "cierre_texto": "26 de enero, 10:00 a.m.",
-   "dias": 28,
+   "dias": 27,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -219,7 +199,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-04T10:00:00-04:00",
    "cierre_texto": "4 de febrero, 10:00 a.m.",
-   "dias": 37,
+   "dias": 36,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -234,7 +214,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-05T10:00:00-04:00",
    "cierre_texto": "5 de febrero, 10:00 a.m.",
-   "dias": 38,
+   "dias": 37,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -249,7 +229,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T09:00:00-04:00",
    "cierre_texto": "9 de febrero, 9:00 a.m.",
-   "dias": 42,
+   "dias": 41,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -264,7 +244,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T10:00:00-04:00",
    "cierre_texto": "9 de febrero, 10:00 a.m.",
-   "dias": 42,
+   "dias": 41,
    "subsector": "Eventos y actividades",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -279,7 +259,22 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T12:00:00-04:00",
    "cierre_texto": "9 de febrero, 12:00 p.m.",
-   "dias": 42,
+   "dias": 41,
+   "subsector": "Alimentación, catering y restaurantes",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MIREX-CCC-LPN-2026-0008",
+   "institucion": "Ministerio de Relaciones Exteriores",
+   "descripcion": "Contratación de los Servicios de Almuerzos y Cenas Gestionados Mediante Plataforma WEB para los Colaboradores y Personal Militar del Ministerio de Relaciones Exteriores (MIREX).",
+   "monto": 59000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$59 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-17T10:00:00-04:00",
+   "cierre_texto": "17 de febrero, 10:00 a.m.",
+   "dias": 49,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -288,8 +283,8 @@
  "mercado": {
   "desde": "enero de 2026",
   "total": {
-   "cantidad": 1817,
-   "valor": 5761062481,
+   "cantidad": 1819,
+   "valor": 5821615386,
    "valor_texto": "RD$5.8 mil millones"
   },
   "meses": [
@@ -373,9 +368,9 @@
    {
     "mes": "2026-12",
     "etiqueta": "Dic",
-    "cantidad": 133,
-    "valor": 514222005,
-    "valor_texto": "RD$514.2 millones"
+    "cantidad": 135,
+    "valor": 574774910,
+    "valor_texto": "RD$574.8 millones"
    }
   ],
   "instituciones": [
@@ -443,14 +438,14 @@
   "subsectores": [
    {
     "nombre": "Eventos y actividades",
-    "cantidad": 835,
-    "valor": 1981869714,
+    "cantidad": 836,
+    "valor": 1983422619,
     "valor_texto": "RD$2 mil millones"
    },
    {
     "nombre": "Alimentación, catering y restaurantes",
-    "cantidad": 758,
-    "valor": 2586223857,
+    "cantidad": 759,
+    "valor": 2645223857,
     "valor_texto": "RD$2.6 mil millones"
    },
    {
@@ -476,7 +471,7 @@
    "mediana": 6,
    "p25": 5,
    "p75": 7,
-   "muestras": 1817
+   "muestras": 1819
   }
  }
 }
