@@ -2,15 +2,15 @@
  "clave": "turismo",
  "titulo": "Turismo, hotelería y gastronomía",
  "subtitulo": "Hoteles, salones y catering para eventos del Estado, además de infraestructura turística",
- "actualizado": "2026-12-30T21:55:41.199478-04:00",
- "actualizado_texto": "30 de diciembre de 2026",
+ "actualizado": "2026-12-31T19:29:02.826303-04:00",
+ "actualizado_texto": "31 de diciembre de 2026",
  "kpis": {
-  "abiertas": 15,
-  "valor_total": 448870971,
-  "valor_texto": "RD$448.9 millones",
-  "cierran_7_dias": 3
+  "abiertas": 16,
+  "valor_total": 450870971,
+  "valor_texto": "RD$450.9 millones",
+  "cierran_7_dias": 5
  },
- "resumen": "El sector de turismo, hotelería y gastronomía registra hoy 15 licitaciones abiertas por un valor estimado de RD$448.9 millones, con el Ministerio de Deportes liderando por monto gracias a su contratación de alimentación para deportistas en 2027, valorada en RD$241.9 millones. Le siguen en relevancia el Ministerio de la Vivienda, con RD$65 millones para alimentación de su personal, y el Ministerio de Relaciones Exteriores, con RD$59 millones para almuerzos y cenas gestionados vía plataforma web. De las 15 oportunidades activas, 3 cierran en los próximos 7 días, por lo que los empresarios interesados deben preparar sus ofertas sin demora.",
+ "resumen": "El sector de turismo, hotelería y gastronomía registra hoy 16 licitaciones abiertas por un valor estimado de RD$450.9 millones, con el Ministerio de Deportes liderando la lista gracias a su contratación de alimentación para deportistas por RD$241.9 millones, seguido del Ministerio de la Vivienda con RD$65 millones y el Ministerio de Relaciones Exteriores con RD$59 millones para sus servicios de almuerzos y cenas. Cinco procesos cierran en los próximos siete días, entre ellos el del Ministerio de la Vivienda, que vence el 7 de enero, y el del Ayuntamiento Santo Domingo Este para intermediación de viaje y hospedaje. Los empresarios del sector deben prestar especial atención a los plazos de enero, dado que concentran algunas de las oportunidades de mayor valor del mes.",
  "subsectores": [
   {
    "nombre": "Alimentación, catering y restaurantes",
@@ -19,6 +19,10 @@
   {
    "nombre": "Eventos y actividades",
    "cantidad": 4
+  },
+  {
+   "nombre": "Promoción y gestión turística",
+   "cantidad": 1
   }
  ],
  "cierres_por_dia": [
@@ -36,6 +40,11 @@
    "fecha": "2027-01-07",
    "cantidad": 2,
    "valor": 66552905
+  },
+  {
+   "fecha": "2027-01-08",
+   "cantidad": 1,
+   "valor": 2000000
   },
   {
    "fecha": "2027-01-20",
@@ -64,7 +73,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-05T12:00:00-04:00",
    "cierre_texto": "5 de enero, 12:00 p.m.",
-   "dias": 6,
+   "dias": 5,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -79,7 +88,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-06T17:00:00-04:00",
    "cierre_texto": "6 de enero, 5:00 p.m.",
-   "dias": 7,
+   "dias": 6,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -94,7 +103,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-06T18:00:00-04:00",
    "cierre_texto": "6 de enero, 6:00 p.m.",
-   "dias": 7,
+   "dias": 6,
    "subsector": "Eventos y actividades",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -109,7 +118,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-07T10:00:00-04:00",
    "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 8,
+   "dias": 7,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -124,8 +133,23 @@
    "monto_dudoso": false,
    "cierre": "2027-01-07T18:00:00-04:00",
    "cierre_texto": "7 de enero, 6:00 p.m.",
-   "dias": 8,
+   "dias": 7,
    "subsector": "Eventos y actividades",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "ASDE-DAF-CM-2026-0082",
+   "institucion": "Ayuntamiento Santo Domingo Este",
+   "descripcion": "CONTRATACION DE SERVICIO DE INTERMEDIACION DE VIAJE Y HOSPEDAJE",
+   "monto": 2000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$2 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-08T15:00:00-04:00",
+   "cierre_texto": "8 de enero, 3:00 p.m.",
+   "dias": 8,
+   "subsector": "Promoción y gestión turística",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -139,7 +163,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-20T08:00:00-04:00",
    "cierre_texto": "20 de enero, 8:00 a.m.",
-   "dias": 21,
+   "dias": 20,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -154,7 +178,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-22T11:00:00-04:00",
    "cierre_texto": "22 de enero, 11:00 a.m.",
-   "dias": 23,
+   "dias": 22,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -169,7 +193,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-26T09:00:00-04:00",
    "cierre_texto": "26 de enero, 9:00 a.m.",
-   "dias": 27,
+   "dias": 26,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -184,7 +208,7 @@
    "monto_dudoso": false,
    "cierre": "2027-01-26T10:00:00-04:00",
    "cierre_texto": "26 de enero, 10:00 a.m.",
-   "dias": 27,
+   "dias": 26,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -199,7 +223,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-04T10:00:00-04:00",
    "cierre_texto": "4 de febrero, 10:00 a.m.",
-   "dias": 36,
+   "dias": 35,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -214,7 +238,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-05T10:00:00-04:00",
    "cierre_texto": "5 de febrero, 10:00 a.m.",
-   "dias": 37,
+   "dias": 36,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -229,7 +253,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T09:00:00-04:00",
    "cierre_texto": "9 de febrero, 9:00 a.m.",
-   "dias": 41,
+   "dias": 40,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "CM",
    "url": "javascript:void(0);"
@@ -244,7 +268,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T10:00:00-04:00",
    "cierre_texto": "9 de febrero, 10:00 a.m.",
-   "dias": 41,
+   "dias": 40,
    "subsector": "Eventos y actividades",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -259,7 +283,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-09T12:00:00-04:00",
    "cierre_texto": "9 de febrero, 12:00 p.m.",
-   "dias": 41,
+   "dias": 40,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -274,7 +298,7 @@
    "monto_dudoso": false,
    "cierre": "2027-02-17T10:00:00-04:00",
    "cierre_texto": "17 de febrero, 10:00 a.m.",
-   "dias": 49,
+   "dias": 48,
    "subsector": "Alimentación, catering y restaurantes",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
@@ -283,8 +307,8 @@
  "mercado": {
   "desde": "enero de 2026",
   "total": {
-   "cantidad": 1819,
-   "valor": 5821615386,
+   "cantidad": 1820,
+   "valor": 5823615386,
    "valor_texto": "RD$5.8 mil millones"
   },
   "meses": [
@@ -368,9 +392,9 @@
    {
     "mes": "2026-12",
     "etiqueta": "Dic",
-    "cantidad": 135,
-    "valor": 574774910,
-    "valor_texto": "RD$574.8 millones"
+    "cantidad": 136,
+    "valor": 576774910,
+    "valor_texto": "RD$576.8 millones"
    }
   ],
   "instituciones": [
@@ -456,9 +480,9 @@
    },
    {
     "nombre": "Promoción y gestión turística",
-    "cantidad": 25,
-    "valor": 159225045,
-    "valor_texto": "RD$159.2 millones"
+    "cantidad": 26,
+    "valor": 161225045,
+    "valor_texto": "RD$161.2 millones"
    },
    {
     "nombre": "Infraestructura y servicios turísticos",
@@ -471,7 +495,7 @@
    "mediana": 6,
    "p25": 5,
    "p75": 7,
-   "muestras": 1819
+   "muestras": 1820
   }
  }
 }
