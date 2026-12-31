@@ -1,19 +1,19 @@
 {
-  "ultima_actualizacion": "2026-12-31 01:30:39",
+  "ultima_actualizacion": "2026-12-31 14:38:56",
   "stats": {
     "total": 78717,
     "por_estado": {
       "abiertas": 78717,
       "todas": {
-        "Suspended": 8,
+        "Suspended": 9,
         "NonAwarded": 163,
         "Canceled": 249,
         "Proceso cancelado": 59,
         "Proceso adjudicado y celebrado": 1904,
-        "Awarded": 24189,
-        "ClosedForReplies": 20427,
+        "Awarded": 24193,
+        "ClosedForReplies": 20428,
         "Proceso publicado": 510,
-        "Published": 30772,
+        "Published": 30766,
         "Proceso con etapa cerrada": 386,
         "Suspendido": 3,
         "Proceso desierto": 47
