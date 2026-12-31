@@ -2,7 +2,7 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2026-12-30T19:32:14.492478-04:00",
+ "actualizado": "2026-12-30T21:55:37.403538-04:00",
  "actualizado_texto": "30 de diciembre de 2026",
  "kpis": {
   "abiertas": 76,
@@ -10,7 +10,7 @@
   "valor_texto": "RD$39.5 mil millones",
   "cierran_7_dias": 11
  },
- "resumen": "El sector construcción registra hoy 76 licitaciones activas por un valor estimado de RD$39.5 mil millones, con el Ministerio de Obras Públicas y Comunicaciones liderando la oferta a través de la contratación de obras viales y suministro de hormigón asfáltico a nivel nacional, valorada en RD$12 mil millones, junto a la ampliación de la carretera Francisco del Rosario Sánchez por RD$4.5 mil millones. La Corporación del Acueducto y Alcantarillado de Santo Domingo también destaca con el mejoramiento del sistema pluvial y sanitario de Santo Domingo Oeste, por RD$3.4 mil millones, mientras la Dirección de Infraestructura Escolar licita adecuaciones en centros educativos a nivel nacional por RD$4 mil millones. De las 76 oportunidades abiertas, 11 cierran en los próximos siete días, por lo que los empresarios interesados deben preparar sus propuestas con urgencia.",
+ "resumen": "El sector construcción cuenta hoy con 76 licitaciones activas por un valor estimado de RD$39.5 mil millones, con el Ministerio de Obras Públicas y Comunicaciones liderando el panorama gracias a la contratación de trabajos viales y suministro de hormigón asfáltico por RD$12 mil millones y la ampliación de la carretera Francisco del Rosario Sánchez por RD$4.5 mil millones. La Dirección de Infraestructura Escolar también destaca con su licitación de adecuaciones y reparaciones en centros educativos por RD$4 mil millones, mientras que la CAASD avanza con el mejoramiento del sistema pluvial y sanitario de Santo Domingo Oeste por RD$3.4 mil millones. De estas oportunidades, 11 cierran en los próximos siete días, por lo que las empresas interesadas deben actuar con prontitud.",
  "subsectores": [
   {
    "nombre": "Obras civiles e infraestructura",
@@ -282,18 +282,18 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "ASDO-DAF-CM-2026-0048",
-   "institucion": "Ayuntamiento Santo Domingo Oeste",
-   "descripcion": "CONTRATACIÓN DE COLOCACIÓN DE 600 CAMIONES DE ASFALTO",
-   "monto": 34293456.0,
+   "referencia": "EGEHID-CCC-CP-2026-0019",
+   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
+   "descripcion": "Adquisición e Instalación de Ascensores para el Edificio Principal de EGEHID",
+   "monto": 4126000.0,
    "moneda": "DOP",
-   "monto_texto": "RD$34.3 millones",
+   "monto_texto": "RD$4.1 millones",
    "monto_dudoso": false,
    "cierre": "2027-01-07T10:00:00-04:00",
    "cierre_texto": "7 de enero, 10:00 a.m.",
    "dias": 8,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CM",
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CP",
    "url": "javascript:void(0);"
   },
   {
@@ -312,18 +312,18 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "EGEHID-CCC-CP-2026-0019",
-   "institucion": "Empresa de Generación Hidroélectrica Dominicana",
-   "descripcion": "Adquisición e Instalación de Ascensores para el Edificio Principal de EGEHID",
-   "monto": 4126000.0,
+   "referencia": "ASDO-DAF-CM-2026-0048",
+   "institucion": "Ayuntamiento Santo Domingo Oeste",
+   "descripcion": "CONTRATACIÓN DE COLOCACIÓN DE 600 CAMIONES DE ASFALTO",
+   "monto": 34293456.0,
    "moneda": "DOP",
-   "monto_texto": "RD$4.1 millones",
+   "monto_texto": "RD$34.3 millones",
    "monto_dudoso": false,
    "cierre": "2027-01-07T10:00:00-04:00",
    "cierre_texto": "7 de enero, 10:00 a.m.",
    "dias": 8,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CP",
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -462,12 +462,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MOPC-CCC-LPN-2026-0025",
-   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
-   "descripcion": "INSTALACIÓN DE BOYAS CANALIZADORAS DE TRANSITO Y COMO REDUCTORES DE VELOCIDAD Y SEÑALES VERTICALES PREVENTIVAS A NIVEL NACIONAL",
-   "monto": 256935822.0,
+   "referencia": "CAASD-CCC-LPN-2026-0017",
+   "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
+   "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL MANTENIMIENTO Y REACONDICIONAMIENTO DE LOS DEPÓSITOS REGULADORES EN LA JURISDICCIÓN DE ESTA CORPORACIÓN",
+   "monto": 226855826.0,
    "moneda": "DOP",
-   "monto_texto": "RD$256.9 millones",
+   "monto_texto": "RD$226.9 millones",
    "monto_dudoso": false,
    "cierre": "2027-01-12T10:00:00-04:00",
    "cierre_texto": "12 de enero, 10:00 a.m.",
@@ -477,12 +477,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "CAASD-CCC-LPN-2026-0017",
-   "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
-   "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL MANTENIMIENTO Y REACONDICIONAMIENTO DE LOS DEPÓSITOS REGULADORES EN LA JURISDICCIÓN DE ESTA CORPORACIÓN",
-   "monto": 226855826.0,
+   "referencia": "MOPC-CCC-LPN-2026-0025",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "INSTALACIÓN DE BOYAS CANALIZADORAS DE TRANSITO Y COMO REDUCTORES DE VELOCIDAD Y SEÑALES VERTICALES PREVENTIVAS A NIVEL NACIONAL",
+   "monto": 256935822.0,
    "moneda": "DOP",
-   "monto_texto": "RD$226.9 millones",
+   "monto_texto": "RD$256.9 millones",
    "monto_dudoso": false,
    "cierre": "2027-01-12T10:00:00-04:00",
    "cierre_texto": "12 de enero, 10:00 a.m.",
@@ -507,21 +507,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INAPA-CCC-LPN-2026-0048",
-   "institucion": "Instituto Nacional de Aguas Potables y Alcantarillados",
-   "descripcion": "CONSTRUCCION NUEVA OBRA DE TOMA Y LINEA DE ADUCCION ACUEDUCTO DEL MUNICIPIO BONAO, PROVINCIA MONSEÑOR NOUEL, SNIP 17478",
-   "monto": 490496096.93,
-   "moneda": "DOP",
-   "monto_texto": "RD$490.5 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-13T10:00:00-04:00",
-   "cierre_texto": "13 de enero, 10:00 a.m.",
-   "dias": 14,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "ISFODOSU-DAF-CM-2026-0323",
    "institucion": "Instituto Superior de Formación Docente Salomé Ureña",
    "descripcion": "VRG- Contratación de servicio para la readecuación de espacios para la Rectoría del ISFODOSU.",
@@ -534,6 +519,21 @@
    "dias": 14,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INAPA-CCC-LPN-2026-0048",
+   "institucion": "Instituto Nacional de Aguas Potables y Alcantarillados",
+   "descripcion": "CONSTRUCCION NUEVA OBRA DE TOMA Y LINEA DE ADUCCION ACUEDUCTO DEL MUNICIPIO BONAO, PROVINCIA MONSEÑOR NOUEL, SNIP 17478",
+   "monto": 490496096.93,
+   "moneda": "DOP",
+   "monto_texto": "RD$490.5 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-13T10:00:00-04:00",
+   "cierre_texto": "13 de enero, 10:00 a.m.",
+   "dias": 14,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
   {
@@ -582,21 +582,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "URBE-CCC-CP-2026-0009",
-   "institucion": "Unidad Ejecutora para la Readecuación de Barrios y Entornos (URBE)",
-   "descripcion": "REHABILITACIÓN CASA DEL CLUB DE COMERCIO PUERTO PLATA, 2da CONVOCATORIA",
-   "monto": 70000000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$70 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-15T10:00:00-04:00",
-   "cierre_texto": "15 de enero, 10:00 a.m.",
-   "dias": 16,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CP",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "MICM-DAF-CM-2026-0171",
    "institucion": "Ministerio de Industria, Comercio y Mipymes",
    "descripcion": "Habilitación de espacios en varias áreas del MICM-Proceso en el marco de cumplimiento del Decreto 617-22, la Política de Compras Verdes y el Sistema de Gestión Ambiental del MICM",
@@ -609,6 +594,21 @@
    "dias": 16,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "URBE-CCC-CP-2026-0009",
+   "institucion": "Unidad Ejecutora para la Readecuación de Barrios y Entornos (URBE)",
+   "descripcion": "REHABILITACIÓN CASA DEL CLUB DE COMERCIO PUERTO PLATA, 2da CONVOCATORIA",
+   "monto": 70000000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$70 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-15T10:00:00-04:00",
+   "cierre_texto": "15 de enero, 10:00 a.m.",
+   "dias": 16,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CP",
    "url": "javascript:void(0);"
   },
   {
@@ -747,21 +747,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INDESUR-DAF-CM-2026-0027",
-   "institucion": "Instituto para el desarrollo del Suroeste",
-   "descripcion": "CONSTRUCCION DE ACERAS, CONTENES, BADENES Y AFIRMADO DE CALLES EN ANGOSTURA, AC-151",
-   "monto": 26159746.87,
-   "moneda": "DOP",
-   "monto_texto": "RD$26.2 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-28T12:00:00-04:00",
-   "cierre_texto": "28 de enero, 12:00 p.m.",
-   "dias": 29,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "CAASD-CCC-LPN-2026-0021",
    "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
    "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL ENCAUZAMIENTO CAÑADA ARROYO HONDO",
@@ -774,6 +759,21 @@
    "dias": 29,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDESUR-DAF-CM-2026-0027",
+   "institucion": "Instituto para el desarrollo del Suroeste",
+   "descripcion": "CONSTRUCCION DE ACERAS, CONTENES, BADENES Y AFIRMADO DE CALLES EN ANGOSTURA, AC-151",
+   "monto": 26159746.87,
+   "moneda": "DOP",
+   "monto_texto": "RD$26.2 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-28T12:00:00-04:00",
+   "cierre_texto": "28 de enero, 12:00 p.m.",
+   "dias": 29,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -927,17 +927,17 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MIVHED-CCC-LPN-2026-0019",
-   "institucion": "Ministerio de la Vivienda, Hábitat y Edificaciones",
-   "descripcion": "Construcción de Cinco Edificios Multifamiliares de Reposición del Proyecto Habitacional Dr. Leocadio Peña.",
-   "monto": 252562398.99,
+   "referencia": "MOPC-CCC-LPN-2026-0029",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "“CONFECCIÓN E INSTALACIÓN DE SEÑALIZACIÓN VERTICAL A NIVEL NACIONAL.”",
+   "monto": 680663785.9,
    "moneda": "DOP",
-   "monto_texto": "RD$252.6 millones",
+   "monto_texto": "RD$680.7 millones",
    "monto_dudoso": false,
    "cierre": "2027-02-09T10:00:00-04:00",
    "cierre_texto": "9 de febrero, 10:00 a.m.",
    "dias": 41,
-   "subsector": "Edificaciones y viviendas",
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
@@ -957,15 +957,30 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MOPC-CCC-LPN-2026-0029",
-   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
-   "descripcion": "“CONFECCIÓN E INSTALACIÓN DE SEÑALIZACIÓN VERTICAL A NIVEL NACIONAL.”",
-   "monto": 680663785.9,
+   "referencia": "MIVHED-CCC-LPN-2026-0019",
+   "institucion": "Ministerio de la Vivienda, Hábitat y Edificaciones",
+   "descripcion": "Construcción de Cinco Edificios Multifamiliares de Reposición del Proyecto Habitacional Dr. Leocadio Peña.",
+   "monto": 252562398.99,
    "moneda": "DOP",
-   "monto_texto": "RD$680.7 millones",
+   "monto_texto": "RD$252.6 millones",
    "monto_dudoso": false,
    "cierre": "2027-02-09T10:00:00-04:00",
    "cierre_texto": "9 de febrero, 10:00 a.m.",
+   "dias": 41,
+   "subsector": "Edificaciones y viviendas",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDRHI-CCC-LPN-2026-0009",
+   "institucion": "Instituto Nacional de Recursos Hidráulicos",
+   "descripcion": "CONSTRUCCIÓN ESTRUCTURAS DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE RÍO BANI (TRAMO II) PROVINCIA PERAVIA.",
+   "monto": 230754747.69,
+   "moneda": "DOP",
+   "monto_texto": "RD$230.8 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T11:00:00-04:00",
+   "cierre_texto": "9 de febrero, 11:00 a.m.",
    "dias": 41,
    "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
@@ -993,21 +1008,6 @@
    "monto": 393458586.89,
    "moneda": "DOP",
    "monto_texto": "RD$393.5 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-09T11:00:00-04:00",
-   "cierre_texto": "9 de febrero, 11:00 a.m.",
-   "dias": 41,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "INDRHI-CCC-LPN-2026-0009",
-   "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "CONSTRUCCIÓN ESTRUCTURAS DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE RÍO BANI (TRAMO II) PROVINCIA PERAVIA.",
-   "monto": 230754747.69,
-   "moneda": "DOP",
-   "monto_texto": "RD$230.8 millones",
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
@@ -1182,21 +1182,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MOPC-CCC-LPN-2026-0034",
-   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
-   "descripcion": "AMPLIACIÓN DE LA CARRETERA FRANCISCO DEL ROSARIO SÁNCHEZ (RD-2), INCLUYENDO LA AMPLIACIÓN Y CONSTRUCCIÓN DE PUENTES, DESDE LA CIRCUNVALACIÓN DE BANÍ HASTA EL PUENTE SOBRE EL RÍO OCOA, (LOS PILONES)",
-   "monto": 4519796461.03,
-   "moneda": "DOP",
-   "monto_texto": "RD$4.5 mil millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-22T10:00:00-04:00",
-   "cierre_texto": "22 de febrero, 10:00 a.m.",
-   "dias": 54,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "DIE-CCC-LPN-2026-0007",
    "institucion": "Dirección Infraestructura Escolar",
    "descripcion": "CONTRATACIÓN DE OBRAS PARA ADECUACIONES, REPARACIONES Y TRABAJOS DE ACABADOS EN CENTROS EDUCATIVOS A NIVEL NACIONAL, AULAS AÑO ESCOLAR 2027-2028",
@@ -1208,6 +1193,21 @@
    "cierre_texto": "22 de febrero, 10:00 a.m.",
    "dias": 54,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MOPC-CCC-LPN-2026-0034",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "AMPLIACIÓN DE LA CARRETERA FRANCISCO DEL ROSARIO SÁNCHEZ (RD-2), INCLUYENDO LA AMPLIACIÓN Y CONSTRUCCIÓN DE PUENTES, DESDE LA CIRCUNVALACIÓN DE BANÍ HASTA EL PUENTE SOBRE EL RÍO OCOA, (LOS PILONES)",
+   "monto": 4519796461.03,
+   "moneda": "DOP",
+   "monto_texto": "RD$4.5 mil millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-22T10:00:00-04:00",
+   "cierre_texto": "22 de febrero, 10:00 a.m.",
+   "dias": 54,
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
