@@ -2,7 +2,7 @@
  "clave": "construccion",
  "titulo": "Construcción",
  "subtitulo": "Obras, edificaciones, mantenimiento, materiales y estudios técnicos",
- "actualizado": "2027-01-01T19:30:23.211851-04:00",
+ "actualizado": "2027-01-01T22:12:08.990461-04:00",
  "actualizado_texto": "1 de enero de 2027",
  "kpis": {
   "abiertas": 80,
@@ -10,7 +10,7 @@
   "valor_texto": "RD$39.4 mil millones",
   "cierran_7_dias": 23
  },
- "resumen": "Hoy el sector construcción registra 80 licitaciones abiertas por un valor estimado de RD$39.4 mil millones, con 23 procesos que cierran en los próximos 7 días. Destacan la contratación de obras viales y suministro de hormigón asfáltico del Ministerio de Obras Públicas y Comunicaciones por RD$12 mil millones, la ampliación de la carretera Francisco del Rosario Sánchez por RD$4.5 mil millones y las obras de mejoramiento del sistema pluvial y sanitario de Santo Domingo Oeste de la CAASD por RD$3.4 mil millones. Empresarios del sector deben prestar atención a los cierres inminentes, ya que varias de estas oportunidades de alto valor vencen antes de mediados de febrero.",
+ "resumen": "El sector construcción mantiene hoy 80 licitaciones abiertas por un valor estimado de RD$39.4 mil millones, con 23 procesos que cierran en los próximos siete días. El Ministerio de Obras Públicas y Comunicaciones concentra las oportunidades de mayor envergadura, incluyendo la contratación de obras viales y suministro de hormigón asfáltico por RD$12 mil millones y la ampliación de la carretera Francisco del Rosario Sánchez por RD$4.5 mil millones, mientras la Dirección de Infraestructura Escolar licita adecuaciones en centros educativos a nivel nacional por RD$4 mil millones. Empresarios con interés en obras viales, hidráulicas y de infraestructura escolar deben priorizar revisión inmediata de pliegos dado el volumen de cierres próximos.",
  "subsectores": [
   {
    "nombre": "Obras civiles e infraestructura",
@@ -117,21 +117,6 @@
  ],
  "licitaciones": [
   {
-   "referencia": "ETED-DAF-CM-2026-0213",
-   "institucion": "Empresa de Transmisión Eléctrica Dominicana",
-   "descripcion": "SERVICIO DE REMODELACION DE LOS BAÑOS DEL EDIFICIO PRINCIPAL",
-   "monto": 13283827.66,
-   "moneda": "DOP",
-   "monto_texto": "RD$13.3 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-05T16:00:00-04:00",
-   "cierre_texto": "5 de enero, 4:00 p.m.",
-   "dias": 4,
-   "subsector": "Rehabilitación y mantenimiento de edificaciones",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "AC-DAF-CM-2026-0001",
    "institucion": "Ayuntamiento Municipal de Cevicos",
    "descripcion": "Construcción de Parque para sector Los Cajuiles",
@@ -143,6 +128,21 @@
    "cierre_texto": "5 de enero, 4:00 p.m.",
    "dias": 4,
    "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "ETED-DAF-CM-2026-0213",
+   "institucion": "Empresa de Transmisión Eléctrica Dominicana",
+   "descripcion": "SERVICIO DE REMODELACION DE LOS BAÑOS DEL EDIFICIO PRINCIPAL",
+   "monto": 13283827.66,
+   "moneda": "DOP",
+   "monto_texto": "RD$13.3 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-05T16:00:00-04:00",
+   "cierre_texto": "5 de enero, 4:00 p.m.",
+   "dias": 4,
+   "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -252,21 +252,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "ASDO-DAF-CM-2026-0048",
-   "institucion": "Ayuntamiento Santo Domingo Oeste",
-   "descripcion": "CONTRATACIÓN DE COLOCACIÓN DE 600 CAMIONES DE ASFALTO",
-   "monto": 34293456.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$34.3 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-07T10:00:00-04:00",
-   "cierre_texto": "7 de enero, 10:00 a.m.",
-   "dias": 6,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "EGEHID-CCC-CP-2026-0019",
    "institucion": "Empresa de Generación Hidroélectrica Dominicana",
    "descripcion": "Adquisición e Instalación de Ascensores para el Edificio Principal de EGEHID",
@@ -279,6 +264,21 @@
    "dias": 6,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CP",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "ASDO-DAF-CM-2026-0048",
+   "institucion": "Ayuntamiento Santo Domingo Oeste",
+   "descripcion": "CONTRATACIÓN DE COLOCACIÓN DE 600 CAMIONES DE ASFALTO",
+   "monto": 34293456.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$34.3 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-07T10:00:00-04:00",
+   "cierre_texto": "7 de enero, 10:00 a.m.",
+   "dias": 6,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
    "url": "javascript:void(0);"
   },
   {
@@ -372,57 +372,12 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "AMUSAL-DAF-CM-2026-0013",
-   "institucion": "Ayuntamiento del Municipio Salcedo",
-   "descripcion": "EJECUCIÓN DE OBRAS DE INFRAESTRUCTURA Y MEJORAMIENTO COMUNITARIO POR LOTES – PRESUPUESTO PARTICIPATIVO MUNICIPAL 2026.",
-   "monto": 1210666.66,
-   "moneda": "DOP",
-   "monto_texto": "RD$1.2 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-08T12:00:00-04:00",
-   "cierre_texto": "8 de enero, 12:00 p.m.",
-   "dias": 7,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "AYUNTAMIENTO SAN P.-DAF-CM-2026-0059",
    "institucion": "Ayuntamiento de San Pedro de Macoris",
    "descripcion": "CONTRATACION DEL SERVICIO DE ROTULACION, ELECTRIFICACION Y SUMINISTRO DE EQUIPOS CORRESPONDIENTE AL PRESUPUESTO PARTICIPATIVO 2027.",
    "monto": 3564460.0,
    "moneda": "DOP",
    "monto_texto": "RD$3.6 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-08T12:00:00-04:00",
-   "cierre_texto": "8 de enero, 12:00 p.m.",
-   "dias": 7,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "AYUNTAMIENTO SAN P.-DAF-CM-2026-0058",
-   "institucion": "Ayuntamiento de San Pedro de Macoris",
-   "descripcion": "CONTRATACIÓN DE SERVICIOS PARA LA CONSTRUCCIÓN, REPARACIÓN Y ACONDICIONAMIENTO DE INFRAESTRUCTURAS VIALES Y OBRAS COMPLEMENTARIAS EN DISTINTAS COMUNIDADES DEL MUNICIPIO DE SAN PEDRO DE MACORÍS.",
-   "monto": 20100000.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$20.1 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-08T12:00:00-04:00",
-   "cierre_texto": "8 de enero, 12:00 p.m.",
-   "dias": 7,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "CM",
-   "url": "javascript:void(0);"
-  },
-  {
-   "referencia": "Ayunt. Barahona-DAF-CM-2026-0014",
-   "institucion": "Ayuntamiento Municipal de Barahona",
-   "descripcion": "Construcción de Badenes en sectores del Municipio de Barahona",
-   "monto": 3441087.88,
-   "moneda": "DOP",
-   "monto_texto": "RD$3.4 millones",
    "monto_dudoso": false,
    "cierre": "2027-01-08T12:00:00-04:00",
    "cierre_texto": "8 de enero, 12:00 p.m.",
@@ -443,6 +398,51 @@
    "cierre_texto": "8 de enero, 12:00 p.m.",
    "dias": 7,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "Ayunt. Barahona-DAF-CM-2026-0014",
+   "institucion": "Ayuntamiento Municipal de Barahona",
+   "descripcion": "Construcción de Badenes en sectores del Municipio de Barahona",
+   "monto": 3441087.88,
+   "moneda": "DOP",
+   "monto_texto": "RD$3.4 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-08T12:00:00-04:00",
+   "cierre_texto": "8 de enero, 12:00 p.m.",
+   "dias": 7,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "AMUSAL-DAF-CM-2026-0013",
+   "institucion": "Ayuntamiento del Municipio Salcedo",
+   "descripcion": "EJECUCIÓN DE OBRAS DE INFRAESTRUCTURA Y MEJORAMIENTO COMUNITARIO POR LOTES – PRESUPUESTO PARTICIPATIVO MUNICIPAL 2026.",
+   "monto": 1210666.66,
+   "moneda": "DOP",
+   "monto_texto": "RD$1.2 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-08T12:00:00-04:00",
+   "cierre_texto": "8 de enero, 12:00 p.m.",
+   "dias": 7,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "CM",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "AYUNTAMIENTO SAN P.-DAF-CM-2026-0058",
+   "institucion": "Ayuntamiento de San Pedro de Macoris",
+   "descripcion": "CONTRATACIÓN DE SERVICIOS PARA LA CONSTRUCCIÓN, REPARACIÓN Y ACONDICIONAMIENTO DE INFRAESTRUCTURAS VIALES Y OBRAS COMPLEMENTARIAS EN DISTINTAS COMUNIDADES DEL MUNICIPIO DE SAN PEDRO DE MACORÍS.",
+   "monto": 20100000.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$20.1 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-08T12:00:00-04:00",
+   "cierre_texto": "8 de enero, 12:00 p.m.",
+   "dias": 7,
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "CM",
    "url": "javascript:void(0);"
   },
@@ -492,21 +492,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "CAASD-CCC-LPN-2026-0017",
-   "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
-   "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL MANTENIMIENTO Y REACONDICIONAMIENTO DE LOS DEPÓSITOS REGULADORES EN LA JURISDICCIÓN DE ESTA CORPORACIÓN",
-   "monto": 226855826.0,
-   "moneda": "DOP",
-   "monto_texto": "RD$226.9 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-01-12T10:00:00-04:00",
-   "cierre_texto": "12 de enero, 10:00 a.m.",
-   "dias": 11,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "MOPC-CCC-LPN-2026-0025",
    "institucion": "Ministerio de Obras Públicas y Comunicaciones",
    "descripcion": "INSTALACIÓN DE BOYAS CANALIZADORAS DE TRANSITO Y COMO REDUCTORES DE VELOCIDAD Y SEÑALES VERTICALES PREVENTIVAS A NIVEL NACIONAL",
@@ -534,6 +519,21 @@
    "dias": 11,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
    "modalidad": "CP",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "CAASD-CCC-LPN-2026-0017",
+   "institucion": "Corporación del Acueducto y Alcantarillado de Santo Domingo",
+   "descripcion": "CONTRATACIÓN DE EJECUCIÓN DE OBRAS PARA EL MANTENIMIENTO Y REACONDICIONAMIENTO DE LOS DEPÓSITOS REGULADORES EN LA JURISDICCIÓN DE ESTA CORPORACIÓN",
+   "monto": 226855826.0,
+   "moneda": "DOP",
+   "monto_texto": "RD$226.9 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-01-12T10:00:00-04:00",
+   "cierre_texto": "12 de enero, 10:00 a.m.",
+   "dias": 11,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
   {
@@ -1032,21 +1032,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "INDRHI-CCC-LPN-2026-0010",
-   "institucion": "Instituto Nacional de Recursos Hidráulicos",
-   "descripcion": "CONSTRUCCION OBRAS DE PROTECCION ANTE CRECIDA DEL RIO CAMÚ, MUNICIPIO MONTELLANO, PROVINCIA PUERTO PLATA",
-   "monto": 404222393.65,
-   "moneda": "DOP",
-   "monto_texto": "RD$404.2 millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-09T11:00:00-04:00",
-   "cierre_texto": "9 de febrero, 11:00 a.m.",
-   "dias": 39,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "INDRHI-CCC-LPN-2026-0007",
    "institucion": "Instituto Nacional de Recursos Hidráulicos",
    "descripcion": "CONSTRUCCIÓN DE PROTECCIÓN CONTRA INUNDACIONES Y ADECUACIÓN DE CAUCE DEL RÍO JOBA, MUNICIPIO GASPAR HERNÁNDEZ, PROVINCIA ESPAILLAT.",
@@ -1083,6 +1068,21 @@
    "monto": 393458586.89,
    "moneda": "DOP",
    "monto_texto": "RD$393.5 millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-09T11:00:00-04:00",
+   "cierre_texto": "9 de febrero, 11:00 a.m.",
+   "dias": 39,
+   "subsector": "Obras civiles e infraestructura",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "INDRHI-CCC-LPN-2026-0010",
+   "institucion": "Instituto Nacional de Recursos Hidráulicos",
+   "descripcion": "CONSTRUCCION OBRAS DE PROTECCION ANTE CRECIDA DEL RIO CAMÚ, MUNICIPIO MONTELLANO, PROVINCIA PUERTO PLATA",
+   "monto": 404222393.65,
+   "moneda": "DOP",
+   "monto_texto": "RD$404.2 millones",
    "monto_dudoso": false,
    "cierre": "2027-02-09T11:00:00-04:00",
    "cierre_texto": "9 de febrero, 11:00 a.m.",
@@ -1242,21 +1242,6 @@
    "url": "javascript:void(0);"
   },
   {
-   "referencia": "MOPC-CCC-LPN-2026-0034",
-   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
-   "descripcion": "AMPLIACIÓN DE LA CARRETERA FRANCISCO DEL ROSARIO SÁNCHEZ (RD-2), INCLUYENDO LA AMPLIACIÓN Y CONSTRUCCIÓN DE PUENTES, DESDE LA CIRCUNVALACIÓN DE BANÍ HASTA EL PUENTE SOBRE EL RÍO OCOA, (LOS PILONES)",
-   "monto": 4519796461.03,
-   "moneda": "DOP",
-   "monto_texto": "RD$4.5 mil millones",
-   "monto_dudoso": false,
-   "cierre": "2027-02-22T10:00:00-04:00",
-   "cierre_texto": "22 de febrero, 10:00 a.m.",
-   "dias": 52,
-   "subsector": "Obras civiles e infraestructura",
-   "modalidad": "LPN",
-   "url": "javascript:void(0);"
-  },
-  {
    "referencia": "DIE-CCC-LPN-2026-0007",
    "institucion": "Dirección Infraestructura Escolar",
    "descripcion": "CONTRATACIÓN DE OBRAS PARA ADECUACIONES, REPARACIONES Y TRABAJOS DE ACABADOS EN CENTROS EDUCATIVOS A NIVEL NACIONAL, AULAS AÑO ESCOLAR 2027-2028",
@@ -1268,6 +1253,21 @@
    "cierre_texto": "22 de febrero, 10:00 a.m.",
    "dias": 52,
    "subsector": "Rehabilitación y mantenimiento de edificaciones",
+   "modalidad": "LPN",
+   "url": "javascript:void(0);"
+  },
+  {
+   "referencia": "MOPC-CCC-LPN-2026-0034",
+   "institucion": "Ministerio de Obras Públicas y Comunicaciones",
+   "descripcion": "AMPLIACIÓN DE LA CARRETERA FRANCISCO DEL ROSARIO SÁNCHEZ (RD-2), INCLUYENDO LA AMPLIACIÓN Y CONSTRUCCIÓN DE PUENTES, DESDE LA CIRCUNVALACIÓN DE BANÍ HASTA EL PUENTE SOBRE EL RÍO OCOA, (LOS PILONES)",
+   "monto": 4519796461.03,
+   "moneda": "DOP",
+   "monto_texto": "RD$4.5 mil millones",
+   "monto_dudoso": false,
+   "cierre": "2027-02-22T10:00:00-04:00",
+   "cierre_texto": "22 de febrero, 10:00 a.m.",
+   "dias": 52,
+   "subsector": "Obras civiles e infraestructura",
    "modalidad": "LPN",
    "url": "javascript:void(0);"
   },
